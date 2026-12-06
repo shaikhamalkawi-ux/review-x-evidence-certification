@@ -1,0 +1,19 @@
+claim_id,claim,scope,source_version,rule,threshold,unit_id,block_id,match,examined,source_locator
+G1,No record matches,Illustrative fixed cohort,Synthetic teaching example,absence,,U1,B1,0,1,Example row 1
+G1,No record matches,Illustrative fixed cohort,Synthetic teaching example,absence,,U2,B2,0,1,Example row 2
+G1,No record matches,Illustrative fixed cohort,Synthetic teaching example,absence,,U3,B3,?,0,Example row 3
+P1,At least one match,Illustrative fixed cohort,Synthetic teaching example,presence,,U1,B1,1,1,Example row 1
+P1,At least one match,Illustrative fixed cohort,Synthetic teaching example,presence,,U2,B2,0,1,Example row 2
+P1,At least one match,Illustrative fixed cohort,Synthetic teaching example,presence,,U3,B3,?,0,Example row 3
+M1,More than half match,Illustrative fixed cohort,Synthetic teaching example,majority,,U1,B1,1,1,Example row 1
+M1,More than half match,Illustrative fixed cohort,Synthetic teaching example,majority,,U2,B2,1,1,Example row 2
+M1,More than half match,Illustrative fixed cohort,Synthetic teaching example,majority,,U3,B3,1,1,Example row 3
+M1,More than half match,Illustrative fixed cohort,Synthetic teaching example,majority,,U4,B4,0,1,Example row 4
+M1,More than half match,Illustrative fixed cohort,Synthetic teaching example,majority,,U5,B5,?,0,Example row 5
+T1,At least three match,Illustrative fixed cohort,Synthetic teaching example,ge,3,U1,B1,1,1,Example row 1
+T1,At least three match,Illustrative fixed cohort,Synthetic teaching example,ge,3,U2,B2,1,1,Example row 2
+T1,At least three match,Illustrative fixed cohort,Synthetic teaching example,ge,3,U3,B3,0,1,Example row 3
+T1,At least three match,Illustrative fixed cohort,Synthetic teaching example,ge,3,U4,B4,?,0,Example row 4
+T2,At most one matches,Illustrative fixed cohort,Synthetic teaching example,le,1,U1,B1,0,1,Example row 1
+T2,At most one matches,Illustrative fixed cohort,Synthetic teaching example,le,1,U2,B2,0,1,Example row 2
+T2,At most one matches,Illustrative fixed cohort,Synthetic teaching example,le,1,U3,B3,?,0,Example row 3
