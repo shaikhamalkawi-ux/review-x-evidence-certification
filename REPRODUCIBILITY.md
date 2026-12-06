@@ -13,3 +13,7 @@ Optional browser conformance: install `playwright` and run the browser installer
 ## Workspace 2.0 interface update
 
 The original R18 HTML, JavaScript engine, Python checker, stored certificates, source data and scientific calculations are unchanged. `tests/test_workspace.py` validates the custom row builder, stale-output safeguards, task/report exports, the aggregate page against all 42 archived R41 bounds and both R40 endpoint witnesses, and enumerated marginal families. Run with Playwright and Chromium. Local UI tests inline the exact script assets rather than claiming live deployment verification. Aggregate JSON has schema `review-x/aggregate-audit/1`, separate from the R18 count certificate. The user-declared inputs are not independently source-verified.
+
+## R46 separate simulation checkpoint
+
+See `cases/dynamic_verification/README.md` for exact input hash, protocol, scripts and stored summaries. `tests/test_simulation_lab.py` checks the new HTML teaching scheduler against Python on 48 fixed synthetic instances and compares every factorial cell to archived outputs; no change to portable evidence certificate schema or scientific snapshot.

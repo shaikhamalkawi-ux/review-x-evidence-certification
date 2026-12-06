@@ -13,6 +13,10 @@ REVIEW-X evaluates explicitly declared descriptive count claims within a **fixed
 
 The public home page retains the original five-paper example and adds a single-claim register builder (1–50 units), source locators, shared disjoint block IDs, custom thresholds, a count/share dashboard, decisive-block and withdrawal-witness details, a verification task table, canonical JSON/CSV exports, a readable text report, and print/PDF. The original R18 full CSV tool and its certificate schema/engine remain unchanged. For aggregate counts only, open [Aggregate evidence audit](https://shaikhamalkawi-ux.github.io/review-x-evidence-certification/margins.html). It implements the already documented R40/R41 intersection bounds, including the 89-study stratified case and the raw 27-cluster case. Aggregate exports are distinct from row-register certificates; hypothetical endpoint tables are not observed studies. No server-side processing or new scientific results. Use the pinned scientific snapshot for the paper’s calculations.
 
+## Simulation Lab (R46 exploratory checkpoint)
+
+[Open the Simulation Lab](https://shaikhamalkawi-ux.github.io/review-x-evidence-certification/simulation.html) for a live six-package teaching example and an explorer of all 96 tested factorial cells (12 paired replicates, five policies). These are assumed time/availability scenarios, not measured reviewer effort or new results in the R44 manuscript. The original R18 certificate engine is unchanged. See [the R46 protocol and reproducibility files](cases/dynamic_verification/README.md). Comparisons include losses and separate corpus counts; no universal scheduling superiority is claimed.
+
 ## Verify the application and worked examples
 
 Python 3.10+ for the portable tool and worked cases (replay validated with Python 3.13.5). All three commands below use the standard library. Use a new output directory.

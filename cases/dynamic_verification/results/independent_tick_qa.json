@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "independent_tick_exact_matches": 480,
+  "hidden_label_noninterference_cases": 60,
+  "changed_unseen_code_instances": 108995,
+  "scope": "replicate 0 across all cells and policies; noninterference checks on fresh-seed short disrupted cases"
+}

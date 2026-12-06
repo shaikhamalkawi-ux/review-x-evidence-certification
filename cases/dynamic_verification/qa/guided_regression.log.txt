@@ -1,0 +1,1 @@
+{"guided_ui_exports": 6, "full_tool_export": 1, "synthetic_cross_runtime_and_completion_cases": 729, "no_external_requests": true, "no_page_errors": true, "mobile_no_horizontal_overflow": true, "test_mode": "local HTML with exact relative script assets inlined; not live deployment", "status": "PASS"}

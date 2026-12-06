@@ -1,0 +1,1 @@
+{"status": "PASS", "cross_runtime_exact_tiny_runs": 240, "factorial_cells": 96, "factorial_rows": 480, "paired_comparison_rows": 288, "actual_exports": 2, "mobile_no_horizontal_overflow": true, "external_requests": 0, "page_errors": 0, "scope": "local exact HTML/JS content; not public-site browser test"}

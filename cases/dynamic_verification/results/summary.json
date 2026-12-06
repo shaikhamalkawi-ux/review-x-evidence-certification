@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "rows": 2213,
+  "claims": 28,
+  "blocks": 271,
+  "full_determinate": 27,
+  "full_unresolved": 1,
+  "scenarios": 1152,
+  "runs": 5760,
+  "state_endpoint_checks": 161280,
+  "resource_trace_checks": 5760,
+  "invalid_determinate": 0,
+  "durations_size": {
+    "min": 2,
+    "max": 28,
+    "mean": 4.081180811808118
+  },
+  "comparisons": [
+    {
+      "contender": "sound_coverage",
+      "baseline": "sound_fifo",
+      "factor": "all",
+      "level": "all",
+      "cases": 1152,
+      "wins": 756,
+      "ties": 360,
+      "losses": 36,
+      "mean_delta": 3.787326388888889,
+      "mean_delta_busy": -6.880208333333333,
+      "mean_delta_area": 215.22048611111111,
+      "min_delta": -3,
+      "max_delta": 22
+    },
+    {
+      "contender": "sound_coverage",
+      "baseline": "sound_shortest",
+      "factor": "all",
+      "level": "all",
+      "cases": 1152,
+      "wins": 637,
+      "ties": 433,
+      "losses": 82,
+      "mean_delta": 2.498263888888889,
+      "mean_delta_busy": -3.2074652777777777,
+      "mean_delta_area": 143.01302083333334,
+      "min_delta": -3,
+      "max_delta": 20
+    },
+    {
+      "contender": "sound_coverage",
+      "baseline": "sound_closure_pressure",
+      "factor": "all",
+      "level": "all",
+      "cases": 1152,
+      "wins": 193,
+      "ties": 584,
+      "losses": 375,
+      "mean_delta": -0.5920138888888888,
+      "mean_delta_busy": 0.06163194444444445,
+      "mean_delta_area": -33.67621527777778,
+      "min_delta": -10,
+      "max_delta": 7
+    },
+    {
+      "contender": "sound_closure_pressure",
+      "baseline": "sound_shortest",
+      "factor": "all",
+      "level": "all",
+      "cases": 1152,
+      "wins": 652,
+      "ties": 395,
+      "losses": 105,
+      "mean_delta": 3.0902777777777777,
+      "mean_delta_busy": -3.2690972222222223,
+      "mean_delta_area": 176.68923611111111,
+      "min_delta": -6,
+      "max_delta": 21
+    }
+  ]
+}
