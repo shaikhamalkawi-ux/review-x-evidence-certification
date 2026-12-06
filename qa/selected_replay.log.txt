@@ -1,0 +1,304 @@
+RUN portable/src/portable.py portable/examples/quick_start.csv new_teaching --confirm-fixed-cohort
+{"claims": 5, "tasks": 5, "register_sha256": "850a992349950bb83f017345de33d4f48acc3cdb9227536a100b3cf615e92d48"}
+RUN portable/src/verify_certificate.py new_teaching/certificate.json
+{
+  "status": "PASS",
+  "claims": 5,
+  "register_rows": 18,
+  "tasks": 5,
+  "register_sha256": "850a992349950bb83f017345de33d4f48acc3cdb9227536a100b3cf615e92d48",
+  "external_anchor_checked": false
+}
+RUN portable/src/portable.py portable/examples/archived_gap_map.csv new_archived --confirm-fixed-cohort
+{"claims": 28, "tasks": 16, "register_sha256": "43c3a117264a76ae30e4d2bd00f6ca360922a2d8a9b1e137d34375ef2c898041"}
+RUN portable/src/verify_certificate.py new_archived/certificate.json
+{
+  "status": "PASS",
+  "claims": 28,
+  "register_rows": 2213,
+  "tasks": 16,
+  "register_sha256": "43c3a117264a76ae30e4d2bd00f6ca360922a2d8a9b1e137d34375ef2c898041",
+  "external_anchor_checked": false
+}
+RUN portable/cases/education/build_register.py new_education
+Education: 6 cards, 24 register rows, 16 profiles, 2 compatible profiles, 8 withdrawals PASS
+RUN portable/src/verify_certificate.py new_education/before_certificate.json
+{
+  "status": "PASS",
+  "claims": 3,
+  "register_rows": 12,
+  "tasks": 12,
+  "register_sha256": "72ca38f26aef402e64142ad13aafad51424a64a2acba6bb8ff2727c0e7f83fc4",
+  "external_anchor_checked": false
+}
+RUN portable/src/verify_certificate.py new_education/after_certificate.json
+{
+  "status": "PASS",
+  "claims": 3,
+  "register_rows": 12,
+  "tasks": 3,
+  "register_sha256": "6970227238f2382a38a45d239faf13847966df824b2f41e151011ed3b34f4f5c",
+  "external_anchor_checked": false
+}
+RUN cases/synergy/src/replay.py
+{
+  "scopes": [
+    {
+      "dataset": "Donners_2021",
+      "scope": "ALL",
+      "records": 258,
+      "included": 15,
+      "status": "REFUTED_GAP",
+      "withdrawal_radius": 15
+    },
+    {
+      "dataset": "Donners_2021",
+      "scope": "DOI_PRESENT",
+      "records": 256,
+      "included": 15,
+      "status": "REFUTED_GAP",
+      "withdrawal_radius": 15
+    },
+    {
+      "dataset": "Donners_2021",
+      "scope": "DOI_BLANK",
+      "records": 2,
+      "included": 0,
+      "status": "VERIFIED_GAP",
+      "withdrawal_radius": 1
+    },
+    {
+      "dataset": "Hall_2012",
+      "scope": "ALL",
+      "records": 8793,
+      "included": 104,
+      "status": "REFUTED_GAP",
+      "withdrawal_radius": 104
+    },
+    {
+      "dataset": "Hall_2012",
+      "scope": "DOI_PRESENT",
+      "records": 8681,
+      "included": 104,
+      "status": "REFUTED_GAP",
+      "withdrawal_radius": 104
+    },
+    {
+      "dataset": "Hall_2012",
+      "scope": "DOI_BLANK",
+      "records": 112,
+      "included": 0,
+      "status": "VERIFIED_GAP",
+      "withdrawal_radius": 1
+    },
+    {
+      "dataset": "Menon_2022",
+      "scope": "ALL",
+      "records": 975,
+      "included": 74,
+      "status": "REFUTED_GAP",
+      "withdrawal_radius": 74
+    },
+    {
+      "dataset": "Menon_2022",
+      "scope": "DOI_PRESENT",
+      "records": 973,
+      "included": 74,
+      "status": "REFUTED_GAP",
+      "withdrawal_radius": 74
+    },
+    {
+      "dataset": "Menon_2022",
+      "scope": "DOI_BLANK",
+      "records": 2,
+      "included": 0,
+      "status": "VERIFIED_GAP",
+      "withdrawal_radius": 1
+    }
+  ],
+  "aggregate": {
+    "scope": "ALL_SCOPES",
+    "mask_fraction": "TOTAL",
+    "cases": 900,
+    "determinate": 671,
+    "unresolved": 229,
+    "naive_errors": 9,
+    "certificate_errors": 0,
+    "reviewx_reads": 5778,
+    "conventional_reads": 5778,
+    "full_reads": 1002240
+  }
+}
+RUN cases/synergy/src/verify_replay.py
+{"replayed_cases": 900, "scope_checks": 9, "status": "PASS"}
+RUN cases/synergy/src/test_gap_register.py
+{"exhaustive_pattern_partition_cases": 1089, "invalid_input_cases": 5, "status": "PASS"}
+RUN cases/publishing_margins/audit_published_margins.py
+{
+  "source_doi": "10.1002/leap.2036",
+  "n": 89,
+  "counts": {
+    "quantitative": 78,
+    "questionnaire": 62,
+    "correlation": 52
+  },
+  "feasible_tables_by_strand": {
+    "Perceptions and experiences": 150,
+    "Innovation in assessment methods": 89,
+    "Comparative effectiveness": 3,
+    "Assessment efficacy and evaluation": 4,
+    "Educational impact": 13
+  },
+  "total_enumerated_tables": 259,
+  "claim_checks": 42,
+  "endpoint_checks": 84,
+  "status": "PASS conditional on admitted published margins",
+  "all_strands": [
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "quantitative",
+      "threshold": 45,
+      "lower": 78,
+      "upper": 78,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": 78,
+      "pooled_upper": 78
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "questionnaire",
+      "threshold": 45,
+      "lower": 62,
+      "upper": 62,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": 62,
+      "pooled_upper": 62
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "correlation",
+      "threshold": 45,
+      "lower": 52,
+      "upper": 52,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": 52,
+      "pooled_upper": 52
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 45,
+      "lower": 51,
+      "upper": 57,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": 51,
+      "pooled_upper": 62
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "quantitative & correlation",
+      "threshold": 45,
+      "lower": 41,
+      "upper": 52,
+      "state": "UNRESOLVED",
+      "pooled_lower": 41,
+      "pooled_upper": 52
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "questionnaire & correlation",
+      "threshold": 45,
+      "lower": 26,
+      "upper": 46,
+      "state": "UNRESOLVED",
+      "pooled_lower": 25,
+      "pooled_upper": 52
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "quantitative & questionnaire & correlation",
+      "threshold": 45,
+      "lower": 17,
+      "upper": 46,
+      "state": "UNRESOLVED",
+      "pooled_lower": 14,
+      "pooled_upper": 52
+    }
+  ],
+  "pair_by_strand": [
+    {
+      "scope": "Perceptions and experiences",
+      "n": 31,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 16,
+      "lower": 20,
+      "upper": 23,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    },
+    {
+      "scope": "Innovation in assessment methods",
+      "n": 24,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 13,
+      "lower": 12,
+      "upper": 14,
+      "state": "UNRESOLVED",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    },
+    {
+      "scope": "Comparative effectiveness",
+      "n": 15,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 8,
+      "lower": 7,
+      "upper": 7,
+      "state": "CERTIFIED_FALSE",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    },
+    {
+      "scope": "Assessment efficacy and evaluation",
+      "n": 12,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 7,
+      "lower": 9,
+      "upper": 9,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    },
+    {
+      "scope": "Educational impact",
+      "n": 7,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 4,
+      "lower": 3,
+      "upper": 4,
+      "state": "UNRESOLVED",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    }
+  ],
+  "source_hold": "HTML Table 1 test-score count 19 in assessment efficacy and evaluation (n=12) conflicts with literal per-study count; not used; supplement/PDF reconciliation required. No source error asserted."
+}
+RUN cases/publishing_margins/verify_endpoints.py
+PASS: 84 persisted endpoint certificates, 42 threshold states
+RUN provenance/fetch_historical_sources.py --source-id 359827 --source-id 359913 --source-id 359807 --out fetched_cc0
+PASS: fetched_cc0/359827/Donners_2021_labels.csv a9893e93b39b6a82c1f87b3ddcf22dc3d4a9911b99f48db45d10d7c820ed19e5
+PASS: fetched_cc0/359913/Hall_2012_labels.csv f488db73a8e8f7141bccb27a1d51a7df5469260610f7ae4e885630e0f8f6cf3b
+PASS: fetched_cc0/359807/Menon_2022_labels.csv afcb47eef18090798ea70c83140c4942a1efc3026009443c6ee7698456283851
+RUN portable/src/test_portable.py
+{"independent_checker_cases": 5076, "invalid_inputs_rejected": 12, "certificate_mutations_rejected": 1110, "cross_runtime_fixtures": 111, "status": "PASS"}
+RUN portable/src/test_portable_browser.py
+{"status": "PASS", "browser_mode": "local_content_fallback", "cross_runtime_certificates": 111, "actual_ui_exports": 2, "malformed_csv_rejected": 6, "confirmation_and_stale_output": "PASS", "external_requests": 0, "page_errors": 0}
+PASS: isolated public worked-case replay; context and historical full replay not included

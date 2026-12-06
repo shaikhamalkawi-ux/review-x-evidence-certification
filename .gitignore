@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+my_audit/
+context_results/
+joint_results/
+# Keep source snapshots outside the public tree; never git add private acquisitions.
+cases/context/sources/*
+!cases/context/sources/README.md
