@@ -1,0 +1,157 @@
+{
+  "source_doi": "10.1002/leap.2036",
+  "n": 89,
+  "counts": {
+    "quantitative": 78,
+    "questionnaire": 62,
+    "correlation": 52
+  },
+  "feasible_tables_by_strand": {
+    "Perceptions and experiences": 150,
+    "Innovation in assessment methods": 89,
+    "Comparative effectiveness": 3,
+    "Assessment efficacy and evaluation": 4,
+    "Educational impact": 13
+  },
+  "total_enumerated_tables": 259,
+  "claim_checks": 42,
+  "endpoint_checks": 84,
+  "status": "PASS conditional on admitted published margins",
+  "all_strands": [
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "quantitative",
+      "threshold": 45,
+      "lower": 78,
+      "upper": 78,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": 78,
+      "pooled_upper": 78
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "questionnaire",
+      "threshold": 45,
+      "lower": 62,
+      "upper": 62,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": 62,
+      "pooled_upper": 62
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "correlation",
+      "threshold": 45,
+      "lower": 52,
+      "upper": 52,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": 52,
+      "pooled_upper": 52
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 45,
+      "lower": 51,
+      "upper": 57,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": 51,
+      "pooled_upper": 62
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "quantitative & correlation",
+      "threshold": 45,
+      "lower": 41,
+      "upper": 52,
+      "state": "UNRESOLVED",
+      "pooled_lower": 41,
+      "pooled_upper": 52
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "questionnaire & correlation",
+      "threshold": 45,
+      "lower": 26,
+      "upper": 46,
+      "state": "UNRESOLVED",
+      "pooled_lower": 25,
+      "pooled_upper": 52
+    },
+    {
+      "scope": "All five strands",
+      "n": 89,
+      "predicate": "quantitative & questionnaire & correlation",
+      "threshold": 45,
+      "lower": 17,
+      "upper": 46,
+      "state": "UNRESOLVED",
+      "pooled_lower": 14,
+      "pooled_upper": 52
+    }
+  ],
+  "pair_by_strand": [
+    {
+      "scope": "Perceptions and experiences",
+      "n": 31,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 16,
+      "lower": 20,
+      "upper": 23,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    },
+    {
+      "scope": "Innovation in assessment methods",
+      "n": 24,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 13,
+      "lower": 12,
+      "upper": 14,
+      "state": "UNRESOLVED",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    },
+    {
+      "scope": "Comparative effectiveness",
+      "n": 15,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 8,
+      "lower": 7,
+      "upper": 7,
+      "state": "CERTIFIED_FALSE",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    },
+    {
+      "scope": "Assessment efficacy and evaluation",
+      "n": 12,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 7,
+      "lower": 9,
+      "upper": 9,
+      "state": "CERTIFIED_TRUE",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    },
+    {
+      "scope": "Educational impact",
+      "n": 7,
+      "predicate": "quantitative & questionnaire",
+      "threshold": 4,
+      "lower": 3,
+      "upper": 4,
+      "state": "UNRESOLVED",
+      "pooled_lower": "",
+      "pooled_upper": ""
+    }
+  ],
+  "source_hold": "HTML Table 1 test-score count 19 in assessment efficacy and evaluation (n=12) conflicts with literal per-study count; not used; supplement/PDF reconciliation required. No source error asserted."
+}

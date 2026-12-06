@@ -1,0 +1,5 @@
+reference,admitted_D,source_url,locator,reported_contrast
+41,?,https://doi.org/10.1007/978-3-031-35731-2_24,Prior acquisition manifest HOLD; full text unavailable in preserved sources,Unresolved comparator adaptivity
+42,0,https://doi.org/10.3389/feduc.2024.1435483,"Method, Procedure and Materials, p. 4",Both groups practiced with the adaptive learning technology; co-regulation is the comparison factor.
+48,1,https://doi.org/10.3390/info14040245,"Section 4.3, p. 10; section 6, p. 13",ARGeo vs ARGeoITS; comparator explicitly lacks ITS module.
+51,0,https://files.eric.ed.gov/fulltext/ED623402.pdf,"PDF p. 3, Figure 2 and reported comparison",Both arms use ITS; baseline lacks worked examples and self-explanation.

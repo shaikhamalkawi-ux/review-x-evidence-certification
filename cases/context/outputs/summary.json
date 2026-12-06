@@ -1,0 +1,59 @@
+{
+  "source_sha256": "0434c8919556da27ef2af7f97a3b29d3014ceb27fde05ec090b357f2b450714e",
+  "education_html_sha256": "6911517ca89c4f42d25b243d12dd946182cb7125358cedba59a0bf0f2239e782",
+  "rows": 1334,
+  "fields": 71,
+  "clusters": 195,
+  "report_label_title_pairs": 202,
+  "post_rows": 1041,
+  "follow_up_rows": 293,
+  "post_clusters": 189,
+  "follow_up_clusters": 27,
+  "follow_up_report_pairs": 30,
+  "both_window_report_pairs": 18,
+  "exact_duplicate_rows": 9,
+  "duplicate_periods": {
+    "Follow_up": 5,
+    "Post": 4
+  },
+  "unique_rows_after_exact_dedup": 1325,
+  "post_rows_after_exact_dedup": 1037,
+  "follow_up_rows_after_exact_dedup": 288,
+  "study_cluster_majority": {
+    "A_small_group": 22,
+    "B_both_windows": 21,
+    "C_reading_only": 19,
+    "any_reading": 21,
+    "AB": 17,
+    "AC": 16,
+    "BC": 16,
+    "ABC": 13,
+    "AB_any_reading": 13
+  },
+  "strict_majority_threshold": 14,
+  "small_group_reading_follow_up_same_row_count": 246,
+  "small_group_reading_follow_up_same_row_cluster_count": 17,
+  "register_grid": {
+    "queries": 48,
+    "unary_present": 48,
+    "pairwise_present": 32,
+    "exact_present": 29,
+    "unary_unsupported": 19,
+    "pairwise_unsupported": 3
+  },
+  "cluster_grid": {
+    "queries": 9360,
+    "unary_present": 322,
+    "pairwise_present": 320,
+    "exact_present": 320,
+    "unary_unsupported": 2,
+    "pairwise_unsupported": 0
+  },
+  "independent_sql_grid_checks": 9408,
+  "independent_sql_majority_checks": 27,
+  "dedup_grid_checks": 9408,
+  "dedup_majority_checks": 27,
+  "study_name_keys": 217,
+  "report_name_keys": 224,
+  "scope": "Appendix H raw coded rows and author-declared study clusters only; not the exact meta-analytic selection, intervention identities, independently recoded primary studies, effects, or universal absence."
+}

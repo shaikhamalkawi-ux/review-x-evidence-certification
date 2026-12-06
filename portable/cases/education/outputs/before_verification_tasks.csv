@@ -1,0 +1,13 @@
+claim_id,unit_id,block_id,source_locator,task
+before_absence,REF41,REF41,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41,RECHECK_EXAMINED_AMBIGUITY
+before_absence,REF42,REF42,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42,RECHECK_EXAMINED_AMBIGUITY
+before_absence,REF48,REF48,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48,RECHECK_EXAMINED_AMBIGUITY
+before_absence,REF51,REF51,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51,RECHECK_EXAMINED_AMBIGUITY
+before_at_least_2,REF41,REF41,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41,RECHECK_EXAMINED_AMBIGUITY
+before_at_least_2,REF42,REF42,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42,RECHECK_EXAMINED_AMBIGUITY
+before_at_least_2,REF48,REF48,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48,RECHECK_EXAMINED_AMBIGUITY
+before_at_least_2,REF51,REF51,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51,RECHECK_EXAMINED_AMBIGUITY
+before_at_most_2,REF41,REF41,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41,RECHECK_EXAMINED_AMBIGUITY
+before_at_most_2,REF42,REF42,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42,RECHECK_EXAMINED_AMBIGUITY
+before_at_most_2,REF48,REF48,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48,RECHECK_EXAMINED_AMBIGUITY
+before_at_most_2,REF51,REF51,https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51,RECHECK_EXAMINED_AMBIGUITY

@@ -1,0 +1,4 @@
+claim_id,unit_id,block_id,source_locator,task
+after_absence,REF41,REF41,https://doi.org/10.1007/978-3-031-35731-2_24; Publisher abstract only; remaining comparator adaptivity unresolved,NOT_REQUIRED_FOR_CURRENT_STATE
+after_at_least_2,REF41,REF41,https://doi.org/10.1007/978-3-031-35731-2_24; Publisher abstract only; remaining comparator adaptivity unresolved,RECHECK_EXAMINED_AMBIGUITY
+after_at_most_2,REF41,REF41,https://doi.org/10.1007/978-3-031-35731-2_24; Publisher abstract only; remaining comparator adaptivity unresolved,NOT_REQUIRED_FOR_CURRENT_STATE

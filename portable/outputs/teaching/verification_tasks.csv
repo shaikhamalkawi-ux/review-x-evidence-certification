@@ -1,0 +1,6 @@
+claim_id,unit_id,block_id,source_locator,task
+G1,U3,B3,Example row 3,CHECK_UNEXAMINED
+M1,U5,B5,Example row 5,NOT_REQUIRED_FOR_CURRENT_STATE
+P1,U3,B3,Example row 3,NOT_REQUIRED_FOR_CURRENT_STATE
+T1,U4,B4,Example row 4,CHECK_UNEXAMINED
+T2,U3,B3,Example row 3,NOT_REQUIRED_FOR_CURRENT_STATE

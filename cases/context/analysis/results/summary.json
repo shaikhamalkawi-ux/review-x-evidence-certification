@@ -1,0 +1,35 @@
+{
+  "source_sha256": "0434c8919556da27ef2af7f97a3b29d3014ceb27fde05ec090b357f2b450714e",
+  "scope": "Fixed 27 follow-up clusters of raw Appendix H; no claim about selected meta-analysis or distinct interventions",
+  "observed": {
+    "n": 27,
+    "A": 22,
+    "B": 21,
+    "C": 19,
+    "AB": 17,
+    "AC": 16,
+    "BC": 16,
+    "ABC": 13
+  },
+  "single_margin_profiles": 241,
+  "single_margin_bounds": [
+    8,
+    19
+  ],
+  "pairwise_margin_profiles": 2,
+  "pairwise_margin_bounds": [
+    13,
+    14
+  ],
+  "full_joint_bounds": [
+    13,
+    13
+  ],
+  "strict_majority_threshold": 14,
+  "full_joint_state": "nonmajority",
+  "minimum_negative_cluster_witness_size": 14,
+  "first_loss_radius": 1,
+  "critical_single_cluster_withdrawals": 14,
+  "all_single_cluster_withdrawals": 27,
+  "closed_form_small_n_family_checks": 6270
+}

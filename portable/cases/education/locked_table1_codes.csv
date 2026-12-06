@@ -1,0 +1,29 @@
+row,reference,study_suffix,subject,weeks_display,comparator,stage_display
+1,29,,Computer science,7,T,8
+2,44,,Math,1,M,8
+3,45,,Math,8,N,10
+4,46,a,Math,1,M,8
+5,46,b,Math,0,M,7
+6,27,,Language,25,N,10
+7,30,,Science,1,T,8
+8,31,,Language,4,T,High school and middle school
+9,32,,Physics,1,D,11
+10,33,,Science,1,M,HS
+11,34,,Math,16,M,9
+12,49,,Math,20,M,7; 8
+13,28,a,Math,1,T,8
+14,28,b,Language,1,M,8
+15,35,,Math,0,M,9
+16,47,,Language,1,N,4
+17,50,,Math,4,M,9
+18,36,,Physics,1,D,HS
+19,37,,Physics,4,D,HS
+20,53,,Math,5,T,3; 4
+21,51,,Math,1,M,6; 7; 8
+22,38,,Language,6,T,5
+23,39,,Math,1,T,9
+24,40,,Math,30,T,12
+25,41,,Math,1,D,10
+26,42,,Math,1,M,5
+27,48,,Math,2,D,9
+28,43,,Math,8,N,HS

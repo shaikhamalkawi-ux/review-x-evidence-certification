@@ -1,0 +1,12 @@
+# Source gate — Learned Publishing case
+
+Ang, C.-S., Ito, S., Cleland, J. (first online 13 December 2025). Beyond the Map: Considering Reporting Quality to Strengthen Scoping Reviews. DOI: 10.1002/leap.2036. Publisher: https://onlinelibrary.wiley.com/doi/10.1002/leap.2036 . Source location: Table 1, rows 1–5, and Section 3.3 (study aims and totals). Retrieved from indexed publisher HTML in the present session, 2026-12-06. The original source article declares CC BY-NC. These are selected factual counts, transcribed for private research verification, with full attribution; no source full text is redistributed. Exact publisher-file hash and visual PDF confirmation unavailable. The original supplement `leap2036-sup-0001-Tables.docx` is listed in the publisher's supporting information but not retrieved. Direct publisher fetch and direct download were unavailable. The case is post-hoc and conditional on the published counts and five-strand partition. The exact observed intersections are unknown. The three fields are within their stratum denominators, and their totals reconcile to Section 3.3. The HTML table's test-score count 19 for a group of 12 cannot be used as a per-study count without reconciliation; HOLD, excluded, no allegation of error. No human or independent semantic recoding, no clinical/educational effect estimates, no review-efficiency or journal-error-rate claims. This is not a probability analysis.
+
+## Literature connections admitted
+- Ang et al., 10.1002/leap.2036 (reporting quality, QuADS): direct complementary scope and published-margin case.
+- Dunford, Rosenblum and Hunter (2024), 10.1002/leap.1600 (bibliography integrity checks): distinguish existence/metadata/status of a cited source from logical support and sufficiency of the claim.
+- Koo and Lu (2026), 10.1002/leap.2066 (RPT opinion): relate claim-to-source traceability to a reproducible claim certificate, not a measure of author responsibility.
+- Hu, Zheng and Wong (2026), 10.1002/leap.2081 (opinion): connect portable verification signals to machine-readable witnesses; no claimed adoption or reviewer time benefits.
+- Yoon, Chung, Schalk and Kim (2021), 10.1002/leap.1349 (study of data citation guidelines): support specificity and verifiability of source locators, not a comparative performance benchmark.
+
+No other journal citations added merely for venue alignment. The adopted R26 and R40R2 candidate remain protected. R41 is a journal-fit evidence extension, not a submission-ready manuscript.

@@ -1,0 +1,325 @@
+{
+  "schema": "review-x/count-certificate/1",
+  "tool_version": "R18-rc1",
+  "scientific_baseline": "R17",
+  "register_sha256": "72ca38f26aef402e64142ad13aafad51424a64a2acba6bb8ff2727c0e7f83fc4",
+  "fields": [
+    "claim_id",
+    "claim",
+    "scope",
+    "source_version",
+    "rule",
+    "threshold",
+    "unit_id",
+    "block_id",
+    "match",
+    "examined",
+    "source_locator"
+  ],
+  "register": [
+    [
+      "before_absence",
+      "No D comparison outside physics among disputed references",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "absence",
+      "",
+      "REF41",
+      "REF41",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41"
+    ],
+    [
+      "before_absence",
+      "No D comparison outside physics among disputed references",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "absence",
+      "",
+      "REF42",
+      "REF42",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42"
+    ],
+    [
+      "before_absence",
+      "No D comparison outside physics among disputed references",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "absence",
+      "",
+      "REF48",
+      "REF48",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48"
+    ],
+    [
+      "before_absence",
+      "No D comparison outside physics among disputed references",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "absence",
+      "",
+      "REF51",
+      "REF51",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51"
+    ],
+    [
+      "before_at_least_2",
+      "At least two disputed D memberships (total D at least five conditional on three common members)",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "ge",
+      "2",
+      "REF41",
+      "REF41",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41"
+    ],
+    [
+      "before_at_least_2",
+      "At least two disputed D memberships (total D at least five conditional on three common members)",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "ge",
+      "2",
+      "REF42",
+      "REF42",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42"
+    ],
+    [
+      "before_at_least_2",
+      "At least two disputed D memberships (total D at least five conditional on three common members)",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "ge",
+      "2",
+      "REF48",
+      "REF48",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48"
+    ],
+    [
+      "before_at_least_2",
+      "At least two disputed D memberships (total D at least five conditional on three common members)",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "ge",
+      "2",
+      "REF51",
+      "REF51",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51"
+    ],
+    [
+      "before_at_most_2",
+      "At most two disputed D memberships (total D at most five conditional on three common members)",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "le",
+      "2",
+      "REF41",
+      "REF41",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41"
+    ],
+    [
+      "before_at_most_2",
+      "At most two disputed D memberships (total D at most five conditional on three common members)",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "le",
+      "2",
+      "REF42",
+      "REF42",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42"
+    ],
+    [
+      "before_at_most_2",
+      "At most two disputed D memberships (total D at most five conditional on three common members)",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "le",
+      "2",
+      "REF48",
+      "REF48",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48"
+    ],
+    [
+      "before_at_most_2",
+      "At most two disputed D memberships (total D at most five conditional on three common members)",
+      "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "R24 frozen education case; before targeted primary-report review",
+      "le",
+      "2",
+      "REF51",
+      "REF51",
+      "?",
+      "1",
+      "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51"
+    ]
+  ],
+  "cards": [
+    {
+      "claim_id": "before_absence",
+      "claim": "No D comparison outside physics among disputed references",
+      "scope": "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "source_version": "R24 frozen education case; before targeted primary-report review",
+      "rule": "absence",
+      "threshold": 0,
+      "units": 4,
+      "blocks": 4,
+      "lower": 0,
+      "upper": 4,
+      "unknown": 4,
+      "state": "UNRESOLVED",
+      "gap_state": "UNRESOLVED_GAP",
+      "radius_status": "NOT_APPLICABLE_UNRESOLVED",
+      "withdrawal_radius": "",
+      "critical_blocks_json": "[]",
+      "loss_witness_json": "[]",
+      "reporting_sentence": "Within the declared 4-unit fixed cohort, the match count is bounded by [0, 4]. The count <= 0 claim is unresolved. Conditional on coding, scope and declared completion domains; not a search-completeness or quality certificate."
+    },
+    {
+      "claim_id": "before_at_least_2",
+      "claim": "At least two disputed D memberships (total D at least five conditional on three common members)",
+      "scope": "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "source_version": "R24 frozen education case; before targeted primary-report review",
+      "rule": "ge",
+      "threshold": 2,
+      "units": 4,
+      "blocks": 4,
+      "lower": 0,
+      "upper": 4,
+      "unknown": 4,
+      "state": "UNRESOLVED",
+      "gap_state": "",
+      "radius_status": "NOT_APPLICABLE_UNRESOLVED",
+      "withdrawal_radius": "",
+      "critical_blocks_json": "[]",
+      "loss_witness_json": "[]",
+      "reporting_sentence": "Within the declared 4-unit fixed cohort, the match count is bounded by [0, 4]. The count >= 2 claim is unresolved. Conditional on coding, scope and declared completion domains; not a search-completeness or quality certificate."
+    },
+    {
+      "claim_id": "before_at_most_2",
+      "claim": "At most two disputed D memberships (total D at most five conditional on three common members)",
+      "scope": "Four disputed mathematics-reference memberships only; other 24 study rows fixed in the reconciliation; common physics members 32, 36, 37 add 3 to total D; no five-total constraint.",
+      "source_version": "R24 frozen education case; before targeted primary-report review",
+      "rule": "le",
+      "threshold": 2,
+      "units": 4,
+      "blocks": 4,
+      "lower": 0,
+      "upper": 4,
+      "unknown": 4,
+      "state": "UNRESOLVED",
+      "gap_state": "",
+      "radius_status": "NOT_APPLICABLE_UNRESOLVED",
+      "withdrawal_radius": "",
+      "critical_blocks_json": "[]",
+      "loss_witness_json": "[]",
+      "reporting_sentence": "Within the declared 4-unit fixed cohort, the match count is bounded by [0, 4]. The count <= 2 claim is unresolved. Conditional on coding, scope and declared completion domains; not a search-completeness or quality certificate."
+    }
+  ],
+  "tasks": [
+    {
+      "claim_id": "before_absence",
+      "unit_id": "REF41",
+      "block_id": "REF41",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_absence",
+      "unit_id": "REF42",
+      "block_id": "REF42",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_absence",
+      "unit_id": "REF48",
+      "block_id": "REF48",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_absence",
+      "unit_id": "REF51",
+      "block_id": "REF51",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_at_least_2",
+      "unit_id": "REF41",
+      "block_id": "REF41",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_at_least_2",
+      "unit_id": "REF42",
+      "block_id": "REF42",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_at_least_2",
+      "unit_id": "REF48",
+      "block_id": "REF48",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_at_least_2",
+      "unit_id": "REF51",
+      "block_id": "REF51",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_at_most_2",
+      "unit_id": "REF41",
+      "block_id": "REF41",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 41",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_at_most_2",
+      "unit_id": "REF42",
+      "block_id": "REF42",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 42",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_at_most_2",
+      "unit_id": "REF48",
+      "block_id": "REF48",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 48",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    },
+    {
+      "claim_id": "before_at_most_2",
+      "unit_id": "REF51",
+      "block_id": "REF51",
+      "source_locator": "https://doi.org/10.1038/s41539-025-00320-7; Table 1 p. 3 and comparison narrative p. 4; ref 51",
+      "task": "RECHECK_EXAMINED_AMBIGUITY"
+    }
+  ]
+}

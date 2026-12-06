@@ -1,0 +1,5 @@
+category,table_rows,narrative_count,table_refs,narrative_refs,table_only,narrative_only,set_match
+T,8,8,28;29;30;31;38;39;40;53,28;29;30;31;38;39;40;53,,,True
+D,5,5,32;36;37;41;48,32;36;37;42;51,41;48,42;51,False
+M,11,11,28;33;34;35;42;44;46;49;50;51,28;33;34;35;41;44;46;48;49;50,42;51,41;48,False
+N,4,4,27;43;45;47,27;43;45;47,,,True

@@ -1,0 +1,9 @@
+quantity,published,raw_workbook,status
+Overall effect rows,1334,1334,MATCH
+Study clusters,195,195,MATCH
+Short-term selected effect rows,1030,1041,DIFFERENT_SCOPE_OR_SELECTION_HOLD
+Follow-up selected effect rows,195,293,DIFFERENT_SCOPE_OR_SELECTION_HOLD
+Follow-up study clusters,27,27,NUMERIC_MATCH_UNIT_QUALIFIED
+Both windows among follow-up,22,21,DIFFERENT_SCOPE_OR_SELECTION_HOLD
+Small-group among follow-up,22,22,NUMERIC_MATCH_UNIT_QUALIFIED
+Reading only among follow-up,19,19,NUMERIC_MATCH_UNIT_QUALIFIED

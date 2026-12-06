@@ -1,0 +1,80 @@
+{
+  "original_profiles": 16,
+  "compatible_profiles": 2,
+  "withdrawal_subsets": 8,
+  "outside_physics_bounds_before": [
+    0,
+    4
+  ],
+  "outside_physics_bounds_after": [
+    1,
+    2
+  ],
+  "total_D_after_conditional_on_common_members": [
+    4,
+    5
+  ],
+  "cards_checked": 6,
+  "register_rows": 24,
+  "phase_results": {
+    "before": {
+      "register_sha256": "72ca38f26aef402e64142ad13aafad51424a64a2acba6bb8ff2727c0e7f83fc4",
+      "cards": [
+        {
+          "claim_id": "before_absence",
+          "lower": 0,
+          "upper": 4,
+          "state": "UNRESOLVED",
+          "withdrawal_radius": "",
+          "critical_blocks_json": "[]"
+        },
+        {
+          "claim_id": "before_at_least_2",
+          "lower": 0,
+          "upper": 4,
+          "state": "UNRESOLVED",
+          "withdrawal_radius": "",
+          "critical_blocks_json": "[]"
+        },
+        {
+          "claim_id": "before_at_most_2",
+          "lower": 0,
+          "upper": 4,
+          "state": "UNRESOLVED",
+          "withdrawal_radius": "",
+          "critical_blocks_json": "[]"
+        }
+      ]
+    },
+    "after": {
+      "register_sha256": "6970227238f2382a38a45d239faf13847966df824b2f41e151011ed3b34f4f5c",
+      "cards": [
+        {
+          "claim_id": "after_absence",
+          "lower": 1,
+          "upper": 2,
+          "state": "CERTIFIED_FALSE",
+          "withdrawal_radius": 1,
+          "critical_blocks_json": "[\"REF48\"]"
+        },
+        {
+          "claim_id": "after_at_least_2",
+          "lower": 1,
+          "upper": 2,
+          "state": "UNRESOLVED",
+          "withdrawal_radius": "",
+          "critical_blocks_json": "[]"
+        },
+        {
+          "claim_id": "after_at_most_2",
+          "lower": 1,
+          "upper": 2,
+          "state": "CERTIFIED_TRUE",
+          "withdrawal_radius": 1,
+          "critical_blocks_json": "[\"REF42\",\"REF51\"]"
+        }
+      ]
+    }
+  },
+  "scope": "Computational replay of retained R24 coding only; no semantic re-extraction"
+}

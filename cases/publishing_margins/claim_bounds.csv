@@ -1,0 +1,43 @@
+scope,n,predicate,threshold,lower,upper,state,pooled_lower,pooled_upper
+Perceptions and experiences,31,quantitative,16,23,23,CERTIFIED_TRUE,,
+Perceptions and experiences,31,questionnaire,16,28,28,CERTIFIED_TRUE,,
+Perceptions and experiences,31,correlation,16,19,19,CERTIFIED_TRUE,,
+Perceptions and experiences,31,quantitative & questionnaire,16,20,23,CERTIFIED_TRUE,,
+Perceptions and experiences,31,quantitative & correlation,16,11,19,UNRESOLVED,,
+Perceptions and experiences,31,questionnaire & correlation,16,16,19,CERTIFIED_TRUE,,
+Perceptions and experiences,31,quantitative & questionnaire & correlation,16,8,19,UNRESOLVED,,
+Innovation in assessment methods,24,quantitative,13,22,22,CERTIFIED_TRUE,,
+Innovation in assessment methods,24,questionnaire,13,14,14,CERTIFIED_TRUE,,
+Innovation in assessment methods,24,correlation,13,9,9,CERTIFIED_FALSE,,
+Innovation in assessment methods,24,quantitative & questionnaire,13,12,14,UNRESOLVED,,
+Innovation in assessment methods,24,quantitative & correlation,13,7,9,CERTIFIED_FALSE,,
+Innovation in assessment methods,24,questionnaire & correlation,13,0,9,CERTIFIED_FALSE,,
+Innovation in assessment methods,24,quantitative & questionnaire & correlation,13,0,9,CERTIFIED_FALSE,,
+Comparative effectiveness,15,quantitative,8,15,15,CERTIFIED_TRUE,,
+Comparative effectiveness,15,questionnaire,8,7,7,CERTIFIED_FALSE,,
+Comparative effectiveness,15,correlation,8,13,13,CERTIFIED_TRUE,,
+Comparative effectiveness,15,quantitative & questionnaire,8,7,7,CERTIFIED_FALSE,,
+Comparative effectiveness,15,quantitative & correlation,8,13,13,CERTIFIED_TRUE,,
+Comparative effectiveness,15,questionnaire & correlation,8,5,7,CERTIFIED_FALSE,,
+Comparative effectiveness,15,quantitative & questionnaire & correlation,8,5,7,CERTIFIED_FALSE,,
+Assessment efficacy and evaluation,12,quantitative,7,12,12,CERTIFIED_TRUE,,
+Assessment efficacy and evaluation,12,questionnaire,7,9,9,CERTIFIED_TRUE,,
+Assessment efficacy and evaluation,12,correlation,7,7,7,CERTIFIED_TRUE,,
+Assessment efficacy and evaluation,12,quantitative & questionnaire,7,9,9,CERTIFIED_TRUE,,
+Assessment efficacy and evaluation,12,quantitative & correlation,7,7,7,CERTIFIED_TRUE,,
+Assessment efficacy and evaluation,12,questionnaire & correlation,7,4,7,UNRESOLVED,,
+Assessment efficacy and evaluation,12,quantitative & questionnaire & correlation,7,4,7,UNRESOLVED,,
+Educational impact,7,quantitative,4,6,6,CERTIFIED_TRUE,,
+Educational impact,7,questionnaire,4,4,4,CERTIFIED_TRUE,,
+Educational impact,7,correlation,4,4,4,CERTIFIED_TRUE,,
+Educational impact,7,quantitative & questionnaire,4,3,4,UNRESOLVED,,
+Educational impact,7,quantitative & correlation,4,3,4,UNRESOLVED,,
+Educational impact,7,questionnaire & correlation,4,1,4,UNRESOLVED,,
+Educational impact,7,quantitative & questionnaire & correlation,4,0,4,UNRESOLVED,,
+All five strands,89,quantitative,45,78,78,CERTIFIED_TRUE,78,78
+All five strands,89,questionnaire,45,62,62,CERTIFIED_TRUE,62,62
+All five strands,89,correlation,45,52,52,CERTIFIED_TRUE,52,52
+All five strands,89,quantitative & questionnaire,45,51,57,CERTIFIED_TRUE,51,62
+All five strands,89,quantitative & correlation,45,41,52,UNRESOLVED,41,52
+All five strands,89,questionnaire & correlation,45,26,46,UNRESOLVED,25,52
+All five strands,89,quantitative & questionnaire & correlation,45,17,46,UNRESOLVED,14,52

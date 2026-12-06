@@ -1,0 +1,1527 @@
+{
+  "cell_order": [
+    "000",
+    "001",
+    "010",
+    "011",
+    "100",
+    "101",
+    "110",
+    "111"
+  ],
+  "interpretation": "Hypothetical admissible completions, not observed study-level data.",
+  "witnesses": {
+    "Perceptions and experiences::quantitative": {
+      "lo_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ],
+      "hi_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ]
+    },
+    "Perceptions and experiences::questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ],
+      "hi_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ]
+    },
+    "Perceptions and experiences::correlation": {
+      "lo_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ],
+      "hi_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ]
+    },
+    "Perceptions and experiences::quantitative & questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ],
+      "hi_witness": [
+        3,
+        0,
+        5,
+        0,
+        0,
+        0,
+        4,
+        19
+      ]
+    },
+    "Perceptions and experiences::quantitative & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        8,
+        3,
+        0,
+        9,
+        11
+      ],
+      "hi_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ]
+    },
+    "Perceptions and experiences::questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        8,
+        0,
+        0,
+        3,
+        4,
+        16
+      ],
+      "hi_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ]
+    },
+    "Perceptions and experiences::quantitative & questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        8,
+        0,
+        3,
+        12,
+        8
+      ],
+      "hi_witness": [
+        0,
+        0,
+        8,
+        0,
+        3,
+        0,
+        1,
+        19
+      ]
+    },
+    "Innovation in assessment methods::quantitative": {
+      "lo_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ],
+      "hi_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ]
+    },
+    "Innovation in assessment methods::questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ],
+      "hi_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ]
+    },
+    "Innovation in assessment methods::correlation": {
+      "lo_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ],
+      "hi_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ]
+    },
+    "Innovation in assessment methods::quantitative & questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ],
+      "hi_witness": [
+        2,
+        0,
+        0,
+        0,
+        8,
+        0,
+        5,
+        9
+      ]
+    },
+    "Innovation in assessment methods::quantitative & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        2,
+        10,
+        0,
+        5,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ]
+    },
+    "Innovation in assessment methods::questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        2,
+        0,
+        1,
+        9,
+        12,
+        0
+      ],
+      "hi_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ]
+    },
+    "Innovation in assessment methods::quantitative & questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        2,
+        0,
+        1,
+        9,
+        12,
+        0
+      ],
+      "hi_witness": [
+        0,
+        0,
+        2,
+        0,
+        10,
+        0,
+        3,
+        9
+      ]
+    },
+    "Comparative effectiveness::quantitative": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ]
+    },
+    "Comparative effectiveness::questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ]
+    },
+    "Comparative effectiveness::correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ]
+    },
+    "Comparative effectiveness::quantitative & questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ]
+    },
+    "Comparative effectiveness::quantitative & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ]
+    },
+    "Comparative effectiveness::questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        2,
+        5
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ]
+    },
+    "Comparative effectiveness::quantitative & questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        2,
+        5
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        6,
+        0,
+        7
+      ]
+    },
+    "Assessment efficacy and evaluation::quantitative": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ]
+    },
+    "Assessment efficacy and evaluation::questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ]
+    },
+    "Assessment efficacy and evaluation::correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ]
+    },
+    "Assessment efficacy and evaluation::quantitative & questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ]
+    },
+    "Assessment efficacy and evaluation::quantitative & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ]
+    },
+    "Assessment efficacy and evaluation::questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        5,
+        4
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ]
+    },
+    "Assessment efficacy and evaluation::quantitative & questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        5,
+        4
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        7
+      ]
+    },
+    "Educational impact::quantitative": {
+      "lo_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3
+      ],
+      "hi_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "Educational impact::questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3
+      ],
+      "hi_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "Educational impact::correlation": {
+      "lo_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3
+      ],
+      "hi_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "Educational impact::quantitative & questionnaire": {
+      "lo_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3
+      ],
+      "hi_witness": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4
+      ]
+    },
+    "Educational impact::quantitative & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        3
+      ],
+      "hi_witness": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "Educational impact::questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        3,
+        2,
+        1
+      ],
+      "hi_witness": [
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0,
+        3
+      ]
+    },
+    "Educational impact::quantitative & questionnaire & correlation": {
+      "lo_witness": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        3,
+        0
+      ],
+      "hi_witness": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4
+      ]
+    },
+    "All five strands::quantitative": {
+      "lo_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      "hi_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      }
+    },
+    "All five strands::questionnaire": {
+      "lo_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      "hi_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      }
+    },
+    "All five strands::correlation": {
+      "lo_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      "hi_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      }
+    },
+    "All five strands::quantitative & questionnaire": {
+      "lo_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      "hi_witness": {
+        "Perceptions and experiences": [
+          3,
+          0,
+          5,
+          0,
+          0,
+          0,
+          4,
+          19
+        ],
+        "Innovation in assessment methods": [
+          2,
+          0,
+          0,
+          0,
+          8,
+          0,
+          5,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          4
+        ]
+      }
+    },
+    "All five strands::quantitative & correlation": {
+      "lo_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          0,
+          8,
+          3,
+          0,
+          9,
+          11
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          0,
+          2,
+          10,
+          0,
+          5,
+          7
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          3
+        ]
+      },
+      "hi_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      }
+    },
+    "All five strands::questionnaire & correlation": {
+      "lo_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          3,
+          4,
+          16
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          1,
+          9,
+          12,
+          0
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          2,
+          5
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          5,
+          4
+        ],
+        "Educational impact": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      "hi_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          0,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          3
+        ]
+      }
+    },
+    "All five strands::quantitative & questionnaire & correlation": {
+      "lo_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          0,
+          8,
+          0,
+          3,
+          12,
+          8
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          1,
+          9,
+          12,
+          0
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          2,
+          5
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          5,
+          4
+        ],
+        "Educational impact": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3,
+          3,
+          0
+        ]
+      },
+      "hi_witness": {
+        "Perceptions and experiences": [
+          0,
+          0,
+          8,
+          0,
+          3,
+          0,
+          1,
+          19
+        ],
+        "Innovation in assessment methods": [
+          0,
+          0,
+          2,
+          0,
+          10,
+          0,
+          3,
+          9
+        ],
+        "Comparative effectiveness": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          6,
+          0,
+          7
+        ],
+        "Assessment efficacy and evaluation": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          2,
+          7
+        ],
+        "Educational impact": [
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          4
+        ]
+      }
+    }
+  }
+}
