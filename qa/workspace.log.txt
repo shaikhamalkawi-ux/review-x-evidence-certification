@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "workspace_browser_assertion_groups": 35,
+  "independent_aggregate_margin_families": 7564,
+  "published_bounds_matched": 42,
+  "linked_endpoint_witnesses_matched": 2,
+  "no_external_requests": true,
+  "no_page_errors": true,
+  "mode": "local exact HTML/script assets; not live navigation"
+}
