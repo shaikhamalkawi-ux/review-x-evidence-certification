@@ -4,9 +4,10 @@ REVIEW-X evaluates explicitly declared descriptive count claims within a **fixed
 
 ## Try the application
 
-- **Guided demo** (no installation): the [GitHub Pages application URL](https://shaikhamalkawi-ux.github.io/review-x-evidence-certification/) serves `docs/index.html` once Pages deployment is enabled. **Deployment status: awaiting configuration and live verification.** Repository: [REVIEW-X](https://github.com/shaikhamalkawi-ux/review-x-evidence-certification).
-- **Full local tool:** open `docs/claim-audit.html` directly in a browser. It is the exact R18 portable HTML. Load the teaching example or import a CSV, confirm the fixed cohort, calculate and export a portable JSON certificate. No backend, external analytics or account is needed. The certificate includes the full register and source locators: only share if permitted.
-- **Guided demo locally:** from repository root run `python -m http.server 8000`, then open `http://localhost:8000/docs/`. The page starts with four nonmatches and one unknown; change the last code to 0 or 1. Switch to the published education case to compare pre-check and post-check bounds. The latter is a fixed four-reference reconciliation, not a claim about every paper in the discipline.
+- **[Open REVIEW-X in your browser](https://shaikhamalkawi-ux.github.io/review-x-evidence-certification/)** — the primary HTML application, no installation or Python required. GitHub Pages reported successful deployment on 6 December 2026 (scientific snapshot `4fd582fe92bbc89523ec423e7e2136c521776c21`); the project owner confirmed both public links open.
+- **[Full CSV audit](https://shaikhamalkawi-ux.github.io/review-x-evidence-certification/claim-audit.html)** — the preserved R18 portable HTML. It can also be opened as the downloaded `docs/claim-audit.html` offline. Load the example or import a CSV, confirm the fixed cohort, calculate and export a JSON certificate. Calculations run locally; the exported certificate contains the register and source locators, so share only permitted material.
+- **Quick start:** the guided page starts with four verified nonmatches and one unknown. Change the last code to 0 or 1 and compare the count bounds and gap status. Switch to the published education case to compare pre-check and post-check bounds. It is a fixed four-reference reconciliation, not a claim about every paper in the discipline.
+- **[Pinned scientific snapshot](https://github.com/shaikhamalkawi-ux/review-x-evidence-certification/tree/4fd582fe92bbc89523ec423e7e2136c521776c21)** — original public code/data snapshot used for the manuscript; Python is for scientific replay and independent certificate checking, not the primary interface.
 
 ## Verify the application and worked examples
 
@@ -34,7 +35,7 @@ For the education worked case run `python portable/cases/education/build_registe
 - Historical R26 code-only archive (218 files) and private reconstruction materials are retained outside this public release. The initial broad historical-tree upload was not completed; this repository instead exposes the reviewed current application, analysis code and selected self-contained worked cases. The original historical archive identity gate is preserved, not bypassed. A public DOI and a final release tag have not yet been assigned.
 - `provenance/`: source rights, attribution, acquisition instructions and release-scope boundaries.
 
-The manuscript line used to prepare this release is R41. The original R18 engine has not been changed; the new beginner interface calls it directly. Neither a published manuscript nor journal acceptance is asserted. This public-release tree contains no third-party full texts, private PDFs, private Drive links, author-review manuscript, author contacts, credentials, or private research ZIPs.
+The public scientific snapshot was prepared with manuscript R41. The later R42 journal-adaptation candidate cites this snapshot and the deployed HTML application; numerical methods and results are unchanged. The original R18 engine has not been changed; the new beginner interface calls it directly. Neither a published manuscript nor journal acceptance is asserted. This public-release tree contains no third-party full texts, private PDFs, private Drive links, author-review manuscript, author contacts, credentials, or private research ZIPs.
 
 ## Citation and license
 

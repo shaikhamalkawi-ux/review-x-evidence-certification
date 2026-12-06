@@ -1,13 +1,9 @@
-# GitHub publication checklist (repository created; Pages pending)
+# Application deployment
 
-Verified public repository: `shaikhamalkawi-ux/review-x-evidence-certification`.
-Intended Pages URL: `https://shaikhamalkawi-ux.github.io/review-x-evidence-certification/`.
-The repository exists and is public; the Pages address is a planned destination, not yet a verified live link. The connected GitHub integration has write access; retain all earlier project files in the private Google Drive root. The reviewed current application and scientific replay files have been copied to the repository. The historical archive is retained privately. Do not upload the private full R41 package. Select a software license only after copyright-holder approval. Source data terms are separate.
+- Public repository: https://github.com/shaikhamalkawi-ux/review-x-evidence-certification
+- Primary HTML application: https://shaikhamalkawi-ux.github.io/review-x-evidence-certification/
+- Deployment source: `main`, `/docs`, branch-based GitHub Pages.
+- Initial deployed scientific snapshot: `4fd582fe92bbc89523ec423e7e2136c521776c21`.
+- [GitHub Pages workflow run](https://github.com/shaikhamalkawi-ux/review-x-evidence-certification/actions/runs/47643992857): build, deploy and report-build-status succeeded on 6 December 2026; owner confirmed the two public links open. Automated scientific conformance was performed on the exact local release files; no claim of independently measured live browser usability.
 
-GitHub Pages configuration: Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, folder `/docs` → Save. Once GitHub reports deployment, open the Pages URL without signing in; test the default teaching case, the published before/after example, the full CSV audit and certificate export. Confirm public repository visibility separately. Record the exact commit identifier and release tag, if assigned. Add a stable DOI only after a real archive deposit and DOI assignment. Update the README status and verify the two links before adding them to the manuscript Data and Code Availability statement.
-
-Proposed English manuscript wording, **only after actual verification**:
-
-> The REVIEW-X source code, independent certificate checker, source-specific data provenance and selected reproducible worked cases are publicly available in the versioned repository at [verified repository URL]. A browser-based guided demonstration and full CSV audit interface are available at [verified GitHub Pages URL]. The application computes locally and exports the declared register and conditional audit; it does not validate semantic coding or search completeness. The repository provides permitted original CC0 labels, attributed derived registers and source links for other inputs. Full-text snapshots and mixed-rights private archival materials are not redistributed. Cite the exact commit/release and source identifiers. Some historical inputs or intermediate archives remain external or unavailable; the self-contained worked-case replay should not be described as complete historical reproduction.
-
-Do not place the planned URLs or the above wording in a submitted manuscript before verifying both are publicly accessible. The R41 manuscript and 36-page supplement remain unchanged. Prepare the next justified editorial revision only after public links exist. Keep essential proofs and definitions in the supplement; move only redundant tables, machine-readable records, and test logs whose public repository replacement is actually available. Do not infer that the publisher permits unlimited supplement substitution without checking its current author instructions.
+The primary interface is static HTML/JavaScript. Python is for independent scientific reproduction and certificate checking. Keep the application and scientific snapshot links in README and manuscript availability statements. Before changing the app, run the selected replay and browser tests; preserve previous commits and verify deployment. No DOI or final software license has been assigned. Do not upload private archives, full texts or mixed-rights original sources.
