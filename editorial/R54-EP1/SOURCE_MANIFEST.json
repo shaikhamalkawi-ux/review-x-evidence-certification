@@ -145,8 +145,8 @@
       "bytes": 10757
     },
     "core_supplement.pdf": {
-      "sha256": "01430d6b018247012374d86fb52627cc98d85766c57816d822d23bf4fe44a821",
-      "bytes": 365075
+      "sha256": "7964290166be723dbf7213f242a62bf16cbc070a496338903817097331c92615",
+      "bytes": 364921
     },
     "references_apa.tex": {
       "sha256": "e1f3c0b1976d9231862fcf567a3239366296e150c2a134a90f06c2f6bab0db1f",
@@ -317,8 +317,8 @@
       "bytes": 1378
     },
     "technical_archive.pdf": {
-      "sha256": "53351b71dfea6f702638fc7ce440c55f55efafbef75e7ac60344fb5ed8b8a948",
-      "bytes": 507881
+      "sha256": "d6194d84700f5dd3e0ddac3532bd91b061320498dbdab0b82e056f08e859fcad",
+      "bytes": 507574
     }
   }
 }
