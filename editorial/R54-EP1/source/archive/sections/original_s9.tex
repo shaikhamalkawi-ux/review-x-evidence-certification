@@ -1,0 +1,23 @@
+\section{Reverse-deletion comparator and arithmetic checks}\label{oldsec:s9}
+For each of the 204 archived disclosure-objective cases, the comparator starts with the full additional determinate reference assignments. Persistent unknowns remain unknown. For the value objective, the four deterministic orders are row-major, reversed row-major, field-major and reversed field-major. For the row objective, each item consists of all additional determinate codes in a row; the deterministic orders are row-major, its reversal, increasing and decreasing numbers of eligible codes (row-index tie break). Twenty permutations generated with Python's pseudorandom generator and seeds 20261204--20261223 supplement each deterministic set. The complete result retains every permutation, including zero-disclosure cases. Seed use fixes a comparison schedule rather than an assumed probability distribution over optimal witnesses.
+
+The checker reconstructs the initial patterns from the frozen masks and row traces, evaluates every compatible local bit assignment, checks the complete witness against the reference three-state vector and exact unresolved endpoints, and retests every retained deletion unit. It reconstructs counts separately from the incremental comparator; the exact optimum benchmark is the verified portable certificate and, for the full PFAL value case, the separate direct counting proof. The checks in Table~\ref{tab:greedyqa} are algorithmic conformance counts, not independent experimental samples.
+\begin{table}[!tbp]\centering\small
+\caption{Reverse-deletion verification and generic tool tests.}\label{tab:greedyqa}
+\begin{tabularx}{\linewidth}{Yr}\toprule
+Check & Count\\\midrule
+Archived resource-objective cases &204\\
+Order-specific witnesses checked &4,896\\
+Claim-state and unresolved-endpoint checks &29,856\\
+Disclosed codes checked against the archived register &52,183\\
+Single-unit irreducibility checks &36,996\\
+Order-specific witnesses attaining the exact optimum &4,851\\
+Synthetic exhaustive-subset cases &160\\
+Verified rational-bound transfers &16\\\bottomrule
+\end{tabularx}
+\end{table}
+The high count of exact greedy matches is dominated by the 100 partial masks per objective and must not be read as a general success probability. In the Jupyter full value case the four deterministic costs are 360, 313, 365 and 302 in the stated order; the 20 seeded costs range from 315 to 343. The exact 299-code witness improves the best tested greedy witness by three. The full PFAL row case reaches its minimum of 346 in three deterministic orders; none of the 20 seeded orders attains it. The full PFAL value and Jupyter row cases tie their exact minima in all 24 orders. No runtime, labor or new source-coding test is implied.
+
+The solver-free implementation in \texttt{greedy\_disclosure.py} supports the same binary registers, two disclosure modes and unit value or row objectives. Without a proof it uses a conservative zero lower bound; this does not imply a zero-cost witness exists. A previously verified rational lower-bound certificate can be transferred only when the input fingerprint, cost and mode match. An altered or inconsistent certificate is rejected by the checker. Exhaustive enumeration on 160 small synthetic cases confirms the witness and reported interval, with a separate explicit $A\lor(B\land C)$ example demonstrating strict separation of subset-minimality and minimum cardinality. The example is a logical illustration, not an additional empirical case. The supplied batch script and independent verifier reproduce the order-specific witness register and summary.
+
+

@@ -1,0 +1,37 @@
+\section{Finite-table transfer and persistent ambiguity}\label{oldsec:s4}
+The additional test uses the exact byte-checked Zenodo 15226809 forms archive (146 markdown members). Parse one matching heading per field and its response until the next heading or separator. Normalize case and whitespace only. The field $A$ has 34 ones, 96 zeros and 16 unresolved responses; $B$ has 60 ones and 86 literal nonmatches; $C$ has 26 ones and 120 literal nonmatches. Here $B$ and $C$ refer only to exact ``developed solution'' and ``tool'' labels. No primary-study semantic coding is performed. Preserve the original responses and member locators in the trace. An examined ambiguity retains both binary values; a separate examined flag distinguishes it from an outstanding read.
+
+For each $b,c\in\{0,1\}$ let $q_{bc}=\mathbf{1}\{B=b,C=c\}$. The local tables use $q_{bc}$, $Aq_{bc}$ and $(2A-1)q_{bc}$ for scope presence, collaborator presence and signed majority. Together with $A$, $2A-1$, $B$ and $C$, these define the sixteen predicates. The actual full-archive bounds are shown in Table~\ref{tab:jc}. Presence is a strict positive count. A majority margin of zero is false for the strict predicate, and absence of a scope does not define a percentage.
+\begin{table}[!htbp]\centering\small
+\caption{Full-archive scope and collaborator bounds by literal code combination.}\label{tab:jc}
+\begin{tabular}{lrrll}\toprule
+$(B,C)$ & Forms & Yes bounds & Presence & Majority margin / state\\\midrule
+$(0,0)$ &80&11--19&$\T$&$[-58,-42]$, $\F$\\
+$(0,1)$ &6&0--2&$\U$&$[-6,-2]$, $\F$\\
+$(1,0)$ &40&15--19&$\T$&$[-10,-2]$, $\F$\\
+$(1,1)$ &20&8--10&$\T$&$[-4,0]$, $\F$\\\bottomrule
+\end{tabular}\end{table}
+
+Mask sorted member paths using Python's sampling without replacement and seed $128000+1000\ell+i$ for $\ell=0,1,2,3$ corresponding to 15, 37, 73, 146 forms and $i=0,\ldots,99$ for the partial masks ($i=0$ for the full mask). Visit sorted masked forms in two field orders. An ordinary sequential whole-form policy reads all three fields after entering a form; a per-field policy checks for all-certified status before each field. The directed policy additionally checks functional relevance against each unresolved claim before reading a field. All three policies stop if every component is certified and otherwise visit the remaining masked forms. A read returns the archived value or ambiguity, never an assumed outcome. This is not a comparison with a policy having an oracle for the unresolved reference state.
+
+The functional-relevance proposition and exclusive-or counterexample in \ref{oldsec:s17.4} justify the skip policy. The toolkit distinguishes remaining relevant unexamined fields, dispensable fields for the declared claim vector and examined ambiguities.
+
+Table~\ref{oldtab:s7} records the additional arithmetic verification.
+\begin{table}[!tbp]\centering\small
+\caption{Additional arithmetic verification; counts refer to algorithmic checks, not independent reviews.}
+\label{oldtab:s7}
+\begin{tabularx}{\linewidth}{Yr}\toprule
+Check & Passed\\\midrule
+Independent source-heading parsing and field-code comparison &438\\
+Truth-table entries checked against algebraic formulas &128\\
+Mask definitions verified &301\\
+Full policy traces replayed using histogram extrema &1,806\\
+Claim-state and endpoint checks &28,896\\
+Read events matched &221,767\\
+Skip events matched &5,861\\
+Exhaustive Boolean table coordinate decisions &20,736\\
+Cartesian refinement invariance checks &8,544\\
+Random signed global completion tests &400\\\bottomrule
+\end{tabularx}\end{table}
+The verifier enumerates matching tuple pairs independently of the directed policy implementation, recomputes aggregate extrema from domain histograms, and matches all recorded reads and skips. Synthetic tests cover all 256 Boolean tables on three binary coordinates across all 27 nonempty product domains, and explicit global completions for small signed-table cases. These checks verify arithmetic under declared inputs, not correctness of the primary researchers' semantic coding.
+

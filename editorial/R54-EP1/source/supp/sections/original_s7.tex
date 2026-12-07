@@ -1,0 +1,29 @@
+\section{Retrospective disclosure witness and exact minimum checks}\label{oldsec:s7}
+The Jupyter disclosure test fixes 146 forms, three fields, 16 predicates and 301 masks. The two targets are all states, and states plus unresolved endpoints. Unmasked codes remain fixed; masked determinate values may be revealed. Ambiguous values remain unknown; their examined status stays in the full register.
+
+Group masked rows only when their initial/reference patterns and complete option menus (gains and costs) match. For a pattern $a$ of multiplicity $n_a$ and each subset $p$ of its determinate coordinates, compute the resulting partial pattern, the cost $d_{ap}$, and the local gain vector $g_{ap}$. An integer variable $x_{ap}\ge0$ gives the number of rows allocated to that option. The row constraints become $\sum_p x_{ap}=n_a$; the gain constraints are $\sum_{a,p}g_{ap}x_{ap}\ge r$. Every allocation can be expanded to row-specific witnesses, and every row-specific witness gives an allocation with the same cost. Unmasked rows are already included in the initial bounds. This aggregation is a finite computational symmetry, not an assertion of shared data provenance or study independence.
+
+A numerical linear relaxation proposes nonnegative multipliers, represented as integers $Y_j$ over denominator $D=10^6$; negative proposals are replaced by zero. An integer optimizer proposes a witness. The exact lower-bound numerator is
+\begin{equation}
+ H=\sum_jY_jr_j+\sum_a n_a\min_p\left(Dd_{ap}-\sum_jY_jg_{ap,j}\right).
+\end{equation}
+For every feasible integer allocation, its cost is at least $\lceil H/D\rceil$. The verifier independently enumerates all compatible binary local assignments, computes the initial and fully examined endpoints, confirms each disclosed value against the archived row, and checks the states, required endpoints and witness cost. It then independently enumerates every possible disclosure subset in each group and evaluates $H$ by integer arithmetic. Nonnegative multiplier and feasibility checks are mandatory; the verifier does not use the optimizer or the audit engine. Equality with the ceiling certifies the minimum under the declared objective, irrespective of whether the proposed multipliers were optimal. If equality fails, the verified feasible cost and integer lower bound delimit the optimum. No such gap remains in this panel.
+
+Table~\ref{tab:discloseqa} records the disclosure-specific verification checks.
+\begin{table}[!htbp]\centering\small
+\caption{Reproducibility and minimum-size certificates for both disclosure modes. All counts refer to the same archived register, not independent reviews.}\label{tab:discloseqa}
+\begin{tabularx}{\linewidth}{Yr}\toprule
+Check & Passed\\\midrule
+Feasible row-specific witnesses &602/602\\
+Exact minimum-size lower-bound certificates &602/602\\
+Independent claim state and endpoint record checks &9,632/9,632\\
+Disclosed values independently checked against reference code &38,977\\
+Partial masks with strictly fewer disclosed values than full disclosure, each mode &300/300\\\bottomrule
+\end{tabularx}
+\end{table}
+
+Partial state-only witnesses touch 12,493 of 12,500 masked form incidences; endpoint-preserving witnesses touch all 12,500. The full witness touches 146 forms. These minimize values, not forms. The 422 determinate values differ from 438 examined fields (16 ambiguous). Cost 299 is retrospective, not a prospective read count.
+
+The Python entry point \texttt{src/run\_disclosure.py} uses SciPy optimization to generate row-specific witnesses, multipliers and output tables. The standalone \texttt{src/verify\_disclosure.py} uses only Python integer arithmetic and the preserved input register, with no optimizer dependency. Both scripts operate on the local package. The files \texttt{disclosure\_runs.csv}, \texttt{witness\_values.csv}, \texttt{claim\_states.csv} and \texttt{rational\_duals.json} provide the per-mask certificate data. The full-mask witness is also extractable using the mask identifier \texttt{146\_000}. Preserve these files with the exact source version and complete register; report the applicable mode and do not infer source completeness or bias from a smaller witness.
+
+

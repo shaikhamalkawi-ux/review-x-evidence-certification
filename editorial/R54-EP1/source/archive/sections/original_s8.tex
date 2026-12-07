@@ -1,0 +1,23 @@
+\section{Portable disclosure implementation and cross-archive checks}\label{oldsec:s8}
+The portable disclosure proposer accepts examined and initial registers, integer tables, mode and coordinate/row costs. The independent checker verifies admissible subsets, endpoints, rational bound, each value/locator and total cost. Hashes identify inputs, not their semantic truth. Non-tight bounds remain intervals.
+
+Table~\ref{tab:portable} separates the verified generic lower bound from the feasible cost.
+\begin{table}[!tbp]\centering\small
+\caption{Cross-archive disclosure verification, endpoint-preserving mode. The generic lower bound and feasible cost are shown separately where necessary. The PFAL full value minimum additionally uses the direct proof in \ref{oldsec:s14}.}\label{tab:portable}
+\begin{tabularx}{\linewidth}{Yrrrr}\toprule
+Archive, panel and objective & Cases & Lower & Feasible & Generic exact\\\midrule
+PFAL partial, values &100&16&16&100\\
+PFAL partial, rows &100&8&8&100\\
+PFAL full, values &1&691&692&0\\
+PFAL full, rows &1&346&346&1\\
+Jupyter full, values &1&299&299&1\\
+Jupyter full, rows &1&146&146&1\\\bottomrule
+\end{tabularx}
+\end{table}
+The PFAL reference trace is preserved from the original joint-availability trace; the 100 study-label mask definitions are retained from the original plant-factory policy test. The six predicates are reconstructed and checked against the earlier full margins (36, 6 and 1 for presence of energy, water and their conjunction; $-617$, $-677$, $-687$ for the corresponding strict-majority margins). The full mask uses the same six predicates and all 689 eligible treatment rows. The earlier 100 masks retain the unmasked values at zero additional disclosure cost. The Jupyter reference specification and 146-form trace are retained without recoding. The all-form row-count minimum is 146; its row-only optimized solution discloses 391 values, which need not be minimum under that objective. The value-minimum witness instead discloses 299. No joint Pareto-optimality claim follows in general from either objective alone. For PFAL the two full minima are achieved simultaneously by the checked value-minimum witness.
+
+The independent checker verifies all 204 certificates (1,244 claim-state and endpoint records; 2,106 disclosed values). The PFAL full value case returns $[691,692]$ generically, with a separate counting proof of 692. In 240 synthetic checks (one to three binary fields and rows, both modes, integer costs), exhaustive subset enumeration confirms every certified interval; 203 are exact. All 1,024 tested modifications of digests, costs, multipliers, locators or values are rejected. These are conformance checks, not proof of adversarial security, user usability or a polynomial-time optimizer.
+
+The generator is \texttt{disclosure\_optimize.py}; the checker is \texttt{disclosure\_verify.py}. The guide includes a worked PFAL example and a cost object. The batch scripts \texttt{src/run\_transfer.py} and \texttt{src/verify\_transfer.py} generate and recheck the certificates. Earlier fixed-case calculations remain in the byte-preserved lineage; retain the complete evidence register.
+
+

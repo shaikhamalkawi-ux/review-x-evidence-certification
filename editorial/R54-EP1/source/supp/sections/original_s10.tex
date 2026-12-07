@@ -1,0 +1,30 @@
+\section{Evidence-block withdrawal and guarded disclosure}\label{oldsec:s10}\label{sec:withdrawsup}
+The two full-cohort cases use the unchanged source traces, finite predicates, all-unknown initial patterns and endpoint-preserving minimum witnesses described above. The PFAL partition is defined by the archived \texttt{Study No.} field; Jupyter uses one form per block. These identifiers do not establish independence. A withdrawal restores additional codes in the selected block to their initial domains; row membership remains fixed. The nominal guard also retains all unresolved reference endpoints, but withdrawal is required to preserve only determinate states that survive every single-block withdrawal in the full archive. The method uses the original row-major order, without choosing among alternative orders after seeing the results. The accompanying CSV files contain exact block maps and per-claim radii, and the JSON records contain row-specific witnesses and all critical block identifiers. Table~\ref{tab:withdrawdetails} reports the full and guarded first-loss radii for the PFAL claims. The separate Jupyter records preserve the full list of 16 predicate margins and the persistent unresolved $B0C1$ presence predicate; the unprotected determinate claim is $B1C1$ collaboration majority (136 critical forms, upper bound zero before withdrawal).
+\begin{table}[!htbp]\centering\small
+\caption{PFAL first number of block withdrawals that loses a nominal determinate certificate. The selected value-minimum witness has radius one for each claim.}\label{tab:withdrawdetails}
+\begin{tabularx}{\linewidth}{Yrrr}\toprule
+Claim & Full & Minimum & Guarded\\\midrule
+Energy present&10&1&2\\
+Energy majority&30&1&2\\
+Water present&4&1&2\\
+Water majority&32&1&2\\
+Joint present&1&1&1\\
+Joint majority&33&1&3\\\bottomrule
+\end{tabularx}\end{table}
+The guarded witnesses disclose 720 PFAL flags in 373 rows and 372 Jupyter codes in 146 forms. They are feasible and inclusion-minimal in the stated code-deletion family; no minimum-size claim is made for the guard. The full-register irreparable PFAL joint presence certificate identifies label 67. Even with full evidence, no additional archived flags can guarantee presence under withdrawal of that block. In the Jupyter archive, one ambiguity remains unresolved before and after compression; the guard is not a guarantee that the interval of that claim remains unchanged after withdrawal.
+
+The independent checker builds each nominal witness from archived values and source locators, expands every single-block withdrawal directly, and recomputes local extrema by enumerating compatible assignments, without using the incremental calculation. It checks the largest-loss radius and its attaining block set. Synthetic finite tables with arbitrary signed integer contributions, partial initial domains and examined ambiguities exercise the formula against every block subset. Table~\ref{tab:withdrawqa} reports the checks; these are deterministic conformance tests, not additional review samples.
+\begin{table}[H]\centering\small
+\caption{Withdrawal-specific computational checks.}\label{tab:withdrawqa}
+\begin{tabularx}{\linewidth}{Yr}\toprule
+Check & Count\\\midrule
+Explicit single-block scenarios &813\\
+Claim--block bounds/state checks &9,258\\
+Witness codes checked against archived values and locators &3,883\\
+Generated finite-table cases &120\\
+Exhaustive subset comparisons &2,456\\
+Guarded archived single-code irreducibility checks &1,092\\
+Guarded synthetic single-code irreducibility checks &306\\\bottomrule
+\end{tabularx}\end{table}
+Run \texttt{src/run\_withdrawal.py} and \texttt{src/verify\_withdrawal.py} from the research archive root; the former reads the fixed transfer certificates and produces the block maps, witnesses and summary, and the latter checks them by explicit finite-domain arithmetic. The standalone \texttt{withdrawal\_audit.py} takes a specification, matching reference and initial CSVs, and a matching \texttt{unit\_id,block\_id} CSV. It does not infer groups or estimate error probabilities. The optional existing witness is verified against the full register before comparison. This mode is for fixed-archive robustness diagnosis, not for declaring a source unreliable.
+

@@ -1,0 +1,26 @@
+\section{Exact threshold-state mode and resource audit}\label{oldsec:s5}
+For a fixed claim, let $V_{ci}=\{f_{ci}(z):z\in D_i\}$, with integer minimum $v_{ci}^-$. The set of other-row sums is the support of the sum of their finite sets. To compute it without enumerating all completions, begin with the integer bitset $B=1$ (the singleton sum 0). For each row $r\ne i$, replace it by the bitwise OR of $B$ shifted left by $v-v_{cr}^-$ for every $v\in V_{cr}$. The bitset after the final row represents sums relative to $\sum_{r\ne i}v_{cr}^-$. This follows by induction from the support recurrence $H' = \{h+v:h\in H,\,v\in V_{cr}\}$. A crossing is feasible exactly when the bitset contains an attainable sum in the integer crossing band in Eq.~\eqref{moved:eq:crossing}. The implementation caches repeated local images and sum-support combinations. Negative contributions pose no issue because the shifts are relative to the local minimum. Space grows with the integer span rather than only with the number of rows; this is a pseudo-polynomial reachability calculation. An explicit span cap of 200,000 steps prevents unbounded bitset growth. If an intersecting band cannot be checked within this cap, the conservative decision is to retain the field. The local-value rule does not require this global computation.
+
+The counterexample in \ref{oldsec:s17.5} distinguishes state-only preservation from endpoint preservation. The tool labels this mode \texttt{THRESHOLD\_STATE\_ONLY}; its bounds may be wider than after full examination.
+
+The paired Jupyter replay keeps the previously defined 301 masks, two orders, sixteen predicates, archived values and row order unchanged. The exact rule is compared with the same-order local and sequential policies already recorded; all outcomes, including zero extra savings, are retained. The independent verifier constructs explicit matched pairs and other-row sum sets rather than bitsets, compares every event and recalculates the final states and endpoints. A further comparison checks that the actual ordered read and skip lists match those of the retained local-policy trace. The earlier functional-relevance computations are retained in the earlier archive and not claimed to be newly reproduced by this extension.
+Table~\ref{tab:thresholdqa} summarizes the exact threshold-state arithmetic checks.
+\begin{table}[!tbp]\centering\small
+\caption{Threshold-state replay and arithmetic verification. Counts are computational checks, not independent reviews.}\label{tab:thresholdqa}
+\begin{tabularx}{\linewidth}{Yr}\toprule
+Check & Passed or observed\\\midrule
+Paired exact-policy replays &602\\
+Claim state and recorded endpoint checks &9,632\\
+Matched read/skip events &75,876\\
+Reads matched to retained local policy &70,015\\
+Skips matched to retained local policy &5,861\\
+Additional threshold-only skips (observed) &0\\
+Cap fallbacks (observed) &0\\
+Exhaustive matched-completion relevance comparisons in 500 signed test cases &3,124\\
+Synthetic state comparisons &2,062\\
+Strictly stronger threshold decisions at unresolved predicate--coordinate comparisons (synthetic) &106\\
+Browser/Python card comparisons &150\\
+Browser template cells checked &48\\\bottomrule
+\end{tabularx}\end{table}
+The synthetic cases also verify a genuine integer-support hole, changed endpoints with unchanged state, and conservative cap fallback. The exact method is not selected as the default based on synthetic benefits. In the partial-mask panel, both sequential and local policies and the threshold policy open 12,500 masked forms per order. Table~\ref{moved:tab:resource} and \ref{oldsec:s19.5} give the break-even comparison without imposing unmeasured weights. No time saving or reduction in primary-document access is asserted. Neither the exact extension nor the browser parity tests constitute an external human validation.
+

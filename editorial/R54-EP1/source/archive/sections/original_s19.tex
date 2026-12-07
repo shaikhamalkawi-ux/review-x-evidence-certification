@@ -1,0 +1,115 @@
+\section{Additional evaluation results and diagnostics}\label{oldsec:s19}
+\subsection{The unit and the unresolved candidate set matter}\label{oldsec:s19.1}
+In PV forecasting, the archive contains 441 day-ahead, 439 intra-hour and 256 intra-day records. Day-ahead is the leading category under record weighting and equal-group weighting, but the minimum group-deletion radius to loss differs: 1 versus 14 labels. In potassium fertilization, the archived mean response is positive under both weightings; first sign loss requires 116 versus 109 crop labels and 34 versus 32 soil-carbon labels. These are exact fixed-margin sensitivity results, not evidence of predictive or agronomic superiority. The mapping crosswalk matches 19, 36 and 38 of the 38 final rows in the first, second and final phase worksheets, respectively. The distinct snowballing route prevents interpreting first-phase absence as erroneous selection. Two final rows share a paper ID despite different titles, requiring an ID crosswalk check.
+
+Table~\ref{tab:real} reports the unresolved cases; the overall one-shot margin of 350 and SMR margin of 3 illustrate why a subgroup cannot inherit the overall certificate. \ref{oldsec:s4} defines the literal Jupyter codes.
+
+
+
+The SMR best-case depths (31 supporters or 33 opponents) follow from \ref{oldsec:s2.1}; the unrestricted worst case is 63. Table~\ref{tab:pf} gives PFAL row counts; ten study labels have energy values and four have water values. Label 67 contains the sole joint-row witness.
+
+\subsection{Claim-level replay and the negative priority result}\label{oldsec:s19.2}
+Table~\ref{tab:replay} gives the random-mask results: 86.08\% initially certified, with all 17 observed-only discrepancies unresolved and no certified disagreement. The chronological masks contained 64 certified and ten unresolved pairs, with no observed-only discrepancy. \ref{oldsec:s3.2} reports the negative title-priority result and conditional depth comparison. All 400 random-mask absence cases require ruling out every unresolved candidate under the unrestricted initial family.
+
+\subsection{Membership-first and field-directed verification}\label{oldsec:s19.3}
+Membership revelation alone settles 148 of the 515 unresolved random-mask pairs; 367 remain. Table~\ref{tab:tasks} reports the joint work for all 37 predicates, rather than summing duplicate checks across claims. The direct sequential comparator does not reduce the aggregate field count versus full extraction in these masks, because at least one unresolved absence claim still requires every masked candidate to be assessed. Verified membership and shared field extraction reduce the detailed code count to 648, a difference of 10,142 (93.99\% of the full detailed-field count). Both workflows still require 6,300 membership checks in the random-mask scenario. If membership has unit cost $c_m$ and field coding cost $c_f$, a simplified task-cost comparison is $6{,}300c_m+10{,}790c_f$ versus $6{,}300c_m+648c_f$, with any extra coordination cost added separately. The break-even extra cost is $10{,}142c_f$. No empirical values of these costs are imposed; access, reading, verification and administration time are unmeasured.
+
+
+
+In PFAL, all six predicates are certified initially in 92 masks. In eight masks the joint-presence witness is hidden; the observed-only result incorrectly indicates absence, while the envelope is unresolved. These eight masks account for the verification tasks. All policies recover the complete six-predicate vector. Relative to the stronger 306-field comparator, energy-first uses 134 fewer field codes (43.79\%) and water-first 133 fewer (43.46\%). Both orders yield the same certified vector and differ by one field code; the preferred order is case-specific. Figure~\ref{moved:fig:results} compares these counts with the Jupyter partial-mask and SYNERGY label replays, using separate resource axes rather than a pooled efficiency measure.
+
+\begin{figure}[!htbp]
+\centering\includegraphics[width=\linewidth]{figures/results.pdf}
+\caption{Archived task counts across the four replay settings. (A) Acceptance: each policy additionally requires 6,300 membership checks. (B) PFAL: membership is known; the full-extraction count of 14,324 is not plotted on the sequential-policy axis. (C) Jupyter: 300 partial masks; ABC and CBA are two fixed orders, with all six orders in the field-order sensitivity table. (D) SYNERGY: both policies require 5,778 label determinations across 900 overlapping masks. Axes represent separate resources; neither a pooled performance estimate nor measured time or cost is implied.}\label{moved:fig:results}
+\end{figure}
+
+\subsection{Transfer to signed conditional claims with ambiguous answers}\label{oldsec:s19.4}
+The Jupyter forms contain 34 literal yes responses, 96 literal no responses and 16 ambiguous responses to the collaborator question. The 16 predicates have ten true, five false and one unresolved state after full archived examination. Specifically, among the six forms with $B=0,C=1$, none is coded yes and two remain ambiguous; the collaboration-presence margin is $[0,2]$. Therefore neither absence nor presence is certified, whereas the strict majority predicate is false because its upper signed margin is $-2$. The exact label combination is not a substantive classification of all software tools or developed solutions. Table~\ref{moved:tab:jupytertransfer} reports the matched-mask read counts for the initial two field orders.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Software-engineering transfer test: read counts over matched masks. Both sequential comparators equal the full-read count because the archive itself has an unresolved predicate.}
+\label{moved:tab:jupytertransfer}
+\begin{tabular}{lrrrr}\toprule
+Masked forms & Masks & Sequential$^a$ & Directed $ABC$ & Directed $CBA$\\\midrule
+15 &100&4,500&4,295&3,434\\
+37 &100&11,100&10,874&9,054\\
+73 &100&21,900&21,678&19,827\\\midrule
+Partial-mask total &300&37,500&36,847&32,315\\
+146 &1&438&435&418\\\bottomrule
+\multicolumn{5}{p{0.92\linewidth}}{\footnotesize $^a$ Per order; both the whole-form and per-field sequential stopping comparators give these counts.}\\
+\end{tabular}
+\end{table}
+
+All 1,806 policy runs preserve the full 16-component state vector, including the unresolved component and its exact endpoints. Over the 300 partial masks, the $ABC$ and $CBA$ directed policies reduce reads by 653 (1.74\%) and 5,185 (13.83\%), respectively, against their same-order per-field comparators. The $ABC$ policy gives no saving in 29 partial masks; the $CBA$ policy reduces reads in all 300 partial masks. Neither increases reads in this case. The full-mask scenario shows reductions from 438 to 435 and 418 reads. Unlike the larger acceptance reduction, these results demonstrate modest and order-sensitive benefits in a case with persistent ambiguity. They do not justify a generally preferred field order. The two label fields must be examined to establish relevance for the ambiguous subgroup, and reading more ambiguous responses cannot certify absence. The task logs distinguish every simulated read and skip. Counts do not measure actual reading, access, coordination or verification cost.
+
+\subsection{Does exact threshold relevance justify its extra computation?}\label{oldsec:s19.5}
+The paired comparison in \ref{oldsec:s5} (Table~\ref{tab:thresholdqa}) found no additional skips from exact threshold relevance, despite the strictly stronger synthetic rule. Local-value relevance remains the default; no new validation sample or measured computation benefit is implied.
+
+\begin{table}[!htbp]\centering\small
+\caption{Order sensitivity and separate resource counts for the 300 partial Jupyter masks. Openings are distinct masked forms within each mask, summed across masks. The same sequential count applies to every order because one predicate remains unresolved even after full examination.}\label{moved:tab:resource}
+\begin{tabular}{lrrrrr}\toprule
+Policy / order & Forms opened & $A$ reads & $B$ reads & $C$ reads & Total reads\\\midrule
+Sequential &12,500&12,500&12,500&12,500&37,500\\
+Directed $ABC$ &12,500&12,500&12,304&12,043&36,847\\
+Directed $ACB$ &12,500&12,500&11,742&12,304&36,546\\
+Directed $BAC$ &12,500&12,493&12,500&12,043&37,036\\
+Directed $BCA$ &12,500&7,898&12,500&12,493&32,891\\
+Directed $CAB$ &12,500&11,917&11,742&12,500&36,159\\
+Directed $CBA$ &12,500&7,898&11,917&12,500&32,315\\
+Adaptive relevance count &12,500&12,497&12,304&12,043&36,844\\\bottomrule
+\end{tabular}\end{table}
+
+Table~\ref{moved:tab:resource} separates field reads from form openings. Every policy opens all masked forms. Under a declared additive resource model, the cost is $w_o O_p+\sum_jw_jN_{pj}+h_p$, with form-opening cost $w_o$, field costs $w_j$, policy overhead $h_p$, and observed counts $O_p,N_{pj}$. With equal opening costs and overhead, $CBA$ costs less than $ABC$ exactly when $4{,}602w_A+387w_B>457w_C$. No cost values or labor times were measured. Across the six orders, field-count reductions range from 464 (1.24\%) to 5,185 (13.83\%). The adaptive rule saves 656 reads (1.75\%), only three more than $ABC$. $CBA$ attains the retrospective fixed-order minimum in all 300 partial masks, tying $BCA$ in seven; all eight policies preserve the reference states and unresolved endpoints over all 301 masks. This suggests establishing scope before reading its associated response in this example, not a universally optimal order. \ref{oldsec:s6} records the adaptive rule, mask-wise ties and full-order results.
+
+\subsection{Minimal disclosure is not minimal prospective verification}\label{oldsec:s19.6}
+On the same Jupyter registers, the two disclosure modes count additional determinate values, not ambiguous reads. All 602 witnesses attain independently checked integer lower bounds. Table~\ref{moved:tab:disclosure} gives the results.
+\begin{table}[!tbp]\centering\small
+\caption{Minimum post-hoc disclosure sizes in the Jupyter archive. The partial panel sums additional values across 300 overlapping masks; the all-form mask is reported separately. Counts exclude persistent ambiguous values, which are not imputed.}\label{moved:tab:disclosure}
+\begin{tabularx}{\linewidth}{Yrrr}\toprule
+Panel and witness requirement & All determinate & Minimum & Reduction (\%)\\\midrule
+Partial, states only &36,180&19,048&47.35\\
+Partial, states and unresolved endpoints &36,180&19,331&46.57\\
+All forms, states only &422&299&29.15\\
+All forms, states and unresolved endpoints &422&299&29.15\\\bottomrule
+\end{tabularx}
+\end{table}
+Endpoint preservation requires 283 more values across 300 partial masks. The full 299-value witness touches 146 forms; all 16 ambiguous answers remain unknown. The 418 $CBA$ reads and 299 post-hoc values are different resources.
+
+\subsection{Portable certificates and the distinction between values and rows}\label{oldsec:s19.7}
+The resource objective in the disclosure optimization in Supplement Eq.~\eqref{eq:disclosure} need not be limited to a count of disclosed values. Let $K_{ip}$ be the set of newly disclosed coordinates in row $i$ under pattern $p$, and let $w_j$ and $h$ be declared nonnegative integer costs, not all zero. Replace the objective coefficient by
+\begin{equation}
+ d_{ip}=\sum_{j\in K_{ip}}w_j+h\,\mathbf{1}\{K_{ip}\ne\varnothing\}.
+ \label{moved:eq:rowcost}
+\end{equation}
+The same necessary and sufficient constraints and rational lower-bound inequality hold: the proof only requires fixed costs for each local pattern and feasible integer allocations. Grouping requires matching initial/reference patterns and complete gain/cost menus, as in \ref{oldsec:s7}. With $w_j=1,h=0$ the objective counts values; with $w_j=0,h=1$ it counts rows containing newly disclosed values. A row-only optimum need not be value-minimal; the rows are not necessarily distinct publications or independent studies. Other integer weights describe a declared resource model rather than measured costs. The generic implementation returns a feasible upper bound and verified integer lower bound; only equality establishes optimality. It accepts one to eight binary fields with arbitrary complete integer local tables under the same Cartesian assumptions as above.
+
+The analysis reuses the six PFAL predicates and 100 masks (689 fixed rows), adds an all-row mask, and tests both objectives on Jupyter's full register. Table~\ref{moved:tab:transfer} separates value/row costs. All 204 witnesses are feasible; 203 generic bounds are tight. The PFAL full-value gap of one is closed by the direct proof in \ref{oldsec:s14}.
+\begin{table}[!tbp]\centering\small
+\caption{Post-hoc certificate minima under distinct resource objectives. The PFAL partial panel sums additional disclosure over 100 overlapping masks; full panels are separate. No source-removal or actual reading-cost claim is made.}\label{moved:tab:transfer}
+\begin{tabularx}{\linewidth}{Yrrrr}\toprule
+Archive and panel & All values & Min. values & All rows & Min. rows\\\midrule
+PFAL, partial &14,324&16&7,162&8\\
+PFAL, all rows &1,378&692&689&346\\
+Jupyter, all forms &422&299&146&146\\\bottomrule
+\end{tabularx}
+\end{table}
+For the full PFAL register, absence of a strict majority for each resource indicator requires at least $\lceil689/2\rceil=345$ explicitly disclosed zeros of that indicator: with $z$ known zeros the upper signed margin is $689-2z$. Joint presence additionally requires a row with both indicators fixed to one. These two positive codes cannot overlap the required zero codes. Thus at least $2\cdot345+2=692$ values must be disclosed, and at least $345+1=346$ distinct rows must contribute. The verified 692-value witness touches 346 rows and attains both bounds. The generic integer lower bound of 691 for the value objective is insufficient on its own, so the exact minimum is claimed here using this case-specific proof, not the numerical solver or a rounded certificate gap.
+
+In the PFAL partial panel, 92 masks require no additional values; the remaining eight require two known positive availability flags on one row. The post-hoc witness constructor knows their archived locations, unlike the earlier prospective replay. The aggregate of 16 values must not be compared as an attainable prospective extraction count against the earlier 172 directed reads. In Jupyter, the separate row objective proves that all 146 forms are required even though the value objective needs only 299 determinate values. The result clarifies when evidence-card compactness applies to individual codes only and when it extends to rows. It does not permit omission of unselected material from the evidence register. \ref{oldsec:s8} reports exhaustive small-instance and altered-certificate checks.
+
+\subsection{When is exact disclosure optimization useful?}\label{oldsec:s19.8}
+Table~\ref{moved:tab:greedy} compares the exact minima with the first reverse-deletion order and the range over all 24 tested orders. In the 100 PFAL partial masks, every order reaches both resource minima. In the full PFAL register every value-deletion order attains 692, while whole-row deletion attains 346 in three orders and requires up to 351 in the others. All Jupyter whole-form orders retain 146 forms. In contrast, the 24 value-deletion orders retain 302--365 of the 422 known codes, compared with the proven optimum of 299. The original row-major order retains 360, whereas reverse field-major retains 302. The exact method therefore reduces the first witness by 61 values (16.94\%), but improves the best tested greedy witness by only three values (0.99\%). None of the 24 Jupyter value orders reaches the minimum. \ref{oldsec:s9} records the corresponding arithmetic checks. Exact optimization resolves a genuine cardinality gap here, but its additional computation may not always be worthwhile.
+\begin{table}[!htbp]\centering\small
+\caption{Exact minima and subset-minimal reverse deletion with identical claim-state and unresolved-endpoint requirements. Partial PFAL totals are summed over the 100 overlapping masks; all four deterministic and 20 seeded orders are retained per objective and mask.}\label{moved:tab:greedy}
+\begin{tabularx}{\linewidth}{Yrrr}\toprule
+Archive and objective & Exact & First & Greedy range\\\midrule
+PFAL partial, values &16&16&16--16\\
+PFAL partial, rows &8&8&8--8\\
+PFAL all, values &692&692&692--692\\
+PFAL all, rows &346&346&346--351\\
+Jupyter all, values &299&360&302--365\\
+Jupyter all, rows &146&146&146--146\\\bottomrule
+\end{tabularx}
+\end{table}
+

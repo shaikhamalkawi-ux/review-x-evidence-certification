@@ -1,0 +1,77 @@
+original,current_document,current_locator,current_page,description
+Supplement S1,Core supplement,S2,3,Original section retained; old S26 split into core and context diagnostics
+Supplement S7,Core supplement,S3,3,Original section retained; old S26 split into core and context diagnostics
+Supplement S10,Core supplement,S4,4,Original section retained; old S26 split into core and context diagnostics
+Supplement S13,Core supplement,S5,5,Original section retained; old S26 split into core and context diagnostics
+Supplement S14,Core supplement,S6,5,Original section retained; old S26 split into core and context diagnostics
+Supplement S16,Core supplement,S7,6,Original section retained; old S26 split into core and context diagnostics
+Supplement S17,Core supplement,S8,7,Original section retained; old S26 split into core and context diagnostics
+Supplement S18,Core supplement,S9,10,Original section retained; old S26 split into core and context diagnostics
+Supplement S25,Core supplement,S10,11,Original section retained; old S26 split into core and context diagnostics
+Supplement S26core,Core supplement,S11,12,Original section retained; old S26 split into core and context diagnostics
+Supplement S27,Core supplement,S12,14,Original section retained; old S26 split into core and context diagnostics
+Supplement S2,Technical archive,A1,1,Original section retained; old S26 split into core and context diagnostics
+Supplement S3,Technical archive,A2,3,Original section retained; old S26 split into core and context diagnostics
+Supplement S4,Technical archive,A3,4,Original section retained; old S26 split into core and context diagnostics
+Supplement S5,Technical archive,A4,6,Original section retained; old S26 split into core and context diagnostics
+Supplement S6,Technical archive,A5,7,Original section retained; old S26 split into core and context diagnostics
+Supplement S8,Technical archive,A6,7,Original section retained; old S26 split into core and context diagnostics
+Supplement S9,Technical archive,A7,8,Original section retained; old S26 split into core and context diagnostics
+Supplement S11,Technical archive,A8,9,Original section retained; old S26 split into core and context diagnostics
+Supplement S12,Technical archive,A9,9,Original section retained; old S26 split into core and context diagnostics
+Supplement S15,Technical archive,A10,10,Original section retained; old S26 split into core and context diagnostics
+Supplement S19,Technical archive,A11,10,Original section retained; old S26 split into core and context diagnostics
+Supplement S20,Technical archive,A12,14,Original section retained; old S26 split into core and context diagnostics
+Supplement S21,Technical archive,A13,15,Original section retained; old S26 split into core and context diagnostics
+Supplement S22,Technical archive,A14,15,Original section retained; old S26 split into core and context diagnostics
+Supplement S23,Technical archive,A15,17,Original section retained; old S26 split into core and context diagnostics
+Supplement S24,Technical archive,A16,18,Original section retained; old S26 split into core and context diagnostics
+Supplement S26context,Technical archive,A17,19,Original section retained; old S26 split into core and context diagnostics
+Supplement S28,Technical archive,A18,20,Original section retained; old S26 split into core and context diagnostics
+Table S1,supp,Table S1,3,Version-specific source identifiers and locators
+Table S2,archive,Table A1,3,All nine partial row states and exact conjunction intervals
+Table S3,archive,Table A2,3,First loss of a fixed certificate under whole-group deletion. Equal-group and equal-record estimands differ
+Table S4,archive,Table A3,4,Random acceptance replay by predicate type; all counts aggregate overlapping masks
+Table S5,archive,Table A4,4,Complete PFAL states under the fixed 689-row cohort
+Table S6,archive,Table A5,5,Full-archive scope and collaborator bounds by literal code combination
+Table S7,archive,Table A6,5,"Additional arithmetic verification; counts refer to algorithmic checks, not independent reviews"
+Table S8,archive,Table A7,6,"Threshold-state replay and arithmetic verification. Counts are computational checks, not independent reviews"
+Table S9,archive,Table A8,7,All fixed orders and the adaptive relevance-count rule. Partial panel: 300 overlapping masks. Full panel: one all-form mask. Every policy opens all masked forms
+Table S10,supp,Table S2,4,"Reproducibility and minimum-size certificates for both disclosure modes. All counts refer to the same archived register, not independent reviews"
+Table S11,archive,Table A9,8,"Cross-archive disclosure verification, endpoint-preserving mode. The generic lower bound and feasible cost are shown separately where necessary. The PFAL full value minimum additionally uses the direct proof in \ref {oldsec:s14}"
+Table S12,archive,Table A10,9,Reverse-deletion verification and generic tool tests
+Table S13,supp,Table S3,5,PFAL first number of block withdrawals that loses a nominal determinate certificate. The selected value-minimum witness has radius one for each claim
+Table S14,supp,Table S4,5,Withdrawal-specific computational checks
+Table S15,archive,Table A11,9,Additional arithmetic checks for the policy-comparison extension
+Table S16,supp,Table S5,6,"Checked value-cost bounds for the nested capped budgets. Protected is the number of determinate claims guaranteed to survive the entire requested budget, not merely their capped target"
+Table S17,archive,Table A12,12,Software-engineering transfer test: read counts over matched masks. Both sequential comparators equal the full-read count because the archive itself has an unresolved predicate
+Table S18,archive,Table A13,12,"Order sensitivity and separate resource counts for the 300 partial Jupyter masks. Openings are distinct masked forms within each mask, summed across masks. The same sequential count applies to every order because one predicate remains unresolved even after full examination"
+Table S19,archive,Table A14,13,"Minimum post-hoc disclosure sizes in the Jupyter archive. The partial panel sums additional values across 300 overlapping masks; the all-form mask is reported separately. Counts exclude persistent ambiguous values, which are not imputed"
+Table S20,archive,Table A15,14,Post-hoc certificate minima under distinct resource objectives. The PFAL partial panel sums additional disclosure over 100 overlapping masks; full panels are separate. No source-removal or actual reading-cost claim is made
+Table S21,archive,Table A16,14,Exact minima and subset-minimal reverse deletion with identical claim-state and unresolved-endpoint requirements. Partial PFAL totals are summed over the 100 overlapping masks; all four deterministic and 20 seeded orders are retained per objective and mask
+Table S22,archive,Table A17,16,Source-claim audit: preprint scope and fixed archived-code predicates. Exact replay is conditional on the declared profile
+Table S23,archive,Table A18,17,"Long-duration majority audit by declared unit, with exact first-loss radii in numbers of paper-label blocks. Any/all refers only to in-scope archived observations"
+Table S24,archive,Table A19,19,Source-representation sensitivity for the absence of non-physics comparisons in the non-intelligent comparator category. All bounds are conditional on the table's subject codes
+Table S25,archive,Table A20,19,Additional table-local diagnostic results. These do not adjudicate primary-study truth; the tolerance profile is hypothetical. Radius counts cited-reference blocks
+Table S26,supp,Table S6,12,"Primary-report evidence for the four disputed comparator memberships. Reference numbers refer to the K--12 review, not to the bibliography of the main article"
+Table S27,supp,Table S7,13,"Complete feasible contingency tables with all observed single and pair counts held fixed. The alternative is a hypothetical count profile, not a set of additional observed studies"
+Table S28,supp,Table S8,13,All 14 nonmatch clusters forming a sufficient and minimum binary-code witness for the fixed-cohort nonmajority. Row locators are anchors; the companion preserves the complete cluster membership and all follow-up rows
+Table S29,archive,Table A21,20,Source-specific projection diagnostics. Unsupported counts refer only to the exact row relation at the declared scope
+Table S30,supp,Table S9,14,"Admitted margins from Ang et al., Table 1. The last column is the sharp bound for $A\cap B$; T/F/U are strict-majority states within the stated row"
+Main Table 1,archive,Table A28,26,"Established foundations and the scope of REVIEW-X. This is a selected conceptual comparison, not an exhaustive priority or performance assessment"
+Main Table 2,archive,Table A29,26,Claim-level action rules; no combined quality score
+Main Table 3,archive,Table A22,21,"Admitted archived cohorts and tested objects. Rows, report IDs and study labels are not interchangeable"
+Main Table 4,archive,Table A23,22,"Selected absence claims; the numbers are bounds on matches, not effects"
+Main Table 5,archive,Table A24,22,Real unresolved evidence: sharp marginal proportion envelopes under the declared optional-inclusion or fixed-binary family. Subgroup extrema are not asserted to be jointly attainable
+Main Table 6,archive,Table A25,22,"Additional screening-register transfer. Counts refer to archived records and overlapping scenarios, not independent reviewer experiments"
+Main Table 7,archive,Table A26,23,"Aggregated retrospective tasks for fixed claim vectors. Counts are repeated tasks across masks, not unique tasks in a live review"
+Main Table 8,main,Table 2,5,"Nominal and single-block withdrawal protection. Each witness preserves the full nominal state vector and unresolved nominal endpoints. A claim is protected only if its determinate state survives every single-block withdrawal. Guarded witness cost is feasible, not proved minimum"
+Main Table 9,archive,Table A30,27,Operational use of the audit alongside the substantive review protocol
+Main Table 10,archive,Table A27,24,"Joint-majority disclosure audit in the 27 follow-up clusters of the author-coded workbook. Successive rows retain more information about the same fixed cohort: first single counts, then pair counts, then linked codes"
+Main Equation 1,main,Equation 1,2,
+Main Equation 2,main,Equation 2,2,
+Main Equation 3,supp,Equation S1,1,Majority proportions and their interpretation
+Main Equation 4,supp,Equation S2,1,Post-hoc disclosure certificates
+Main Equation 5,supp,Equation S3,2,Post-hoc disclosure certificates
+Main Equation 6,supp,Equation S4,2,Withdrawal of verified evidence blocks
+Main Equation 7,supp,Equation S5,2,Withdrawal of verified evidence blocks

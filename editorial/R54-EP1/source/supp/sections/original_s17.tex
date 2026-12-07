@@ -1,0 +1,61 @@
+\section{Additional formal definitions and proofs}\label{oldsec:s17}
+\subsection{Deletion and completion are different perturbations}\label{oldsec:s17.1}
+Use the fixed-additive deletion derivation in \ref{oldsec:s2.1}. In the archived group-deletion cases all groups have positive denominator weights and at least two must remain. Record-weighted and equal-group estimands differ; no claim is made about refitted meta-regression. The following formula specializes \ref{oldsec:s2.1} to known majority reports.
+
+If $k$ known majority reports are deleted while all $M$ unknown reports remain in the register, the feasible number of removed supporters is between $\max(0,k-N)$ and $\min(k,S)$. Consequently,
+\begin{align}
+L_k&=D+k-2\min(k,S)-M,\\
+U_k&=D+k-2\max(0,k-N)+M.
+\label{moved:eq:delete}
+\end{align}
+The exact-$k$ extremes are attainable under the stated completion model. They are conditional on the deletion family, not on a sampling mechanism. A deletion witness diagnoses sensitivity; it is not permission to exclude evidence. A lost certificate and a certified opposite outcome are reported separately.
+
+\subsection{Resolution depth and shared field tasks}\label{oldsec:s17.2}
+For integer-valued contributions, consider an initially unresolved claim with archived complete outcome $x_i$ in each interval. If the final state is $\T$, successful verification of unit $i$ gains $g_i=x_i-l_i$ toward $T=1-L$. If the final state is $\F$, it gains $g_i=u_i-x_i$ toward $T=U$. In each case, a chosen set of verifications certifies the final state if and only if its total gain reaches $T$. The shortest descending-gain prefix reaching $T$ is thus an outcome-aware lower bound on the number of successful determinations. It cannot be used as a prospective ordering without knowing the hidden outcomes.
+
+For uniform random ordering of the fixed outcomes, let $B_k$ be the number of $k$-subsets with gain below $T$, and let $m$ be the number of unresolved items. The exact conditional expectation of the stopping depth is
+\begin{equation}
+\mathbb E[\tau\mid (g_i)]=\sum_{k=0}^{m-1}\frac{B_k}{\binom{m}{k}}.
+\label{moved:eq:depth}
+\end{equation}
+The uniform distribution of each unordered $k$-prefix and the tail-sum identity prove the expression; \ref{oldsec:s2.2} gives its dynamic-programming computation. This conditions on successful adjudication, not retrieval success.
+
+Now separate verified membership from content. When eligibility and category membership are established, a record outside the claim scope contributes zero independently of its detailed fields. Membership may itself certify a claim. For unresolved predicates, form the union of distinct unit--field pairs that can still affect their intervals. Revealing all these pairs suffices to certify the fixed claim vector when every remaining contribution becomes known. This is a sufficient plan, not a minimum-cost multi-claim optimization. In particular, membership must be verified, not inferred as a hard exclusion from titles.
+
+\subsection{Same-row field dependencies}\label{oldsec:s17.3}
+For binary availability fields $e_i,w_i\in\{0,1\}$, the indicator of joint availability is $j_i=e_iw_i$. If both fields are unexamined, $j_i$ has range $[0,1]$. If either is verified zero, it is fixed at zero; if both are verified one, it is fixed at one. This prevents the splicing of energy and water values from different rows. For a fixed cohort of $n$ rows and $z_i\in\{e_i,w_i,j_i\}$, the margins are $\sum_i z_i$ for presence and $2\sum_i z_i-n$ for strict majority. The audit recalculates the states after each field revelation. A field is queried only if setting it to zero or one changes an endpoint contribution to at least one unresolved predicate. For these monotone binary conjunctions, an irrelevant field under the current information cannot become relevant by narrowing another field: irrelevance arises because the other factor is fixed at zero or all affected claims are already certified. Equal conditional endpoint ranges are not sufficient for more general functions. The analysis tests both field orders without selecting the better order using the hidden outcomes. The following extension addresses signed contributions and persistent ambiguity.
+
+\subsection{Functional relevance and persistent ambiguity}\label{oldsec:s17.4}
+Let each record have a binary field vector $z_i=(z_{i1},\ldots,z_{id})$, with nonempty coordinate domains $D_{ij}\subseteq\{0,1\}$. Its admissible tuples form $D_i=\prod_jD_{ij}$. For claim $c$, specify an integer-valued local table $f_{ci}$ on binary tuples and margin $b_c+\sum_i f_{ci}(z_i)$. The implementation uses a common table for all rows of a claim. Exact local extrema over $D_i$ give the bounds in the main article completion-bound equation. Record separately whether a field has been examined: an unexamined field has domain $\{0,1\}$, but an examined response can retain that same domain if its meaning is ambiguous. Verification restricts a domain to a nonempty subset and may leave it unchanged.
+
+For an unresolved predicate, define functional relevance of coordinate $j$ by
+\begin{equation}
+R_{cij}(D_i)=\mathbf{1}\{\exists z,z'\in D_i:\ z_{-j}=z'_{-j},\ f_{ci}(z)\ne f_{ci}(z')\}.
+\label{moved:eq:relevance}
+\end{equation}
+A coordinate may be skipped if $R_{cij}=0$ for every currently unresolved claim. Otherwise request the field and update the intervals. Unlike equal conditional endpoint ranges, this test checks the actual contribution for matched assignments of the other fields. For example, exclusive-or has range $[0,1]$ for either fixed value of its first bit when the second bit is unknown; nevertheless the first bit is relevant. Skipping it on equality of ranges can fail after the second bit is revealed.
+
+\textbf{Proposition (archive-state preservation).} Under Cartesian domain refinement and fixed additive predicates, visit every unexamined coordinate once in a declared order, stopping early only if all claims are certified. Skip a coordinate only when Eq.~\eqref{moved:eq:relevance} vanishes for every unresolved claim. The terminal three-state vector equals the vector obtained by examining every coordinate under the same archived answers, even when some examined answers remain ambiguous. For every terminal unresolved predicate the two margin endpoints also agree.
+
+\emph{Proof.} A certified sign cannot change under a further valid restriction. For a predicate still unresolved at termination, it was unresolved at every earlier step. Every skipped coordinate was therefore functionally irrelevant to that predicate when visited. Equality for all matched tuples persists on any Cartesian subdomain. Restricting that coordinate alone to any nonempty subset then preserves the image of the contribution: each retained value can be paired with the same other coordinates and any allowed value of the restricted coordinate. Apply this sequentially to each skipped coordinate after the final examined domains are fixed; every local image and hence both global extrema remain unchanged for that predicate. A certified terminal component has the same state under all further refinements. These exhaust the components. $\square$
+
+This establishes a sufficient rule, not an optimal query policy or an originality claim for variable irrelevance. It assumes a fixed cohort and stable, order-independent archived answers. Cross-record restrictions or fields whose examination changes the interpretation of previous answers require a different model. The finite tables can grow exponentially in the number of fields, so the reusable implementation limits a local table to eight binary fields. Persistent ambiguity is retained as a separate task status; mandatory reading and appraisal remain outside the skipping authorization.
+
+\subsection{Threshold-level relevance and the choice of guarantee}\label{oldsec:s17.5}
+The local-value rule is sufficient but not necessary for preserving a predicate's truth. To distinguish these guarantees, let $H_{ci}$ be the set of attainable sums of contributions from all rows other than $i$, excluding the offset. For a matched local coordinate edge with values $a<d$, the two completions have different strict-predicate truth if and only if
+\begin{equation}
+ H_{ci}\cap[1-b_c-d,\,-b_c-a]\ne\varnothing.
+\label{moved:eq:crossing}
+\end{equation}
+The endpoints use integer margins and the strict threshold zero. The set $H_{ci}$ is a finite Minkowski sum of local images; compute it exactly by discrete reachability, not by treating every integer between its extrema as attainable. The optional threshold-state rule skips a field only if no such crossing exists for any matched edge of any unresolved claim. A certified component stays invariant without further checking. A computational cap triggers a conservative relevant-field decision rather than an unsupported skip.
+
+\textbf{Proposition (state-only preservation).} Under the same fixed Cartesian model, the threshold-state rule preserves the fully examined archive's three-state vector. Unlike the local-value rule, it need not preserve the numerical endpoints of a terminal unresolved claim.
+\emph{Proof.} Absence of a crossing means the Boolean predicate is constant along every allowed edge of the coordinate in the full completion domain. This property persists on every subsequent Cartesian subdomain. Any further nonempty restriction of the skipped coordinate preserves the image of the Boolean predicate: for a discarded assignment substitute an allowed retained coordinate value, holding every other coordinate fixed. Apply the argument to each skipped coordinate after the examined values have been fixed. Already certified states remain fixed under restriction, and for a terminal unresolved component the Boolean image remains $\{0,1\}$. The numerical image need not be preserved. $\square$
+
+A two-row example establishes the distinction. Take $f(x,y)=x+2y$, offset $-1$, first row $(?,0)$ and second row $(0,?)$. The first-row $x$ changes its contribution from 0 to 1, but the attainable other-row sums are $\{0,2\}$, excluding the required crossing value 1. The first-row field is dispensable for the state, even though fixing it to 1 moves the exact margin interval from $[-1,2]$ to $[0,2]$. Both intervals remain unresolved. This distinction uses established discrete reachability and decision-function relevance, not a claim of new general mathematics. \ref{oldsec:s5} gives implementation details and checks. The value-preserving rule remains the default whenever exact fully examined endpoints matter.
+
+
+
+\subsection{Why reverse deletion is not minimum-cardinality}\label{oldsec:s17.6}
+Restoring a determinate reference code narrows the completion domain toward the feasible full reference. Feasibility of the required states and unresolved endpoints is monotone under restoration. If a trial deletion fails, a subset of that trial cannot succeed; one reverse-deletion pass is therefore inclusion-minimal in the chosen deletion units. It need not be globally smallest: with all three bits true, $A\lor(B\land C)$ can retain $\{B,C\}$ if $A$ is tested first, although $\{A\}$ suffices. A checked lower bound is required to establish global minimum.
+

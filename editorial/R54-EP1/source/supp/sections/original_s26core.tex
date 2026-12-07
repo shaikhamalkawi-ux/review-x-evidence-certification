@@ -1,0 +1,48 @@
+\section{Linked disclosure and the scope of a recorded conjunction}\label{oldsec:s26}
+\subsection{Source admission and integer completion}\label{oldsec:s26.1}
+The educational register is Appendix H of Dietrichson et al. (2021, \doi{10.1002/cl2.1152}), file \texttt{CL2-17-e1152-s009.xlsx}, Data worksheet, rows 2--1335. The Information worksheet defines \texttt{Study\_ID} as the study-cluster number and \texttt{Name} as the programme name. All original rows are preserved. The workbook and linked full-text HTML have separately verified SHA-256 digests in the computational source register. The workbook was supplied manually; matching filename, internal heading, schema and dimensions support source identification, but a separately downloaded byte-identical publisher copy was not obtained. The binary post and follow-up flags partition the 1,334 records; there is no verified unique intervention key or precise time-of-measurement field. Review-author coding, including inferred codes, is the reference here, not independently established primary-study truth.
+
+Use the fixed set of 27 clusters with any follow-up row. Let $A$ mean any small-group follow-up row, $B$ any Post row in that cluster, and $C$ exclusively reading among follow-up rows. For a general cohort of size $n$, write $a,b,c$ for the three marginal counts, $d,e,f$ for the pair intersections $AB,AC,BC$, and $t$ for the triple count. Nonnegative integer cell counts of the $2\times2\times2$ table determine the exact feasible range:
+\begin{equation}
+\max(0,d+e-a,d+f-b,e+f-c)\le t\le
+\min(d,e,f,n-a-b-c+d+e+f).
+\label{eq:jointbounds}
+\end{equation}
+Indeed, the cells in order $000,001,010,011,100,101,110,111$ are $n-a-b-c+d+e+f-t$, $c-e-f+t$, $b-d-f+t$, $f-t$, $a-d-e+t$, $e-t$, $d-t$, $t$. For feasible integer margins, every integer in the interval yields a nonnegative integer table with those margins. These elementary constraints define the completion family. With the raw workbook margins $n=27$, $(a,b,c)=(22,21,19)$ and $(d,e,f)=(17,16,16)$, Eq.~\eqref{eq:jointbounds} gives $[13,14]$. Exhaustive enumeration without the pair counts gives 241 feasible tables and $[8,19]$; with them, the two tables below exhaust the possibilities. The number of tables does not define a probability distribution over completions.
+
+\begin{table}[!htbp]\centering\small
+\caption{Complete feasible contingency tables with all observed single and pair counts held fixed. The alternative is a hypothetical count profile, not a set of additional observed studies.}\label{tab:jointprofiles}
+\begin{tabular}{lrrrrrrrrr}\toprule
+Profile &000&001&010&011&100&101&110&111&Total\\\midrule
+Observed &1&0&1&3&2&3&4&13&27\\
+Alternative &0&1&2&2&3&2&3&14&27\\\bottomrule
+\end{tabular}\end{table}
+
+The publication's narrative in Sect.~5.3.1 supplies a different both-window count (22 rather than 21). Its three reported single margins give a conditional bound $[9,19]$; this is not the same marginal family as the author-workbook calculation. Counts from these scopes remain separate. The raw workbook has 189 post clusters, 27 follow-up clusters and 21 with both, whereas the short-term and follow-up selected analyses report 1,030 and 195 estimates, respectively. The workbook has 1,041 post and 293 follow-up rows. Exact-row suppression of nine duplicated recorded tuples would still leave 1,037 and 288, respectively, without recovering the selected subsets. Duplicate suppression is only a diagnostic; equal stored rows need not denote the same trial. The 217 distinct study/programme pairs and 224 study/report-label/programme keys cannot identify the reported 327 interventions. The article describes measurement selection within time windows, but the exact analysis selection is not recoverable from the verified fields. No discrepancy is classified as a publication error.
+
+\subsection{A source-located nonmajority witness}\label{oldsec:s26.2}
+With all 27 eligible clusters fixed, a strict majority requires 14 matches. Certifying its negation by explicit binary cluster codes alone requires at least 14 known nonmatches: with at most 13 known nonmatches the upper match count is at least 14. The 14 actual nonmatches attain the minimum. The other 13 codes can be unknown without changing the negation. This is a count of derived cluster-code disclosures, not a count of primary-source readings or individual spreadsheet cells. In the following withdrawal calculation, no independently trusted aggregate margins are retained after a cluster code is suspended. Of the 27 single-cluster withdrawals, each of the 14 nonmatch withdrawals gives $[13,14]$ and loses certification; the other 13 give $[12,13]$ and retain it. Thus even the full-code certificate has first-loss radius one under this declared withdrawal operation.
+
+Table~\ref{tab:jointnegwitness} lists the source-located nonmatch witness.
+\begin{table}[H]\centering\small
+\caption{All 14 nonmatch clusters forming a sufficient and minimum binary-code witness for the fixed-cohort nonmajority. Row locators are anchors; the companion preserves the complete cluster membership and all follow-up rows.}\label{tab:jointnegwitness}
+\begin{tabular}{lccccr}\toprule
+Study ID & $A$ & $B$ & $C$ & Failed properties & First follow-up row\\\midrule
+20020048 & 1 & 0 & 1 & B & 506\\
+20020145 & 1 & 1 & 0 & C & 828\\
+20028908 & 0 & 1 & 1 & A & 485\\
+20030369 & 0 & 0 & 0 & A, B, C & 421\\
+20030770 & 1 & 0 & 0 & B, C & 668\\
+25537907 & 1 & 1 & 0 & C & 481\\
+26665819 & 1 & 1 & 0 & C & 197\\
+30740649 & 0 & 1 & 1 & A & 235\\
+30740653 & 0 & 1 & 1 & A & 298\\
+30740715 & 1 & 0 & 1 & B & 742\\
+34911806 & 0 & 1 & 0 & A, C & 460\\
+35028865 & 1 & 1 & 0 & C & 1158\\
+36531288 & 1 & 0 & 0 & B, C & 761\\
+5 & 1 & 0 & 1 & B & 171\\
+\bottomrule
+\end{tabular}\end{table}
+The script reads the source workbook, reconstructs the 27 cluster codes and checks all 27 withdrawal intervals. It enumerates the integer tables and separately applies Eq.~\eqref{eq:jointbounds}. The formula also agrees with complete enumeration in 6,270 distinct feasible marginal families of cohort sizes zero through seven. These are finite mathematical conformance checks, not additional empirical reviews. The first-loss certificate and the aggregate disclosure bound address different information regimes.
+

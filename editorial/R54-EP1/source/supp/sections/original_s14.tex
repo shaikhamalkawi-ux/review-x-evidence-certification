@@ -1,0 +1,25 @@
+\section{Capped block-budget optimization and direct lower bound}\label{oldsec:s14}
+For each determinate claim $c$, let $k_c$ be the smaller of the requested budget and the complete-register first-loss radius minus one (or the requested budget if there is no finite first loss). This is the maximum protection requested from a disclosure. A pattern is admissible if it discloses only determinate reference values consistent with the initial domain. Let $t$ index groups of rows with identical initial/reference domains and complete gain/cost menus in the same block $h(t)$. Let each $p\in P_t$ carry its group identity. Write $G_{j,p}$ for the nonnegative endpoint improvement of pattern $p$ in requirement $j$ (within its group), $q_j$ for the required improvement and $x_{t,p}$ for its nonnegative integer multiplicity, with $\sum_{p\in P_t}x_{t,p}=n_t$. For each determinate requirement and each withdrawal set $D$ with $|D|\le k_c$, impose $\sum_{t:h(t)\notin D}\sum_{p\in P_t}G_{j,p}x_{t,p}\ge q_j$. For unresolved endpoints impose only $D=\varnothing$. These are necessary and sufficient: a withdrawn block contributes its initial bounds and zero gain, whereas other gains add exactly by the Cartesian model. For any fixed $D$, the fully examined register restricts the domains of every admissible disclosure; hence its attainable protection is an upper bound. It meets all capped constraints by definition of first loss. This also proves nested feasible sets as the requested budget increases, and monotonic feasibility under restoration of verified coordinates. No claim of exactness extends to overlapping withdrawal blocks or dependent row domains. For nonnegative rational multipliers $y_{j,D}$ on any subset of these inequalities, the cost of every feasible solution is at least
+\begin{equation}
+ \sum_{j,D} y_{j,D} q_j+\sum_t n_t\min_{p\in P_t}\left(c_p-\sum_{j,D:h(t)\notin D}y_{j,D}G_{j,p}\right),
+\end{equation}
+where the group indexing is as defined above. This follows by multiplying the selected inequalities by their nonnegative multipliers and minimizing adjusted cost independently within each group. Round the lower bound upward for integer costs. The implementation proposes multipliers with linear programming and checks the rational expression with integer arithmetic. A separate verifier enumerates local binary completions, matches each source-located witness and explicitly withdraws an attaining worst-budget subset. It neither calls the optimization solver nor relies on its optimality status.
+
+For PFAL all initial fields are unknown, and the two marginal strict-majority claims are false. A false majority among 689 eligible rows requires at least 345 verified zeros. For one field, let $c_g$ be the archived zero capacity of block $g$. With $m$ disclosed zeros, the smallest achievable sum of the largest $k_c$ block counts is exactly
+\begin{equation}
+H_{k_c}(m)=\min_{t\in\{0,\ldots,\max_g c_g\}}\left(k_ct+\max\{0,m-\sum_g\min(c_g,t)\}\right).
+\end{equation}
+Indeed the sum of the largest $k_c$ components of a nonnegative integer vector $x$ is $\min_t(k_ct+\sum_g(x_g-t)_+)$. For fixed $t$ and total $m$, fill up to $\min(c_g,t)$ first and assign any remaining mass to available capacity above $t$; the minimum excess is $\max(0,m-\sum_g\min(c_g,t))$. The two finite minimizations commute. Hence at least the smallest $m$ satisfying $m-H_{k_c}(m)\ge345$ zeros must be disclosed. A positive presence claim protected to its capped budget requires at least $k_c+1$ positive values in distinct blocks. Zeros and ones for the same field are disjoint, and the counts across the two fields are additive. This gives a lower bound without relaxing the integer count. Feasible witnesses include the single joint-positive row and preserve the joint nonmajority and presence claims as well. Equality establishes the minima in Table~\ref{tab:frontierS}; the lower bound is specific to this archived predicate family, not a universal closed form for joint claims.
+\begin{table}[!htbp]\centering\small
+\caption{Checked value-cost bounds for the nested capped budgets. Protected is the number of determinate claims guaranteed to survive the entire requested budget, not merely their capped target.}\label{tab:frontierS}
+\begin{tabular}{rrrrrr}\toprule
+$k$ & PFAL minimum & PFAL protected & Jupyter lower & Jupyter upper & Jupyter protected\\\midrule
+0&692&6&299&299&15\\
+1&702&5&310&314&14\\
+2&712&5&312&332&12\\
+3&722&5&314&339&12\\
+5&740&4&320&350&12\\
+10&784&3&336&378&10\\\bottomrule
+\end{tabular}
+\end{table}
+

@@ -1,0 +1,324 @@
+{
+  "revision": "R54-EP1",
+  "scientific_baseline": "R54",
+  "baseline_package_sha256": "3f32330a2058b34b78ba186c5dd9f01340092261e7ec7e7ea805d13ec313e6d8",
+  "original_scientific_commit": "4fd582fe92bbc89523ec423e7e2136c521776c21",
+  "pdf_link_packaging_changes": [
+    {
+      "document": "core_supplement.pdf",
+      "page": 2,
+      "action": "Disable link to separately supplied Main; printed reference unchanged"
+    },
+    {
+      "document": "core_supplement.pdf",
+      "page": 7,
+      "action": "Resolve companion PDF basename",
+      "target": "technical_archive.pdf"
+    },
+    {
+      "document": "core_supplement.pdf",
+      "page": 7,
+      "action": "Resolve companion PDF basename",
+      "target": "technical_archive.pdf"
+    },
+    {
+      "document": "core_supplement.pdf",
+      "page": 8,
+      "action": "Resolve companion PDF basename",
+      "target": "technical_archive.pdf"
+    },
+    {
+      "document": "core_supplement.pdf",
+      "page": 9,
+      "action": "Resolve companion PDF basename",
+      "target": "technical_archive.pdf"
+    },
+    {
+      "document": "core_supplement.pdf",
+      "page": 11,
+      "action": "Resolve companion PDF basename",
+      "target": "technical_archive.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 5,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 6,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 6,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 8,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 13,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 13,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 13,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 17,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 20,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 21,
+      "action": "Resolve companion PDF basename",
+      "target": "core_supplement.pdf"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 24,
+      "action": "Disable link to separately supplied Main; printed reference unchanged"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 24,
+      "action": "Disable link to separately supplied Main; printed reference unchanged"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 25,
+      "action": "Disable link to separately supplied Main; printed reference unchanged"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 26,
+      "action": "Disable link to separately supplied Main; printed reference unchanged"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 26,
+      "action": "Disable link to separately supplied Main; printed reference unchanged"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 26,
+      "action": "Disable link to separately supplied Main; printed reference unchanged"
+    },
+    {
+      "document": "technical_archive.pdf",
+      "page": 26,
+      "action": "Disable link to separately supplied Main; printed reference unchanged"
+    }
+  ],
+  "files": {
+    "README.md": {
+      "sha256": "a939cd97cf48bf3e776247f12f33a7fbdd3a2af4e86c1356016da22f2531545e",
+      "bytes": 3862
+    },
+    "SOURCE_MAP.csv": {
+      "sha256": "4f971bf2588af7923335a96a2337d5e2d946777b6bd302fa4e23f4ccecc40807",
+      "bytes": 10757
+    },
+    "core_supplement.pdf": {
+      "sha256": "01430d6b018247012374d86fb52627cc98d85766c57816d822d23bf4fe44a821",
+      "bytes": 365075
+    },
+    "references_apa.tex": {
+      "sha256": "e1f3c0b1976d9231862fcf567a3239366296e150c2a134a90f06c2f6bab0db1f",
+      "bytes": 25164
+    },
+    "source/archive/archive_extra.tex": {
+      "sha256": "d269c25ddedca39af86299eafe0cccabaa456dc74e8f5d48de890d38cdd5b4e7",
+      "bytes": 11669
+    },
+    "source/archive/citation_identities.tex": {
+      "sha256": "b6f2392bc8adee086613e9d2d620d98437f71ae5931f4217bbf659aad6058829",
+      "bytes": 6961
+    },
+    "source/archive/external_refs.tex": {
+      "sha256": "071fe5b258834da966e21c30b0178cbaf63775e5aa7b582aab84f50ca6d2b455",
+      "bytes": 8403
+    },
+    "source/archive/figures/results.pdf": {
+      "sha256": "2c0c7d4a1525b551a3440d10d0ff4364a873b461b1b0906492eeb96e0f63f91f",
+      "bytes": 24768
+    },
+    "source/archive/moved_main_cases.tex": {
+      "sha256": "e312123277732d76156d5a0385ec2c40a25a778b59975af2b4779ff888f85984",
+      "bytes": 13010
+    },
+    "source/archive/preamble.tex": {
+      "sha256": "e6c4609bae986dec3f381da7a42109249fa0fed5ba7a86c0e2891a17c24fd9d8",
+      "bytes": 889
+    },
+    "source/archive/sections/original_s11.tex": {
+      "sha256": "cda830648069ccd4e480e3b5ce3f2e5eb3d0ffa49bd73386636e0a104fab7b8b",
+      "bytes": 1186
+    },
+    "source/archive/sections/original_s12.tex": {
+      "sha256": "a2158f92c03a3ba913e7b27736b749286f5a7010112db6957f5c08ee4df2b28a",
+      "bytes": 520
+    },
+    "source/archive/sections/original_s15.tex": {
+      "sha256": "99085cafae66348de95cccfd6de424e47316e5769361fb1ad10afe260adbc690",
+      "bytes": 1130
+    },
+    "source/archive/sections/original_s19.tex": {
+      "sha256": "c212abb3f13f01b864ed3c7ed708c252762ac0bfc42949168d1863b48155ca98",
+      "bytes": 16510
+    },
+    "source/archive/sections/original_s2.tex": {
+      "sha256": "6d701f5adcad2b4e937b777b366d2280a61dfbe9f02abab35354a862c3a63fe5",
+      "bytes": 7335
+    },
+    "source/archive/sections/original_s20.tex": {
+      "sha256": "2059447c1b1fa2f45c03d4c045476a6aa5db5ce05c7cceba726d321c303317a7",
+      "bytes": 1031
+    },
+    "source/archive/sections/original_s21.tex": {
+      "sha256": "3f3423f16e6e1501d2069086aab6a74085a82700784c662322f5cb5f5f10f00d",
+      "bytes": 1439
+    },
+    "source/archive/sections/original_s22.tex": {
+      "sha256": "0b0d7a6bad8e6f07d471a96d2a6dabfe3d7cac1ceeefa0f2d0f405b990b55dfb",
+      "bytes": 6892
+    },
+    "source/archive/sections/original_s23.tex": {
+      "sha256": "9e13a530135aaebd8bfbaac8987ca8bb2b8faad070574ed6772ae77b1d98874f",
+      "bytes": 4842
+    },
+    "source/archive/sections/original_s24.tex": {
+      "sha256": "03fb2ad4121b29cbff6731ef5f8a33349616d72998b4e99c70a6695be00f402d",
+      "bytes": 6846
+    },
+    "source/archive/sections/original_s26context.tex": {
+      "sha256": "5af3cae3340cac4b1ab396d3003452ffa07ee9357d643145afd1694995b6138b",
+      "bytes": 3783
+    },
+    "source/archive/sections/original_s28.tex": {
+      "sha256": "53b057fc86fdc44c43e3c9d96f941fbed68f5f5df4a8d159fad715a616db3ab7",
+      "bytes": 1785
+    },
+    "source/archive/sections/original_s3.tex": {
+      "sha256": "32a7f0076f0d63a0edb4f354a25109a7ed945c5bc6518c676de6d1eef3bf528b",
+      "bytes": 5779
+    },
+    "source/archive/sections/original_s4.tex": {
+      "sha256": "f847a680bd17e525188fce5e91839872caaa30bb14ee3a8ab6c8b2024bd90ade",
+      "bytes": 4051
+    },
+    "source/archive/sections/original_s5.tex": {
+      "sha256": "b9d101d034dce05707c3d6ca497cce42419adb99cf62396647e757d18e1e8cbf",
+      "bytes": 3861
+    },
+    "source/archive/sections/original_s6.tex": {
+      "sha256": "f7217711ed954fdc5c9873af5f90bfda539dbf192fea798ca838fd6b0ae0c4e8",
+      "bytes": 2803
+    },
+    "source/archive/sections/original_s8.tex": {
+      "sha256": "30d16a535120b8625c2d753ca87d4b42ec620fdb6c068ae65379d7c133c2ddca",
+      "bytes": 3168
+    },
+    "source/archive/sections/original_s9.tex": {
+      "sha256": "322dc852aef13b4ed6e3341c263b106303311e6b047411487735870f9da11508",
+      "bytes": 3621
+    },
+    "source/archive/technical_archive.tex": {
+      "sha256": "2acec8c24f3261917babb51a10f4e9514ac042ea3ccb456513306258913e30a5",
+      "bytes": 1920
+    },
+    "source/supp/citation_identities.tex": {
+      "sha256": "b6f2392bc8adee086613e9d2d620d98437f71ae5931f4217bbf659aad6058829",
+      "bytes": 6961
+    },
+    "source/supp/external_refs.tex": {
+      "sha256": "01aba4743425f5efdf0f24eed1005edfb78fb312acdc6047353ff8092671dcc2",
+      "bytes": 14877
+    },
+    "source/supp/moved_main_math.tex": {
+      "sha256": "72f1a9b52fa334847f691b5abb947693daf0da360c6547d8a74fe5b7cf99939e",
+      "bytes": 6125
+    },
+    "source/supp/preamble.tex": {
+      "sha256": "e6c4609bae986dec3f381da7a42109249fa0fed5ba7a86c0e2891a17c24fd9d8",
+      "bytes": 889
+    },
+    "source/supp/sections/original_s1.tex": {
+      "sha256": "639e956a20854d798a7592d017e1ec98afca5ee5c0593befea5ba77f760e8172",
+      "bytes": 1524
+    },
+    "source/supp/sections/original_s10.tex": {
+      "sha256": "302982cd3a16c92291ee9ba57ccb9dfb32766d1ce2edd77a847fcc9f0ae4937b",
+      "bytes": 4264
+    },
+    "source/supp/sections/original_s13.tex": {
+      "sha256": "86e2fa79b9bee44d2c522b3176eaa86e339794bf7325cd9f39480981d6b9eae0",
+      "bytes": 442
+    },
+    "source/supp/sections/original_s14.tex": {
+      "sha256": "8f92277b8704a2470e04778cd7d6f4ab3deeb67d73b9185ecdc797fb45e64619",
+      "bytes": 4536
+    },
+    "source/supp/sections/original_s16.tex": {
+      "sha256": "4c40abde873fca0b686e84492d52cab0ab17449147c837b80b66166708066a96",
+      "bytes": 2157
+    },
+    "source/supp/sections/original_s17.tex": {
+      "sha256": "26cba641a61c3048354b1b044efee1b23068c2716af1fd4ba08b38134db9033c",
+      "bytes": 11199
+    },
+    "source/supp/sections/original_s18.tex": {
+      "sha256": "4c129f2c014af7e64660588be2d49b8731d44a7100222c218638679025706a89",
+      "bytes": 6053
+    },
+    "source/supp/sections/original_s25.tex": {
+      "sha256": "fd0fb35c1d47a6383c22da285f93fc36b8ebcff71b8885c9913c26b1b8b55416",
+      "bytes": 4066
+    },
+    "source/supp/sections/original_s26core.tex": {
+      "sha256": "f8a1b22739cc36b039e72b578e205ff1dec2794ad960b7579b541cafc8ab92dc",
+      "bytes": 6276
+    },
+    "source/supp/sections/original_s27.tex": {
+      "sha256": "454233da6596ad48a3b406f50e1a9a47c0504d039f2b3b66d534dfcd92c3c223",
+      "bytes": 4346
+    },
+    "source/supp/sections/original_s7.tex": {
+      "sha256": "7e390ed97df8c0760baaa4f82a2d395248ceee5c13fbf2a22d7ed807ee4c5100",
+      "bytes": 4199
+    },
+    "source/supp/supplement.tex": {
+      "sha256": "d9ad735e39b3875199e45a1027da679555a6a57602887512ba8a4cc9c7a90b99",
+      "bytes": 1378
+    },
+    "technical_archive.pdf": {
+      "sha256": "53351b71dfea6f702638fc7ce440c55f55efafbef75e7ac60344fb5ed8b8a948",
+      "bytes": 507881
+    }
+  }
+}

@@ -1,0 +1,27 @@
+\section{Complete field-order sensitivity}\label{oldsec:s6}
+The replay fixes 146 forms, 16 predicates, 301 masks and sorted form order. For unresolved predicates $U_t$ and local domains $D_i(t)$, the adaptive rule selects
+\begin{equation}
+q_{ij}(t)=\sum_{c\in U_t}R_{cij}(D_i(t)),\qquad
+j_t=\arg\max_{j\ \mathrm{pending}} q_{ij}(t),
+\end{equation}
+with alphabetical ties. A zero score permits a local-value skip. Each field is revealed at most once; persistent ambiguity is retained. The rule uses only current domains and preserves states and unresolved endpoints by the local relevance proof. It is not read-optimal. Since a reference predicate remains unresolved, sequential stopping reads all three fields per masked form.
+
+Table~\ref{tab:orders} presents the complete order comparison.
+\begin{table}[!tbp]\centering\small
+\caption{All fixed orders and the adaptive relevance-count rule. Partial panel: 300 overlapping masks. Full panel: one all-form mask. Every policy opens all masked forms.}\label{tab:orders}
+\begin{tabular}{lrrrr}\toprule
+Policy & Partial reads & Saving (\%) & No-saving masks & Full reads\\\midrule
+Sequential &37,500&0.00&300&438\\
+$ABC$ &36,847&1.74&29&435\\
+$ACB$ &36,546&2.54&0&435\\
+$BAC$ &37,036&1.24&29&436\\
+$BCA$ &32,891&12.29&0&419\\
+$CAB$ &36,159&3.58&0&435\\
+$CBA$ &32,315&13.83&0&418\\
+Adaptive &36,844&1.75&29&435\\\bottomrule
+\end{tabular}\end{table}
+The mask-wise minimum among the six fixed orders totals 32,315 reads in the partial panel, attained by $CBA$ in every mask (293 unique minima and seven ties with $BCA$). The adaptive order exceeds this reference in all 300 partial masks, by 4,529 reads in total, with a maximum per-mask difference of 26 reads. The mask-wise minimum is not a prospective rule: it requires outcomes for all tested orders. Equal field cost is only an illustrative count objective. Table~\ref{moved:tab:resource} gives the field-specific counts.
+
+The replay uses an incremental local-extrema engine. A separate implementation enumerates compatible assignments and matched-coordinate pairs, recomputes global integer extrema from current domain multiplicities before each decision, and reproduces each ordered read/skip sequence. It verifies 2,408 policy runs, 38,528 claim state/endpoint comparisons and 303,504 events; 75,876 inherited events match the previous exact-threshold trace for the two original orders. The inherited baseline traces agree within the reconstructed dependency chain; the original historical archives are not available for a new byte-level comparison. Results include a digest of each full event sequence, the terminal margins and states, read counts by field, and mask-wise comparisons. These are numerical reproducibility checks, not additional independent reviews or measured efficiency experiments.
+
+

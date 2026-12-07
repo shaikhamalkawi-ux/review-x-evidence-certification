@@ -1,0 +1,13 @@
+\section{Reproduction and independent arithmetic checks}\label{oldsec:s11}
+Run the supplied replay script using Python 3; it reads the fixed archived traces and original input release through the retained source bundles. The policy calculations use standard-library integer arithmetic and deterministic mask definitions. The independent verification script reconstructs final enclosures from explicit admissible row-state completions rather than the incremental interval update and checks the first valid stopping point for the report comparator. The existing baseline also contains exact conditional expectation and deletion tests. Table~\ref{tab:qa} summarizes these computational checks.
+\begin{table}[!htbp]\centering\small
+\caption{Additional arithmetic checks for the policy-comparison extension.}\label{tab:qa}
+\begin{tabularx}{\linewidth}{Yr}\toprule
+Check & Passed\\\midrule
+Acceptance direct final and first-stop predicate checks &3,774\\
+PFAL final policy--predicate checks &1,800\\
+PFAL recorded source-field tasks matched &651\\
+Exhaustive partial Boolean row states &9\\
+Reusable joint-card exhaustive three-row interval cases &729\\\bottomrule
+\end{tabularx}\end{table}
+

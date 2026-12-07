@@ -1,0 +1,26 @@
+\section{Source-anchored validation-duration audit}\label{oldsec:s23}
+The Applied Energy article by Nguyen and M\"usgens (2022, \doi{10.1016/j.apenergy.2022.119603}) recommends a test period of at least one year and reports 1,136 observations. The explicitly linked Zenodo v1.0 workbook (\doi{10.5281/zenodo.5589771}) matches the repository file size and MD5. Its \texttt{data} sheet has 1,136 rows (2--1137) and 66 distinct \texttt{Paper\_ID} labels. The recommendation supplies the substantive threshold, operationalized as \texttt{Test\_length\_days\_2} (column AT) $\ge365$; the other fields are \texttt{Paper\_ID} (A) and \texttt{Horizon} (AG). All three fields are populated. The formatted duration field is not verification of actual calendar coverage or forecast quality. The 2021 preprint (\href{https://arxiv.org/abs/2111.02092}{arXiv:2111.02092}) distinguishes 180 reviewed papers and 66 selected for extraction. The latter count and 1,136 observation count match the archive at the level of counts; primary-paper identity was not independently reconstructed. The preprint transcription accessible through ResearchGate/Academia.edu reports 389 long-test-set observations in Table 2 and the accompanying paragraph; the literal archived rule yields 371. The primary preprint PDF and exact final journal regression table were not accessible for verification in this audit. The 389 target is a version-specific reconciliation item only. No threshold was changed to force numerical agreement.
+
+For each of four scopes (the complete archive and the three native horizon categories), consider the strict majority of observations with at least 365 formatted test days, of represented labels with any in-scope long observation, and of represented labels with all in-scope observations long. Labels may recur across horizon scopes. All denominators are fixed; withdrawal suspends verification of all in-scope codes associated with a label, not deletion of the label. In the label estimands the derived label code is suspended as a whole. The grouped counts are distinct estimands, not alternate weights for the same estimand. The profile was fixed for delivery after exploratory inspection, not preregistered. Table~\ref{tab:r20pv} lists all 12 results, including the 11 false majority predicates. False means that a strict majority is refuted, not necessarily that the complementary category has a strict majority (e.g., 20/40).
+
+\begin{table}[!htbp]\centering\small
+\caption{Long-duration majority audit by declared unit, with exact first-loss radii in numbers of paper-label blocks. Any/all refers only to in-scope archived observations.}\label{tab:r20pv}
+\begin{tabularx}{\linewidth}{lYrrrr}\toprule
+Scope & Unit / match rule & Matches & Units & Majority & Radius\\\midrule
+All & Observation &371&1136&$\F$&2\\
+ & Label: any &30&66&$\F$&4\\
+ & Label: all &27&66&$\F$&7\\\midrule
+Day-ahead & Observation &154&441&$\F$&2\\
+ & Label: any &21&40&$\T$&1\\
+ & Label: all &20&40&$\F$&1\\\midrule
+Intra-day & Observation &114&256&$\F$&1\\
+ & Label: any &2&8&$\F$&3\\
+ & Label: all &2&8&$\F$&3\\\midrule
+Intra-hour & Observation &103&439&$\F$&1\\
+ & Label: any &10&27&$\F$&4\\
+ & Label: all &8&27&$\F$&6\\\bottomrule
+\end{tabularx}\end{table}
+For the day-ahead observation predicate, 154 known positives must reach at least 221 for majority possibility. The maximum adverse single-block gain is less than 67; the recorded pair of labels 160 and 158 makes the upper bound reach the threshold. For the day-ahead any-label predicate, the known count equals the threshold 21, so withdrawal of any of the 21 positive label codes reduces its lower bound to 20. For the all-label predicate the 20 negative codes can each make the upper bound reach 21 after one withdrawal. This distinguishes fragility from nominal truth; it does not establish that any block has been incorrectly coded. All original codes remain known in the register, and no actual evidence was removed.
+
+The versioned companion reads the unchanged workbook directly from OOXML, records 1,136 row locators and 141 scope--label entries, and uses the unchanged portable certificate generator for 12 majority cards and 2,554 claim--unit incidences. A separate DOM source reader reconstructs every incidence, directly reevaluates 423 single-block withdrawals and independently checks 47 cardinality-prefix conditions by dynamic programming over attainable adverse losses. Each minimum-loss witness is replayed. The separate portable checker also verifies all cards against the recorded register digest. No additional regression, semantic re-extraction, new review sample, or inference of deliberate selective reporting is performed. The source archive was already used in the earlier development evaluation; this is an additional question asked of that material, not external validation.
+

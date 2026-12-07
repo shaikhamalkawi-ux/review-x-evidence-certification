@@ -1,0 +1,24 @@
+\section{Publishing-facing aggregate-only worked audit}\label{oldsec:s27}
+\textbf{Source and gate.} Ang, Ito and Cleland, \emph{Learned Publishing}, online 13 December 2025, \doi{10.1002/leap.2036}, Table 1 and Section 3.3. The five research strands and three selected per-study counts were transcribed from the publisher's indexed HTML. Their sums match the stated total of 89 studies, 78 quantitative studies, 62 questionnaire users and 52 correlation-analysis users. The admitted audit uses aggregate counts. The source lists a 238.1-KB supplementary DOCX with study-level tables, but the file could not be obtained during this audit. No study-level codes are inferred or claimed. The retrieved HTML also lists a test-score count of 19 in the 12-study assessment-efficacy strand. Under the table's stated study-count semantics this exceeds the denominator; that field is held pending reconciliation with the publisher PDF or supplement. The field remains excluded from the calculations.
+
+\textbf{Predicates.} Let $A$, $B$, $C$ denote, respectively, the source's quantitative-research category, questionnaire use and correlation analysis; the latter two categories permit multiple methods. The analysis unit is the study as counted in the published table, not an independent experiment or participant. The five strands are treated as a fixed partition, consistent with the source's five primary research strands and their totals. The audit evaluates new strict-majority predicates for each nonempty subset of $\{A,B,C\}$, within each strand and over the union. These are audit queries defined here, not claims made by the source authors. No probabilities, within-strand association assumptions or other marginal constraints are imposed.
+
+Table~\ref{oldtab:s30} records the admitted margins.
+\begin{table}[!htbp]\centering\small
+\caption{Admitted margins from Ang et al., Table 1. The last column is the sharp bound for $A\cap B$; T/F/U are strict-majority states within the stated row.}
+\label{oldtab:s30}
+\begin{tabularx}{\linewidth}{Yrrrrl}\toprule
+Strand & $n$ & $A$ & $B$ & $C$ & $A\cap B$; state\\\midrule
+Perceptions and experiences &31&23&28&19&20--23; T\\
+Innovation in assessment methods &24&22&14&9&12--14; U\\
+Comparative effectiveness &15&15&7&13&7; F\\
+Assessment efficacy and evaluation &12&12&9&7&9; T\\
+Educational impact &7&6&4&4&3--4; U\\\midrule
+All five strands &89&78&62&52&51--57; T\\\bottomrule
+\end{tabularx}\end{table}
+
+For $k$ selected properties with marginal counts $m_j$ in a stratum of size $n$, the intersection is bounded by $\max(0,\sum_j m_j-(k-1)n)$ and $\min_j m_j$. With only the declared margins, the endpoints can be attained; summing independently attainable stratum extrema gives sharp union bounds. The executable enumerator constructs all $2\times2$ tables for $A,B$ and allocates the $C$ matches across their four cells, covering every nonnegative integer $2\times2\times2$ table with the admitted margins. The numbers of feasible tables per strand are 150, 89, 3, 4 and 13 (259 total); these are counts of possible tables, not samples from a probability model. The code checks each stratum's analytic extrema against enumeration and tests for contiguous attainable counts. Concatenated endpoint tables witness the stratified union extrema. A separate verifier checks the stored 84 endpoint certificates against the 42 claim--scope predicates and each required marginal count.
+
+The complete 42 claim--scope rows and 84 endpoint witnesses are in \href{https://github.com/shaikhamalkawi-ux/review-x-evidence-certification/tree/4fd582fe92bbc89523ec423e7e2136c521776c21/cases/publishing_margins}{the pinned aggregate example}. For the union, single counts are 78, 62 and 52. Pooled versus stratified pair bounds are $[51,62]$ versus $[51,57]$ for $AB$, $[41,52]$ in both for $AC$, and $[25,52]$ versus $[26,46]$ for $BC$. Triple bounds are $[14,52]$ versus $[17,46]$. Only $AB$ among these conjunctions is a certified strict majority.
+The first joint majority is established even without linked study-level records. For the triple intersection, both a majority and its negation are attainable under the admitted margins, so a reviewer would need further disclosure to resolve the claim. The example illustrates established partial-identification logic for editorial requests based on published margins.
+

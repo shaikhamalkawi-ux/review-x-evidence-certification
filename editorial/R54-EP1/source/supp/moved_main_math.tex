@@ -1,0 +1,52 @@
+\subsection{Majority proportions and their interpretation}
+For example, consider a strict majority. Let $S$ support the statement, $N$ oppose it, and $M$ remain unresolved. An unresolved candidate may contribute $+1$, $-1$ or $0$ (outside scope); if eligibility is fixed it can contribute only $+1,-1$. Write $D=S-N$. If $S+N>0$ and both extreme completions are allowed, the sharp proportion range is
+\begin{equation}
+\left[\frac{S}{S+N+M},\frac{S+M}{S+N+M}\right].
+\label{eq:share}
+\end{equation}
+The majority state follows from $[D-M,D+M]$. A single positive witness establishes binary presence, whereas no observed matches does not establish absence. A zero denominator cannot define a proportion: for uncertain subgroups, certify nonemptiness separately before interpreting a signed margin as a majority proportion. These bounds describe admissible possibilities, not statistical confidence intervals.
+
+\subsection{Post-hoc disclosure certificates}\label{sec:disclosure}
+After checking, what is sufficient to support the reported results? Using examined answers, the method applies minimum sufficient assignments \shortcite{decisiontree} to preserve joint three-state output.
+
+Let $p_i^0,p_i^*$ be initial and examined patterns. Each option in $\mathcal P_i$ reveals a subset of additional determinate archived coordinates, consistent with $p_i^*$. All initial domains remain nonempty; persistent ambiguity in the examined reference stays unknown in this post-hoc calculation. Option $p$ discloses $d_{ip}$ values and supplies nonnegative lower-bound gains and upper-bound decreases $g_{ip}$. Initial and examined bounds are $L_c^0,U_c^0$ and $L_c^*,U_c^*$.
+
+For integer margins, true claims need lower gain $\max(0,1-L_c^0)$ and false claims upper decrease $\max(0,U_c^0)$. Withholding preserves unresolved states; retaining their endpoints also requires $L_c^*-L_c^0$ and $U_c^0-U_c^*$. Collect requirements in $r$ and keep corresponding gain coordinates. The binary variable $z_{ip}$ selects option $p$ for row $i$:
+\begin{equation}
+ \min_{z}\sum_{i,p}d_{ip}z_{ip},\quad
+ \sum_{p\in\mathcal P_i}z_{ip}=1,\quad
+ \sum_{i,p}g_{ip}z_{ip}\ge r,\quad z_{ip}\in\{0,1\}.
+ \label{eq:disclosure}
+\end{equation}
+With fixed offsets, integer margins and Cartesian row domains, these constraints are necessary and sufficient. Every disclosed domain lies between its initial and examined domains, so gains cannot exceed the examined gains; the two endpoint inequalities for an unresolved claim therefore enforce equality. Group rows only when their initial/reference patterns and complete option menus of gains and costs agree; this is not statistical independence.
+
+\textbf{Checking minimality.} By Lagrangian relaxation \shortcite{fisher1981}, every feasible witness has cost at least the following for any nonnegative rational $y$:
+\begin{equation}
+ B(y)=y^\top r+\sum_i\min_{p\in\mathcal P_i}
+ \bigl(d_{ip}-y^\top g_{ip}\bigr).
+ \label{eq:disclosurebound}
+\end{equation}
+Multiply gain inequalities by $y$ and minimize adjusted costs row by row. Feasible integer cost $\lceil B(y)\rceil$ proves minimality; otherwise report lower and upper costs. The rational check certifies disclosure size independently of floating-point solver status (Figure~\ref{fig:workflow}, right).
+
+Reverse deletion withholds values while states and endpoints persist. Monotonic feasibility gives inclusion-minimality, not minimum cardinality; Eq.~\eqref{eq:disclosurebound} gives a lower bound. Retain the full register.
+
+\subsection{Withdrawal of verified evidence blocks}\label{sec:withdrawal}
+What if a checked form can no longer be verified? Partition units into fixed evidence blocks $\mathcal G$ (e.g., study labels or forms). Withdrawal restores disclosed fields to initial domains $p_i^0$ without changing eligibility. With current patterns $p_i$ and bounds $L_c,U_c$, block losses are
+\begin{equation}
+ a_{cg}=\sum_{i\in g}\{l_{ci}(p_i)-l_{ci}(p_i^0)\},\qquad
+ d_{cg}=\sum_{i\in g}\{u_{ci}(p_i^0)-u_{ci}(p_i)\}.
+ \label{eq:withdrawloss}
+\end{equation}
+Here $l_{ci},u_{ci}$ are local extrema. For at most $k$ withdrawn blocks, the exact worst lower and upper endpoints are
+\begin{equation}
+ L_c^{(k)}=L_c-\sum_{h=1}^k a_{c(h)},\qquad
+ U_c^{(k)}=U_c+\sum_{h=1}^k d_{c(h)},
+ \label{eq:withdraw}
+\end{equation}
+Sort each loss vector separately in descending order, $0\le k\le|\mathcal G|$. Disjoint additive blocks give extremal subsets, attainable under Cartesian domains (possibly different subsets per endpoint). Certification is lost at $L_c^{(k)}\le0$ for true claims or $U_c^{(k)}>0$ for false claims. Report the first such $k$ (first-loss radius), or no loss. Unresolved states persist, though bounds may widen. No independence or error probability is assumed.
+
+A partial disclosure cannot repair full-register loss under the same withdrawal: its completion family is larger. This distinguishes \emph{archive-limited} from \emph{compression-sensitive} fragility. Row-major guarded reverse deletion retains nominal states, unresolved endpoints and full-register single-block protection. It gives a feasible, inclusion-minimal witness, not a global minimum.
+
+\subsection{Minimum disclosure at a requested protection budget}
+Some claims cannot survive a requested budget $k$ even with full disclosure. For full-register first-loss radius $r_c^*$, impose $k_c=\min(k,r_c^*-1)$, or $k$ if no finite loss exists. This nested target preserves nominal states and unresolved endpoints and requests only attainable protection. Minimize disclosed values subject to nominal constraints and correct signs after all subsets of at most $k_c$ withdrawals. Constraints are linear in pattern choices; grouping retains block and initial/reference patterns. Equation~\eqref{eq:withdraw} identifies violating subsets. Finite constraint subsets give rational lower bounds; feasible witnesses give upper bounds. Full-register feasibility and the upper limit on attainable protection follow from domain inclusion after each withdrawal. Restoring verified values preserves feasibility. \ref{oldsec:s14} proves these statements, the lower bound and the PFAL minima.
+

@@ -1,0 +1,5 @@
+\section{Unified fixed-cohort count tool and conformance}\label{oldsec:s20}
+The CSV requires one row per claim and eligible unit, source version, count rule, threshold, unique unit, disjoint block, match code (0, 1 or ?), examined flag and source locator. Empty cohorts, invalid codes, unexamined determinate values and inconsistent metadata are rejected. For at-least threshold $t$, loss of a true certificate needs $L_m-t+1$ withdrawn known matches; loss of a false certificate needs $t-U_m$ withdrawn known nonmatches. For at-most, the requirements are $t-U_m+1$ nonmatches (true) and $L_m-t$ matches (false). Sort the corresponding block counts and find the first prefix reaching the requirement. No such prefix means no loss in the family, not an unresolved nominal claim.
+
+Historical unified-tool conformance covered 17,469 pattern--partition--predicate cases, 11 invalid inputs, 172 cross-runtime fixtures, five malformed CSV cases and 18 SYNERGY bridge cards. These are software checks, not empirical review observations.
+
