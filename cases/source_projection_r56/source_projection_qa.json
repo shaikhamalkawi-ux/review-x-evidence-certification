@@ -1,0 +1,53 @@
+{
+  "PFAL": {
+    "source_doi": "10.5281/zenodo.23452909",
+    "source_sha256": "34d78d9cb7363ef7ddea3ef4617ff40366b82bc9a9d2a4566b5ccef452cfcad8",
+    "projection_sha256": "a319ffb8b4b73ed03e9fb10cda1e1d60dfe3b2633883a49af09afa861d69edeb",
+    "rows": 689,
+    "blocks": 125,
+    "field_codes": 1378,
+    "code_counts": {
+      "energy": {
+        "0": 653,
+        "1": 36
+      },
+      "water": {
+        "0": 683,
+        "1": 6
+      }
+    },
+    "status": "PASS_EXACT_FROZEN_PROJECTION",
+    "row_level_comparison_codes": 1378,
+    "source_locator_comparisons": 689,
+    "block_identity_comparisons": 689,
+    "literal_response_comparisons": 0
+  },
+  "Jupyter": {
+    "source_doi": "10.5281/zenodo.15226809",
+    "source_sha256": "acd38b17c40f7ada37d2b00dfb17be3b74836f643b4dd0d396122a7480d9ff04",
+    "projection_sha256": "02c5cf979e0e9c51ab599df8387368530d48dc0acaab02da49b6af93329563a0",
+    "rows": 146,
+    "blocks": 146,
+    "field_codes": 438,
+    "code_counts": {
+      "A": {
+        "0": 96,
+        "1": 34,
+        "?": 16
+      },
+      "B": {
+        "0": 86,
+        "1": 60
+      },
+      "C": {
+        "0": 120,
+        "1": 26
+      }
+    },
+    "status": "PASS_EXACT_FROZEN_PROJECTION",
+    "row_level_comparison_codes": 438,
+    "source_locator_comparisons": 146,
+    "block_identity_comparisons": 146,
+    "literal_response_comparisons": 438
+  }
+}
