@@ -2,6 +2,10 @@
 
 REVIEW-X evaluates explicitly declared descriptive count claims within a **fixed eligible evidence register**. It reports attainable match-count bounds, conditional claim states, and sensitivity to withdrawal of disjoint evidence blocks. Unknown is not negative. No search-completeness, semantic-coding, causal-effect or study-quality certificate is implied.
 
+## Current research reproducibility — R55–R58
+
+The [R58 computational companion](reproducibility/r58/README.md) contains the public-eligible recent contributions: balanced allocation, compact robust comparison, exact Jupyter budget frontier (147 budgets), optimum witness families, same-cost replacement checks, and the v2.2 source-replay candidate. The original public application and earlier pinned snapshots remain unchanged. Run `python reproducibility/r58/verify_aggregates.py` from the repository root for the aggregate-only checks. Source-linked private registers, restricted third-party material and the author-review manuscript are not included; the code license remains pending. See the companion README for scope and replay prerequisites.
+
 ## Try the application
 
 - **[Open REVIEW-X in your browser](https://shaikhamalkawi-ux.github.io/review-x-evidence-certification/)** — the primary HTML application, no installation or Python required. GitHub Pages reported successful deployment on 6 December 2026 (scientific snapshot `4fd582fe92bbc89523ec423e7e2136c521776c21`); the project owner confirmed both public links open.
