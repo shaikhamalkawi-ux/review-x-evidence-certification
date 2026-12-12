@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "scope": "same pinned R57 objective and registers; exact cardinality and pre-selection exclusions, not post-selection withdrawal or semantic validity",
+  "small_exhaustive_cases": 824,
+  "cases": [
+    {
+      "register": "PFAL",
+      "budget": 0,
+      "cost": 692,
+      "cases": [
+        {
+          "case": "none",
+          "excluded_cells": 0,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "baseline",
+          "excluded_cells": 1,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "boundary_0",
+          "excluded_cells": 308,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_0",
+          "excluded_cells": 309,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_0",
+          "excluded_cells": 1,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "boundary_1",
+          "excluded_cells": 338,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_1",
+          "excluded_cells": 339,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_1",
+          "excluded_cells": 1,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "all_class_boundaries",
+          "excluded_cells": 646,
+          "minimum_witness_exists": true
+        }
+      ]
+    },
+    {
+      "register": "Jupyter",
+      "budget": 0,
+      "cost": 299,
+      "cases": [
+        {
+          "case": "none",
+          "excluded_cells": 0,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "baseline",
+          "excluded_cells": 1,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "boundary_0",
+          "excluded_cells": 42,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_0",
+          "excluded_cells": 43,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_0",
+          "excluded_cells": 2,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "boundary_1",
+          "excluded_cells": 10,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_1",
+          "excluded_cells": 11,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_1",
+          "excluded_cells": 1,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "boundary_2",
+          "excluded_cells": 2,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_2",
+          "excluded_cells": 3,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_2",
+          "excluded_cells": 2,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "boundary_3",
+          "excluded_cells": 2,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_3",
+          "excluded_cells": 3,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_3",
+          "excluded_cells": 2,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "boundary_4",
+          "excluded_cells": 14,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_4",
+          "excluded_cells": 15,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_4",
+          "excluded_cells": 1,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "boundary_5",
+          "excluded_cells": 0,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_5",
+          "excluded_cells": 1,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_5",
+          "excluded_cells": 2,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "boundary_6",
+          "excluded_cells": 7,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "over_capacity_6",
+          "excluded_cells": 8,
+          "minimum_witness_exists": false
+        },
+        {
+          "case": "coupled_option_6",
+          "excluded_cells": 1,
+          "minimum_witness_exists": true
+        },
+        {
+          "case": "all_class_boundaries",
+          "excluded_cells": 77,
+          "minimum_witness_exists": true
+        }
+      ]
+    }
+  ],
+  "Jupyter_local_options": 72,
+  "family_count_matches": 148,
+  "restriction_cases": 3537,
+  "feasible_witnesses": 1383,
+  "no_optimum_at_fixed_cost": 2154
+}

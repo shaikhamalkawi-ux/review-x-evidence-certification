@@ -1,0 +1,2167 @@
+{
+  "status": "R57_CANDIDATE_EXACT_FRONTIER_PASS",
+  "source_sha256": "acd38b17c40f7ada37d2b00dfb17be3b74836f643b4dd0d396122a7480d9ff04",
+  "replay_sha256": "a81099cbde18748d72c42b7ce0560c3ef60d5b3f88d0a748fdb3691716bc89c8",
+  "projection_sha256": "02c5cf979e0e9c51ab599df8387368530d48dc0acaab02da49b6af93329563a0",
+  "n_forms": 146,
+  "blocks": 146,
+  "determinate_values": 422,
+  "claims": [
+    "A_presence",
+    "A_majority",
+    "B_presence",
+    "C_presence",
+    "B0C0_scope",
+    "B0C0_A_presence",
+    "B0C0_A_majority",
+    "B0C1_scope",
+    "B0C1_A_presence",
+    "B0C1_A_majority",
+    "B1C0_scope",
+    "B1C0_A_presence",
+    "B1C0_A_majority",
+    "B1C1_scope",
+    "B1C1_A_presence",
+    "B1C1_A_majority"
+  ],
+  "full_bounds": [
+    [
+      34,
+      50
+    ],
+    [
+      -78,
+      -46
+    ],
+    [
+      60,
+      60
+    ],
+    [
+      26,
+      26
+    ],
+    [
+      80,
+      80
+    ],
+    [
+      11,
+      19
+    ],
+    [
+      -58,
+      -42
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      -6,
+      -2
+    ],
+    [
+      40,
+      40
+    ],
+    [
+      15,
+      19
+    ],
+    [
+      -10,
+      -2
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      -4,
+      0
+    ]
+  ],
+  "full_first_loss": {
+    "A_presence": 34,
+    "A_majority": 24,
+    "B_presence": 60,
+    "C_presence": 26,
+    "B0C0_scope": 80,
+    "B0C0_A_presence": 11,
+    "B0C0_A_majority": 22,
+    "B0C1_scope": 6,
+    "B0C1_A_majority": 2,
+    "B1C0_scope": 40,
+    "B1C0_A_presence": 15,
+    "B1C0_A_majority": 2,
+    "B1C1_scope": 20,
+    "B1C1_A_presence": 8,
+    "B1C1_A_majority": 1
+  },
+  "raw_pattern_counts": {
+    "000": 61,
+    "001": 4,
+    "010": 21,
+    "011": 10,
+    "100": 11,
+    "110": 15,
+    "111": 8,
+    "?00": 8,
+    "?01": 2,
+    "?10": 4,
+    "?11": 2
+  },
+  "dual_denominator": 1000000,
+  "dual_row_term": -872000000,
+  "nominal_lower_numerator": 299000000,
+  "nominal_allowed_patterns": {
+    "?00": [
+      "?00"
+    ],
+    "000": [
+      "000",
+      "0??"
+    ],
+    "011": [
+      "011",
+      "0??"
+    ],
+    "100": [
+      "100",
+      "?00"
+    ],
+    "111": [
+      "111",
+      "?11"
+    ],
+    "010": [
+      "010",
+      "0??"
+    ],
+    "?11": [
+      "?11"
+    ],
+    "110": [
+      "110",
+      "?10"
+    ],
+    "?10": [
+      "?10"
+    ],
+    "001": [
+      "001",
+      "0??"
+    ],
+    "?01": [
+      "?01"
+    ]
+  },
+  "group_face": {
+    "00": {
+      "negative": 61,
+      "positive": 11,
+      "ambiguous": 8,
+      "negative_full_selected": 19,
+      "positive_full_selected": 1,
+      "known_scope_count": 38
+    },
+    "01": {
+      "negative": 4,
+      "positive": 0,
+      "ambiguous": 2,
+      "negative_full_selected": 2,
+      "positive_full_selected": 0,
+      "known_scope_count": 4
+    },
+    "10": {
+      "negative": 21,
+      "positive": 15,
+      "ambiguous": 4,
+      "negative_full_selected": 19,
+      "positive_full_selected": 1,
+      "known_scope_count": 38
+    },
+    "11": {
+      "negative": 10,
+      "positive": 8,
+      "ambiguous": 2,
+      "negative_full_selected": 10,
+      "positive_full_selected": 1,
+      "known_scope_count": 20
+    }
+  },
+  "nominal_exact_protected_range": [
+    8,
+    8
+  ],
+  "nominal_witness_count_as_coordinate_subsets": "4939424189377440840000",
+  "nominal_ties": [
+    {
+      "name": "constructed_first",
+      "cost": 299,
+      "protected_requested": 15,
+      "protected_one": 8,
+      "loss_pairs_one": 537,
+      "critical_forms_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        127,
+        0,
+        0,
+        144,
+        0,
+        1,
+        127,
+        0,
+        1,
+        136
+      ],
+      "first_loss": [
+        3,
+        24,
+        58,
+        24,
+        38,
+        1,
+        1,
+        4,
+        null,
+        1,
+        38,
+        1,
+        1,
+        20,
+        1,
+        1
+      ],
+      "nominal_bounds": [
+        [
+          3,
+          50
+        ],
+        [
+          -140,
+          -46
+        ],
+        [
+          58,
+          104
+        ],
+        [
+          24,
+          70
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          -82,
+          0
+        ],
+        [
+          4,
+          50
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          -50,
+          0
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          -82,
+          0
+        ],
+        [
+          20,
+          66
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          -64,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "constructed_last",
+      "cost": 299,
+      "protected_requested": 15,
+      "protected_one": 8,
+      "loss_pairs_one": 537,
+      "critical_forms_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        127,
+        0,
+        0,
+        144,
+        0,
+        1,
+        127,
+        0,
+        1,
+        136
+      ],
+      "first_loss": [
+        3,
+        24,
+        58,
+        24,
+        38,
+        1,
+        1,
+        4,
+        null,
+        1,
+        38,
+        1,
+        1,
+        20,
+        1,
+        1
+      ],
+      "nominal_bounds": [
+        [
+          3,
+          50
+        ],
+        [
+          -140,
+          -46
+        ],
+        [
+          58,
+          104
+        ],
+        [
+          24,
+          70
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          -82,
+          0
+        ],
+        [
+          4,
+          50
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          -50,
+          0
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          -82,
+          0
+        ],
+        [
+          20,
+          66
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          -64,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "archived_R12",
+      "cost": 299,
+      "protected_requested": 15,
+      "protected_one": 8,
+      "loss_pairs_one": 537,
+      "critical_forms_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        127,
+        0,
+        0,
+        144,
+        0,
+        1,
+        127,
+        0,
+        1,
+        136
+      ],
+      "first_loss": [
+        3,
+        24,
+        58,
+        24,
+        38,
+        1,
+        1,
+        4,
+        null,
+        1,
+        38,
+        1,
+        1,
+        20,
+        1,
+        1
+      ],
+      "nominal_bounds": [
+        [
+          3,
+          50
+        ],
+        [
+          -140,
+          -46
+        ],
+        [
+          58,
+          104
+        ],
+        [
+          24,
+          70
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          -82,
+          0
+        ],
+        [
+          4,
+          50
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          -50,
+          0
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          -82,
+          0
+        ],
+        [
+          20,
+          66
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          -64,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "archived_R56",
+      "cost": 299,
+      "protected_requested": 15,
+      "protected_one": 8,
+      "loss_pairs_one": 537,
+      "critical_forms_one": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        127,
+        0,
+        0,
+        144,
+        0,
+        1,
+        127,
+        0,
+        1,
+        136
+      ],
+      "first_loss": [
+        3,
+        24,
+        58,
+        24,
+        38,
+        1,
+        1,
+        4,
+        null,
+        1,
+        38,
+        1,
+        1,
+        20,
+        1,
+        1
+      ],
+      "nominal_bounds": [
+        [
+          3,
+          50
+        ],
+        [
+          -140,
+          -46
+        ],
+        [
+          58,
+          104
+        ],
+        [
+          24,
+          70
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          -82,
+          0
+        ],
+        [
+          4,
+          50
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          -50,
+          0
+        ],
+        [
+          38,
+          84
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          -82,
+          0
+        ],
+        [
+          20,
+          66
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          -64,
+          0
+        ]
+      ]
+    }
+  ],
+  "frontier": [
+    {
+      "budget": 0,
+      "previous_interval": [
+        299,
+        299
+      ],
+      "exact_minimum": 299,
+      "witness": "R56 compact",
+      "protected_of_15": 15,
+      "caps": {
+        "B0C0_A_presence": 0,
+        "B1C0_A_presence": 0,
+        "B1C1_A_presence": 0,
+        "B0C0_A_majority": 0,
+        "B0C1_A_majority": 0,
+        "B1C0_A_majority": 0,
+        "B1C1_A_majority": 0
+      },
+      "integer_bound_numerator": 299000000,
+      "witness_audit": {
+        "cost": 299,
+        "protected_requested": 15,
+        "protected_one": 8,
+        "loss_pairs_one": 537,
+        "critical_forms_one": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          127,
+          0,
+          0,
+          144,
+          0,
+          1,
+          127,
+          0,
+          1,
+          136
+        ],
+        "first_loss": [
+          3,
+          24,
+          58,
+          24,
+          38,
+          1,
+          1,
+          4,
+          null,
+          1,
+          38,
+          1,
+          1,
+          20,
+          1,
+          1
+        ],
+        "nominal_bounds": [
+          [
+            3,
+            50
+          ],
+          [
+            -140,
+            -46
+          ],
+          [
+            58,
+            104
+          ],
+          [
+            24,
+            70
+          ],
+          [
+            38,
+            84
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            -82,
+            0
+          ],
+          [
+            4,
+            50
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -50,
+            0
+          ],
+          [
+            38,
+            84
+          ],
+          [
+            1,
+            19
+          ],
+          [
+            -82,
+            0
+          ],
+          [
+            20,
+            66
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            -64,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "budget": 1,
+      "previous_interval": [
+        310,
+        314
+      ],
+      "exact_minimum": 314,
+      "witness": "R56 compact",
+      "protected_of_15": 14,
+      "caps": {
+        "B0C0_A_presence": 1,
+        "B1C0_A_presence": 1,
+        "B1C1_A_presence": 1,
+        "B0C0_A_majority": 1,
+        "B0C1_A_majority": 1,
+        "B1C0_A_majority": 1,
+        "B1C1_A_majority": 0
+      },
+      "integer_bound_numerator": 314000000,
+      "witness_audit": {
+        "cost": 314,
+        "protected_requested": 14,
+        "protected_one": 14,
+        "loss_pairs_one": 136,
+        "critical_forms_one": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          136
+        ],
+        "first_loss": [
+          6,
+          24,
+          60,
+          26,
+          40,
+          2,
+          2,
+          6,
+          null,
+          2,
+          40,
+          2,
+          2,
+          20,
+          2,
+          1
+        ],
+        "nominal_bounds": [
+          [
+            6,
+            50
+          ],
+          [
+            -134,
+            -46
+          ],
+          [
+            60,
+            100
+          ],
+          [
+            26,
+            66
+          ],
+          [
+            40,
+            80
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            -76,
+            -2
+          ],
+          [
+            6,
+            46
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -46,
+            -2
+          ],
+          [
+            40,
+            80
+          ],
+          [
+            2,
+            19
+          ],
+          [
+            -76,
+            -2
+          ],
+          [
+            20,
+            60
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            -56,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "budget": 2,
+      "previous_interval": [
+        314,
+        321
+      ],
+      "exact_minimum": 321,
+      "witness": "R56 compact",
+      "protected_of_15": 12,
+      "caps": {
+        "B0C0_A_presence": 2,
+        "B1C0_A_presence": 2,
+        "B1C1_A_presence": 2,
+        "B0C0_A_majority": 2,
+        "B0C1_A_majority": 1,
+        "B1C0_A_majority": 1,
+        "B1C1_A_majority": 0
+      },
+      "integer_bound_numerator": 321000000,
+      "witness_audit": {
+        "cost": 321,
+        "protected_requested": 12,
+        "protected_one": 14,
+        "loss_pairs_one": 136,
+        "critical_forms_one": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          136
+        ],
+        "first_loss": [
+          9,
+          24,
+          60,
+          26,
+          42,
+          3,
+          3,
+          6,
+          null,
+          2,
+          40,
+          3,
+          2,
+          20,
+          3,
+          1
+        ],
+        "nominal_bounds": [
+          [
+            9,
+            50
+          ],
+          [
+            -128,
+            -46
+          ],
+          [
+            60,
+            98
+          ],
+          [
+            26,
+            64
+          ],
+          [
+            42,
+            80
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            -74,
+            -4
+          ],
+          [
+            6,
+            44
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -44,
+            -2
+          ],
+          [
+            40,
+            78
+          ],
+          [
+            3,
+            19
+          ],
+          [
+            -72,
+            -2
+          ],
+          [
+            20,
+            58
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            -52,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "budget": 3,
+      "previous_interval": [
+        317,
+        328
+      ],
+      "exact_minimum": 328,
+      "witness": "R56 compact",
+      "protected_of_15": 12,
+      "caps": {
+        "B0C0_A_presence": 3,
+        "B1C0_A_presence": 3,
+        "B1C1_A_presence": 3,
+        "B0C0_A_majority": 3,
+        "B0C1_A_majority": 1,
+        "B1C0_A_majority": 1,
+        "B1C1_A_majority": 0
+      },
+      "integer_bound_numerator": 328000000,
+      "witness_audit": {
+        "cost": 328,
+        "protected_requested": 12,
+        "protected_one": 14,
+        "loss_pairs_one": 136,
+        "critical_forms_one": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          136
+        ],
+        "first_loss": [
+          12,
+          24,
+          60,
+          26,
+          44,
+          4,
+          4,
+          6,
+          null,
+          2,
+          40,
+          4,
+          2,
+          20,
+          4,
+          1
+        ],
+        "nominal_bounds": [
+          [
+            12,
+            50
+          ],
+          [
+            -122,
+            -46
+          ],
+          [
+            60,
+            96
+          ],
+          [
+            26,
+            62
+          ],
+          [
+            44,
+            80
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            -72,
+            -6
+          ],
+          [
+            6,
+            42
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -42,
+            -2
+          ],
+          [
+            40,
+            76
+          ],
+          [
+            4,
+            19
+          ],
+          [
+            -68,
+            -2
+          ],
+          [
+            20,
+            56
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            -48,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "budget": 5,
+      "previous_interval": [
+        325,
+        342
+      ],
+      "exact_minimum": 342,
+      "witness": "R56 compact",
+      "protected_of_15": 12,
+      "caps": {
+        "B0C0_A_presence": 5,
+        "B1C0_A_presence": 5,
+        "B1C1_A_presence": 5,
+        "B0C0_A_majority": 5,
+        "B0C1_A_majority": 1,
+        "B1C0_A_majority": 1,
+        "B1C1_A_majority": 0
+      },
+      "integer_bound_numerator": 342000000,
+      "witness_audit": {
+        "cost": 342,
+        "protected_requested": 12,
+        "protected_one": 14,
+        "loss_pairs_one": 136,
+        "critical_forms_one": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          136
+        ],
+        "first_loss": [
+          18,
+          24,
+          60,
+          26,
+          48,
+          6,
+          6,
+          6,
+          null,
+          2,
+          40,
+          6,
+          2,
+          20,
+          6,
+          1
+        ],
+        "nominal_bounds": [
+          [
+            18,
+            50
+          ],
+          [
+            -110,
+            -46
+          ],
+          [
+            60,
+            92
+          ],
+          [
+            26,
+            58
+          ],
+          [
+            48,
+            80
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            -68,
+            -10
+          ],
+          [
+            6,
+            38
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -38,
+            -2
+          ],
+          [
+            40,
+            72
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            -60,
+            -2
+          ],
+          [
+            20,
+            52
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            -40,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "budget": 10,
+      "previous_interval": [
+        358,
+        374
+      ],
+      "exact_minimum": 374,
+      "witness": "R56 compact",
+      "protected_of_15": 10,
+      "caps": {
+        "B0C0_A_presence": 10,
+        "B1C0_A_presence": 10,
+        "B1C1_A_presence": 7,
+        "B0C0_A_majority": 10,
+        "B0C1_A_majority": 1,
+        "B1C0_A_majority": 1,
+        "B1C1_A_majority": 0
+      },
+      "integer_bound_numerator": 374000000,
+      "witness_audit": {
+        "cost": 374,
+        "protected_requested": 10,
+        "protected_one": 14,
+        "loss_pairs_one": 136,
+        "critical_forms_one": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          136
+        ],
+        "first_loss": [
+          30,
+          24,
+          60,
+          26,
+          58,
+          11,
+          11,
+          6,
+          null,
+          2,
+          40,
+          11,
+          2,
+          20,
+          8,
+          1
+        ],
+        "nominal_bounds": [
+          [
+            30,
+            50
+          ],
+          [
+            -86,
+            -46
+          ],
+          [
+            60,
+            82
+          ],
+          [
+            26,
+            48
+          ],
+          [
+            58,
+            80
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            -58,
+            -20
+          ],
+          [
+            6,
+            28
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            -28,
+            -2
+          ],
+          [
+            40,
+            62
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            -40,
+            -2
+          ],
+          [
+            20,
+            42
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            -26,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "complete_frontier": [
+    {
+      "budget": 0,
+      "exact_cost": 299,
+      "protected_of_15": 15
+    },
+    {
+      "budget": 1,
+      "exact_cost": 314,
+      "protected_of_15": 14
+    },
+    {
+      "budget": 2,
+      "exact_cost": 321,
+      "protected_of_15": 12
+    },
+    {
+      "budget": 3,
+      "exact_cost": 328,
+      "protected_of_15": 12
+    },
+    {
+      "budget": 4,
+      "exact_cost": 335,
+      "protected_of_15": 12
+    },
+    {
+      "budget": 5,
+      "exact_cost": 342,
+      "protected_of_15": 12
+    },
+    {
+      "budget": 6,
+      "exact_cost": 349,
+      "protected_of_15": 11
+    },
+    {
+      "budget": 7,
+      "exact_cost": 356,
+      "protected_of_15": 11
+    },
+    {
+      "budget": 8,
+      "exact_cost": 362,
+      "protected_of_15": 10
+    },
+    {
+      "budget": 9,
+      "exact_cost": 368,
+      "protected_of_15": 10
+    },
+    {
+      "budget": 10,
+      "exact_cost": 374,
+      "protected_of_15": 10
+    },
+    {
+      "budget": 11,
+      "exact_cost": 379,
+      "protected_of_15": 9
+    },
+    {
+      "budget": 12,
+      "exact_cost": 384,
+      "protected_of_15": 9
+    },
+    {
+      "budget": 13,
+      "exact_cost": 389,
+      "protected_of_15": 9
+    },
+    {
+      "budget": 14,
+      "exact_cost": 394,
+      "protected_of_15": 9
+    },
+    {
+      "budget": 15,
+      "exact_cost": 398,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 16,
+      "exact_cost": 402,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 17,
+      "exact_cost": 406,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 18,
+      "exact_cost": 410,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 19,
+      "exact_cost": 414,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 20,
+      "exact_cost": 418,
+      "protected_of_15": 7
+    },
+    {
+      "budget": 21,
+      "exact_cost": 422,
+      "protected_of_15": 7
+    },
+    {
+      "budget": 22,
+      "exact_cost": 422,
+      "protected_of_15": 6
+    },
+    {
+      "budget": 23,
+      "exact_cost": 422,
+      "protected_of_15": 6
+    },
+    {
+      "budget": 24,
+      "exact_cost": 422,
+      "protected_of_15": 5
+    },
+    {
+      "budget": 25,
+      "exact_cost": 422,
+      "protected_of_15": 5
+    },
+    {
+      "budget": 26,
+      "exact_cost": 422,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 27,
+      "exact_cost": 422,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 28,
+      "exact_cost": 422,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 29,
+      "exact_cost": 422,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 30,
+      "exact_cost": 422,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 31,
+      "exact_cost": 422,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 32,
+      "exact_cost": 422,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 33,
+      "exact_cost": 422,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 34,
+      "exact_cost": 422,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 35,
+      "exact_cost": 422,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 36,
+      "exact_cost": 422,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 37,
+      "exact_cost": 422,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 38,
+      "exact_cost": 422,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 39,
+      "exact_cost": 422,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 40,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 41,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 42,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 43,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 44,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 45,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 46,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 47,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 48,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 49,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 50,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 51,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 52,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 53,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 54,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 55,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 56,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 57,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 58,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 59,
+      "exact_cost": 422,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 60,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 61,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 62,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 63,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 64,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 65,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 66,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 67,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 68,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 69,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 70,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 71,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 72,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 73,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 74,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 75,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 76,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 77,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 78,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 79,
+      "exact_cost": 422,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 80,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 81,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 82,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 83,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 84,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 85,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 86,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 87,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 88,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 89,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 90,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 91,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 92,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 93,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 94,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 95,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 96,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 97,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 98,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 99,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 100,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 101,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 102,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 103,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 104,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 105,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 106,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 107,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 108,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 109,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 110,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 111,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 112,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 113,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 114,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 115,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 116,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 117,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 118,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 119,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 120,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 121,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 122,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 123,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 124,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 125,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 126,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 127,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 128,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 129,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 130,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 131,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 132,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 133,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 134,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 135,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 136,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 137,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 138,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 139,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 140,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 141,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 142,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 143,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 144,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 145,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 146,
+      "exact_cost": 422,
+      "protected_of_15": 0
+    }
+  ],
+  "checks": {
+    "capped_worst_subset_checks": 150,
+    "single_form_claim_checks": 23360,
+    "all_budget_nominal_claim_checks": 2352,
+    "all_budget_capped_worst_subset_checks": 2205,
+    "all_budget_exact_cost_checks": 147,
+    "small_finite_lemma_oracle": 7875,
+    "input_manifest_entries": 20,
+    "source_literal_codes": 438,
+    "source_literal_responses": 438,
+    "local_pattern_formula_checks": 27,
+    "nominal_face_patterns": 72,
+    "exact_cost_bounds": 6
+  },
+  "scope": "Exact only for frozen 146-form literal predicates, all-unknown initial patterns, Cartesian completions, one form per fixed disjoint block, unit additional-value cost and capped full-register attainable protection. No solver or human recoding. R56 manuscript unchanged."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "PASS_ARCHIVED_REPOSITORY_LICENSE_FIELD",
+  "doi": "10.5281/zenodo.15226809",
+  "metadata_sha256": "83a42131df5634f81ec4fe4f3c4a6636983b2550fa4eb4e71149aff17836d3f0",
+  "license": "cc-by-4.0",
+  "metadata_updated": "2025-04-16T15:03:56.129327+00:00",
+  "files": [
+    {
+      "name": "data_extraction_forms.zip",
+      "size": 186341,
+      "md5": "md5:4816cc5ee55fd595026bf24f197f7f7b",
+      "sha256": "acd38b17c40f7ada37d2b00dfb17be3b74836f643b4dd0d396122a7480d9ff04"
+    },
+    {
+      "name": "study_list_from_dblp.csv",
+      "size": 19886,
+      "md5": "md5:70e7ef2242ee0412aee3835435e518f6",
+      "sha256": "b6acc7d27c5ec11816b988369370521ecfe88add99f40689d67f7a95c07855b7"
+    }
+  ],
+  "scope": "Archived record-specific repository metadata explicitly declares CC BY 4.0; bytes match publisher-listed MD5 and size. Current live record inaccessible. Not blanket clearance of third-party quotations or REVIEW-X software; no public redistribution authorized by this audit. v2 remains HOLD."
+}

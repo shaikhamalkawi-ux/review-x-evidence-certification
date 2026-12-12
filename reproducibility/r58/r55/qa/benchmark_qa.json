@@ -1,0 +1,9 @@
+{
+  "matched_cases": 12,
+  "greedy_runs": 288,
+  "independent_claim_budget_checks": 3336,
+  "baseline_witnesses_verified": 12,
+  "balanced_joint_pfal_witnesses_verified": 6,
+  "all_pass": true,
+  "scope": "Retrospective same-register comparison; no source coding or human data. Timing local only."
+}

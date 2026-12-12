@@ -1,0 +1,186 @@
+{
+  "source": "Locked R58-EP1 private replay JSON and CSV; exact S16/Table S13 and BC=10 example. No new optimization.",
+  "source_sha256": {
+    "OPTIMAL_WITNESS_FAMILY.json": "6f12ace30285a19dbc7a0955665fff37412b6774c29e38423938f41eb607da79",
+    "JUPYTER_OPTIMUM_FAMILY_ALL_BUDGETS.csv": "f22b25242b18bbb0373cffd6feada3bdba68d355542e9023707051e581e04fad"
+  },
+  "nominal": [
+    {
+      "register": "PFAL",
+      "mandatory": 2,
+      "optional": 1336,
+      "never_in_optimum": 40
+    },
+    {
+      "register": "Jupyter",
+      "mandatory": 216,
+      "optional": 206,
+      "never_in_optimum": 0
+    }
+  ],
+  "jupyter": [
+    {
+      "budget": 0,
+      "mandatory": 216,
+      "optional": 206,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 1,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 2,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 3,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 4,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 5,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 6,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 7,
+      "mandatory": 274,
+      "optional": 148,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 8,
+      "mandatory": 274,
+      "optional": 148,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 9,
+      "mandatory": 274,
+      "optional": 148,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 10,
+      "mandatory": 285,
+      "optional": 137,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 11,
+      "mandatory": 285,
+      "optional": 137,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 12,
+      "mandatory": 285,
+      "optional": 137,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 13,
+      "mandatory": 285,
+      "optional": 137,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 14,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 15,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 16,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 17,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 18,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 19,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 20,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 21,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 22,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 23,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0
+    },
+    {
+      "budget": 24,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0
+    }
+  ],
+  "saturation_from": 21,
+  "replacement_capacity": 21,
+  "replacement_quota": 19,
+  "replacement_cases": [
+    {
+      "excluded": 2,
+      "available": 19
+    },
+    {
+      "excluded": 3,
+      "available": 18
+    }
+  ]
+}

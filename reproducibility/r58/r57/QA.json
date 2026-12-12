@@ -1,0 +1,22 @@
+{
+  "status": "PASS_PRIVATE_CANDIDATE",
+  "checks": {
+    "capped_worst_subset_checks": 150,
+    "single_form_claim_checks": 23360,
+    "all_budget_nominal_claim_checks": 2352,
+    "all_budget_capped_worst_subset_checks": 2205,
+    "all_budget_exact_cost_checks": 147,
+    "small_finite_lemma_oracle": 7875,
+    "input_manifest_entries": 20,
+    "source_literal_codes": 438,
+    "source_literal_responses": 438,
+    "local_pattern_formula_checks": 27,
+    "nominal_face_patterns": 72,
+    "exact_cost_bounds": 6
+  },
+  "legacy_independent_claim_checks": 2352,
+  "same_result_replay_3_of_3": true,
+  "scientific_baseline_changed": false,
+  "original_source_redistributed": false,
+  "release_status": "AUTHOR_REVIEW_PENDING"
+}

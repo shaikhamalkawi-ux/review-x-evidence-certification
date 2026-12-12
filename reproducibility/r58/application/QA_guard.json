@@ -1,0 +1,160 @@
+{
+  "passed": 38,
+  "total": 38,
+  "tests": [
+    {
+      "name": "Ang pooled compatibility does not override subgroup conflict",
+      "pass": true
+    },
+    {
+      "name": "Ang subgroup 28 versus 26 flagged",
+      "pass": true
+    },
+    {
+      "name": "No merge authorization",
+      "pass": true
+    },
+    {
+      "name": "JSON export",
+      "pass": true
+    },
+    {
+      "name": "Scope change invalidates comparison",
+      "pass": true
+    },
+    {
+      "name": "Scope attestation cannot override numeric conflict",
+      "pass": true
+    },
+    {
+      "name": "Compatible arithmetic without scope is HOLD",
+      "pass": true
+    },
+    {
+      "name": "Compatible and scope declared never grants merge",
+      "pass": true
+    },
+    {
+      "name": "Published count above eligible cohort flagged",
+      "pass": true
+    },
+    {
+      "name": "Reject duplicate subgroup",
+      "pass": true
+    },
+    {
+      "name": "Reject reversed bounds",
+      "pass": true
+    },
+    {
+      "name": "Reject fraction",
+      "pass": true
+    },
+    {
+      "name": "Reject empty",
+      "pass": true
+    },
+    {
+      "name": "Reject upper exceeds cohort",
+      "pass": true
+    },
+    {
+      "name": "Reject negative",
+      "pass": true
+    },
+    {
+      "name": "Integer membership oracle 1318/1318",
+      "pass": true
+    },
+    {
+      "name": "Locked synthetic learnMajority",
+      "pass": true
+    },
+    {
+      "name": "Locked synthetic learnGap",
+      "pass": true
+    },
+    {
+      "name": "Locked synthetic learnJoint",
+      "pass": true
+    },
+    {
+      "name": "Locked synthetic learnProtect",
+      "pass": true
+    },
+    {
+      "name": "Real Ang preserved 78/89",
+      "pass": true
+    },
+    {
+      "name": "Ang nominal and protected costs unchanged",
+      "pass": true
+    },
+    {
+      "name": "Ang known ID cannot bypass via source rows",
+      "pass": true
+    },
+    {
+      "name": "Real Porto preserved 62/81",
+      "pass": true
+    },
+    {
+      "name": "Porto nominal and protected costs unchanged",
+      "pass": true
+    },
+    {
+      "name": "Porto main cannot bypass identifier",
+      "pass": true
+    },
+    {
+      "name": "Porto dependent projection 1 blocked",
+      "pass": true
+    },
+    {
+      "name": "Porto dependent projection 2 blocked",
+      "pass": true
+    },
+    {
+      "name": "Porto dependent projection 3 blocked",
+      "pass": true
+    },
+    {
+      "name": "Porto dependent projection 4 blocked",
+      "pass": true
+    },
+    {
+      "name": "Porto dependent projection 5 blocked",
+      "pass": true
+    },
+    {
+      "name": "Porto dependent projection 6 blocked",
+      "pass": true
+    },
+    {
+      "name": "Duplicate study IDs rejected by retained engine",
+      "pass": true
+    },
+    {
+      "name": "Duplicate bypass via row number rejected",
+      "pass": true
+    },
+    {
+      "name": "Original certificate schema and witness preserved",
+      "pass": true
+    },
+    {
+      "name": "Embedded Excel example bytes preserved",
+      "pass": true
+    },
+    {
+      "name": "Mobile horizontal overflow absent",
+      "pass": true
+    },
+    {
+      "name": "No uncaught JS exceptions",
+      "pass": true
+    }
+  ],
+  "browser_errors": [],
+  "scope": "Automated Chromium; no human usability or source semantic validation"
+}

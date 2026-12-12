@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "passed": 14,
+  "tests": [
+    {
+      "name": "v2.1 accepts substitute ID despite duplicate known IDs",
+      "pass": true
+    },
+    {
+      "name": "v2.1 export rejected by source replay",
+      "pass": true
+    },
+    {
+      "name": "v2.2 blocks substitute ID",
+      "pass": true
+    },
+    {
+      "name": "v2.2 still rejects duplicate recognized ID",
+      "pass": true
+    },
+    {
+      "name": "valid ID produces source-replayable certificate",
+      "pass": true
+    },
+    {
+      "name": "row fallback with known ID rejected",
+      "pass": true
+    },
+    {
+      "name": "normalized recognized header defaults to ID",
+      "pass": true
+    },
+    {
+      "name": "normalized recognized ID cannot be bypassed",
+      "pass": true
+    },
+    {
+      "name": "normalized header valid replay",
+      "pass": true
+    },
+    {
+      "name": "ambiguous selected identifier header rejected",
+      "pass": true
+    },
+    {
+      "name": "ambiguous selected withdrawal-group header rejected",
+      "pass": true
+    },
+    {
+      "name": "row fallback with no recognized ID remains explicit and replayable",
+      "pass": true
+    },
+    {
+      "name": "alternative recognized identifier permitted and replayable",
+      "pass": true
+    },
+    {
+      "name": "no uncaught browser exceptions",
+      "pass": true
+    }
+  ],
+  "scope": "New synthetic admission/parity checks including two demonstrations of the old mismatch; no independent human validation."
+}

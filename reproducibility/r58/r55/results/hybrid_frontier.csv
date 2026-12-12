@@ -1,0 +1,13 @@
+dataset,k,lower,old_upper,new_upper,exact,protected,method
+PFAL,0,692,692,692,True,6,locked certified witness
+PFAL,1,702,702,702,True,5,locked certified witness
+PFAL,2,712,712,712,True,5,locked certified witness
+PFAL,3,722,722,722,True,5,locked certified witness
+PFAL,5,740,740,740,True,4,locked certified witness
+PFAL,10,784,784,784,True,3,locked certified witness
+Jupyter,0,299,299,299,True,15,locked certified witness
+Jupyter,1,310,314,314,False,14,locked certified witness
+Jupyter,2,312,332,323,False,12,best-of-24-greedy reverse-field-major
+Jupyter,3,314,339,330,False,12,best-of-24-greedy reverse-field-major
+Jupyter,5,320,350,342,False,12,best-of-24-greedy reverse-field-major
+Jupyter,10,336,378,374,False,10,best-of-24-greedy reverse-field-major

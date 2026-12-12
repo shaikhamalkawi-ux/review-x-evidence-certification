@@ -1,0 +1,13 @@
+dataset,k,old_lower,old_upper,rational_lower,mip_status,mip_incumbent,witness_verification,retained_lower,retained_upper,exact_by_checked_bound
+PFAL,0,692,692,691,0,692,PASS,692,692,True
+PFAL,1,702,702,700,1,702,PASS,702,702,True
+PFAL,2,712,712,707,1,712,PASS,712,712,True
+PFAL,3,722,722,716,1,,NO_INCUMBENT,722,722,True
+PFAL,5,740,740,730,1,740,PASS,740,740,True
+PFAL,10,784,784,776,1,784,PASS,784,784,True
+Jupyter,0,299,299,299,0,299,PASS,299,299,True
+Jupyter,1,310,314,310,0,314,PASS,310,314,False
+Jupyter,2,312,323,314,0,321,PASS,314,321,False
+Jupyter,3,314,330,317,0,328,PASS,317,328,False
+Jupyter,5,320,342,325,1,342,PASS,325,342,False
+Jupyter,10,336,374,358,0,374,PASS,358,374,False

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "counts": {
+    "explicit_worst_subset_checks": 246,
+    "witness_claim_checks": 258,
+    "baseline_witnesses": 12,
+    "new_witnesses": 11,
+    "rational_dual_requirements": 72,
+    "rational_row_patterns": 23160,
+    "certificates": 12
+  }
+}

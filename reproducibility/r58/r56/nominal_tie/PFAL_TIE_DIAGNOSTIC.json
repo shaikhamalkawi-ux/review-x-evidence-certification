@@ -1,0 +1,208 @@
+{
+  "status": "PRIVATE_DIAGNOSTIC_PASS",
+  "source_sha256": "34d78d9cb7363ef7ddea3ef4617ff40366b82bc9a9d2a4566b5ccef452cfcad8",
+  "replay_sha256": "a81099cbde18748d72c42b7ce0560c3ef60d5b3f88d0a748fdb3691716bc89c8",
+  "n": 689,
+  "blocks": 125,
+  "source_cells_matched": 1378,
+  "max_block_size": 27,
+  "claims": [
+    "energy_present",
+    "energy_majority",
+    "water_present",
+    "water_majority",
+    "joint_present",
+    "joint_majority"
+  ],
+  "nominal_minimum": 692,
+  "max_protected_at_nominal_minimum": 1,
+  "min_protected_at_nominal_minimum": 0,
+  "proof_scope": "Frozen PFAL six literal claims, all unknown initial cells, fixed cohort, disjoint archived study-number blocks, unit cost. No human recoding, no claim of novel general theorem. The maximum follows from the two 345-zero requirements plus the unique joint-positive pair, and the verified attaining witness.",
+  "results": [
+    {
+      "name": "full_register",
+      "cost": 1378,
+      "states": [
+        "T",
+        "F",
+        "T",
+        "F",
+        "T",
+        "F"
+      ],
+      "protected": 5,
+      "loss_pairs": 1,
+      "critical_block_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "joint_majority_worst_bounds": [
+        -689,
+        -633
+      ],
+      "claim_block_checks": 750,
+      "energy_zero": 653,
+      "water_zero": 683,
+      "joint_known_nonmatch": 688
+    },
+    {
+      "name": "reconstructed_row_major_minimum",
+      "cost": 692,
+      "states": [
+        "T",
+        "F",
+        "T",
+        "F",
+        "T",
+        "F"
+      ],
+      "protected": 0,
+      "loss_pairs": 103,
+      "critical_block_counts": [
+        1,
+        49,
+        1,
+        49,
+        1,
+        2
+      ],
+      "joint_majority_worst_bounds": [
+        -689,
+        29
+      ],
+      "claim_block_checks": 750,
+      "energy_zero": 345,
+      "water_zero": 345,
+      "joint_known_nonmatch": 357
+    },
+    {
+      "name": "archived_R12_minimum",
+      "cost": 692,
+      "states": [
+        "T",
+        "F",
+        "T",
+        "F",
+        "T",
+        "F"
+      ],
+      "protected": 1,
+      "loss_pairs": 243,
+      "critical_block_counts": [
+        1,
+        119,
+        1,
+        121,
+        1,
+        0
+      ],
+      "joint_majority_worst_bounds": [
+        -689,
+        -27
+      ],
+      "claim_block_checks": 750,
+      "energy_zero": 345,
+      "water_zero": 345,
+      "joint_known_nonmatch": 363
+    },
+    {
+      "name": "archived_R56_MILP_minimum",
+      "cost": 692,
+      "states": [
+        "T",
+        "F",
+        "T",
+        "F",
+        "T",
+        "F"
+      ],
+      "protected": 1,
+      "loss_pairs": 223,
+      "critical_block_counts": [
+        1,
+        110,
+        1,
+        110,
+        1,
+        0
+      ],
+      "joint_majority_worst_bounds": [
+        -689,
+        -297
+      ],
+      "claim_block_checks": 750,
+      "energy_zero": 345,
+      "water_zero": 345,
+      "joint_known_nonmatch": 515
+    },
+    {
+      "name": "constructed_union_cover_minimum",
+      "cost": 692,
+      "states": [
+        "T",
+        "F",
+        "T",
+        "F",
+        "T",
+        "F"
+      ],
+      "protected": 1,
+      "loss_pairs": 132,
+      "critical_block_counts": [
+        1,
+        78,
+        1,
+        51,
+        1,
+        0
+      ],
+      "joint_majority_worst_bounds": [
+        -689,
+        -633
+      ],
+      "claim_block_checks": 750,
+      "energy_zero": 345,
+      "water_zero": 345,
+      "joint_known_nonmatch": 688
+    },
+    {
+      "name": "archived_k1_exact",
+      "cost": 702,
+      "states": [
+        "T",
+        "F",
+        "T",
+        "F",
+        "T",
+        "F"
+      ],
+      "protected": 5,
+      "loss_pairs": 1,
+      "critical_block_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "joint_majority_worst_bounds": [
+        -689,
+        -37
+      ],
+      "claim_block_checks": 750,
+      "energy_zero": 349,
+      "water_zero": 349,
+      "joint_known_nonmatch": 368
+    }
+  ],
+  "checks": {
+    "claim_block_pairs_two_code_paths": 4500,
+    "nominal_claims_two_code_paths": 36,
+    "all_manifest_inputs_verified": 20
+  }
+}

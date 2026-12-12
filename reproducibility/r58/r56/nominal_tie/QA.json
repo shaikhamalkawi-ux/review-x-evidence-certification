@@ -1,0 +1,10 @@
+{
+  "status": "PASS_PRIVATE_DIAGNOSTIC",
+  "two_replays_byte_identical": true,
+  "scientific_baseline_changed": false,
+  "source_data_redistributed": false,
+  "manifest_inputs_verified": 20,
+  "claim_block_pairs_compared_two_paths": 4500,
+  "nominal_claim_pairs_compared_two_paths": 36,
+  "external_fulltext_scope": "targeted accessible HTML and abstracts; not exhaustive"
+}

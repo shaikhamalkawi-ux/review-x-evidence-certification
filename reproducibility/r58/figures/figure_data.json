@@ -1,0 +1,218 @@
+{
+  "frontier": {
+    "source": "R57 exact finite-register Jupyter certificate; all R56 feasible costs and protected counts retained. Historical R56 lower bounds are not plotted.",
+    "k": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "pfal_cost": [
+      692,
+      702,
+      712,
+      722,
+      740,
+      784
+    ],
+    "pfal_protected": [
+      6,
+      5,
+      5,
+      5,
+      4,
+      3
+    ],
+    "jup_protected": [
+      15,
+      14,
+      12,
+      12,
+      12,
+      10
+    ],
+    "jup_historical_lower": [
+      299,
+      310,
+      314,
+      317,
+      325,
+      358
+    ],
+    "jup_cost": [
+      299,
+      314,
+      321,
+      328,
+      342,
+      374
+    ]
+  },
+  "identity": [
+    {
+      "label": "Independent memberships",
+      "bounds": [
+        0,
+        4
+      ],
+      "state": "U"
+    },
+    {
+      "label": "Alternative: five total",
+      "bounds": [
+        2,
+        2
+      ],
+      "state": "F",
+      "alternate": true
+    },
+    {
+      "label": "Targeted reconciliation",
+      "bounds": [
+        1,
+        2
+      ],
+      "state": "F"
+    },
+    {
+      "label": "Ref. 48 verification withdrawn",
+      "bounds": [
+        0,
+        2
+      ],
+      "state": "U",
+      "withdrawal": true
+    }
+  ],
+  "cluster": [
+    {
+      "label": "Single margins",
+      "bounds": [
+        8,
+        19
+      ],
+      "state": "U"
+    },
+    {
+      "label": "All single + pairwise margins",
+      "bounds": [
+        13,
+        14
+      ],
+      "state": "U"
+    },
+    {
+      "label": "Linked cluster codes",
+      "bounds": [
+        13,
+        13
+      ],
+      "state": "F"
+    },
+    {
+      "label": "One nonmatch withdrawn",
+      "bounds": [
+        13,
+        14
+      ],
+      "state": "U",
+      "withdrawal": true
+    }
+  ],
+  "publishing": [
+    {
+      "label": "AB \u2014 pooled",
+      "bounds": [
+        51,
+        62
+      ],
+      "state": "T"
+    },
+    {
+      "label": "AB \u2014 stratified",
+      "bounds": [
+        51,
+        57
+      ],
+      "state": "T"
+    },
+    {
+      "label": "ABC \u2014 pooled",
+      "bounds": [
+        14,
+        52
+      ],
+      "state": "U"
+    },
+    {
+      "label": "ABC \u2014 stratified",
+      "bounds": [
+        17,
+        46
+      ],
+      "state": "U"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "A  Acceptance \u2014 100 masks",
+      "source": "R48 Table 7 / S19.3; membership 6300 per policy",
+      "values": [
+        10790,
+        10790,
+        648
+      ],
+      "labels": [
+        "Full extraction",
+        "Sequential stop",
+        "Membership-first"
+      ],
+      "unit": "Detailed field codes"
+    },
+    {
+      "title": "B  PFAL \u2014 100 group masks",
+      "source": "R48 Table 7 / S19.3; full extraction 14324",
+      "values": [
+        306,
+        172,
+        173
+      ],
+      "labels": [
+        "Both-field stop",
+        "Energy first",
+        "Water first"
+      ],
+      "unit": "Sequential field codes"
+    },
+    {
+      "title": "C  Jupyter \u2014 300 partial masks",
+      "source": "R48 Table S17; all orders Table S18",
+      "values": [
+        37500,
+        36847,
+        32315
+      ],
+      "labels": [
+        "Sequential stop",
+        "Directed ABC",
+        "Directed CBA"
+      ],
+      "unit": "Field reads"
+    },
+    {
+      "title": "D  SYNERGY \u2014 900 masks",
+      "source": "R48 Section 4.2; supplement label-transfer scope totals 13+65+5700",
+      "values": [
+        5778,
+        5778
+      ],
+      "labels": [
+        "Sequential stop",
+        "REVIEW-X"
+      ],
+      "unit": "Label determinations"
+    }
+  ]
+}

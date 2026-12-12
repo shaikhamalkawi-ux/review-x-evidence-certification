@@ -1,0 +1,7 @@
+{
+  "fixed_total_budget_optimality": 62804,
+  "single_requirement_exact_minimum": 27780,
+  "multiple_requirement_exact_minimum": 5456,
+  "capacity_vectors": 1364,
+  "infeasible_rejected": 1359
+}

@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "passed": 34,
+  "tests": [
+    {
+      "test": "presetAng exact replay",
+      "pass": true
+    },
+    {
+      "test": "presetAng legacy accepts locator-only mutation",
+      "pass": true
+    },
+    {
+      "test": "presetAng reject fabricated locator",
+      "pass": true
+    },
+    {
+      "test": "presetAng reject forged row number",
+      "pass": true
+    },
+    {
+      "test": "presetAng reject incorrect column header",
+      "pass": true
+    },
+    {
+      "test": "presetAng reject shifted header",
+      "pass": true
+    },
+    {
+      "test": "presetAng reject source substitution",
+      "pass": true
+    },
+    {
+      "test": "presetPorto exact replay",
+      "pass": true
+    },
+    {
+      "test": "presetPorto legacy accepts locator-only mutation",
+      "pass": true
+    },
+    {
+      "test": "presetPorto reject fabricated locator",
+      "pass": true
+    },
+    {
+      "test": "presetPorto reject forged row number",
+      "pass": true
+    },
+    {
+      "test": "presetPorto reject incorrect column header",
+      "pass": true
+    },
+    {
+      "test": "presetPorto reject shifted header",
+      "pass": true
+    },
+    {
+      "test": "presetPorto reject source substitution",
+      "pass": true
+    },
+    {
+      "test": "embedded Excel teaching file replay",
+      "pass": true
+    },
+    {
+      "test": "csv multiline/blank row parity",
+      "pass": true
+    },
+    {
+      "test": "csv legacy accepts internally consistent changed data",
+      "pass": true
+    },
+    {
+      "test": "csv reject changed source field",
+      "pass": true
+    },
+    {
+      "test": "csv reject forged group",
+      "pass": true
+    },
+    {
+      "test": "csv reject forged ID",
+      "pass": true
+    },
+    {
+      "test": "csv reject row reorder",
+      "pass": true
+    },
+    {
+      "test": "tsv multiline/blank row parity",
+      "pass": true
+    },
+    {
+      "test": "tsv legacy accepts internally consistent changed data",
+      "pass": true
+    },
+    {
+      "test": "tsv reject changed source field",
+      "pass": true
+    },
+    {
+      "test": "tsv reject forged group",
+      "pass": true
+    },
+    {
+      "test": "tsv reject forged ID",
+      "pass": true
+    },
+    {
+      "test": "tsv reject row reorder",
+      "pass": true
+    },
+    {
+      "test": "Ang guard arithmetic replay",
+      "pass": true
+    },
+    {
+      "test": "reject unauthorized merge",
+      "pass": true
+    },
+    {
+      "test": "reject falsified subgroup status",
+      "pass": true
+    },
+    {
+      "test": "reject falsified pooled total",
+      "pass": true
+    },
+    {
+      "test": "unconfirmed scope remains HOLD",
+      "pass": true
+    },
+    {
+      "test": "numeric compatibility cannot authorize merge",
+      "pass": true
+    },
+    {
+      "test": "no browser errors",
+      "pass": true
+    }
+  ],
+  "scope": "Independent Python source replay of actual Chromium certificate exports; literal extraction only. No human usability or source semantic validation."
+}

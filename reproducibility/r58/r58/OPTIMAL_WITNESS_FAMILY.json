@@ -1,0 +1,1549 @@
+{
+  "status": "PASS_PRIVATE_CANDIDATE",
+  "input_sha256": {
+    "paper": "699fd3d0f34bf4feb3be600ac07dd391faac006782691e3ce1681a915d6f8243",
+    "replay": "a81099cbde18748d72c42b7ce0560c3ef60d5b3f88d0a748fdb3691716bc89c8"
+  },
+  "source_projection": {
+    "PFAL": {
+      "source_doi": "10.5281/zenodo.23452909",
+      "source_sha256": "34d78d9cb7363ef7ddea3ef4617ff40366b82bc9a9d2a4566b5ccef452cfcad8",
+      "projection_sha256": "a319ffb8b4b73ed03e9fb10cda1e1d60dfe3b2633883a49af09afa861d69edeb",
+      "rows": 689,
+      "blocks": 125,
+      "field_codes": 1378,
+      "code_counts": {
+        "energy": {
+          "0": 653,
+          "1": 36
+        },
+        "water": {
+          "0": 683,
+          "1": 6
+        }
+      },
+      "status": "PASS_EXACT_FROZEN_PROJECTION"
+    },
+    "Jupyter": {
+      "source_doi": "10.5281/zenodo.15226809",
+      "source_sha256": "acd38b17c40f7ada37d2b00dfb17be3b74836f643b4dd0d396122a7480d9ff04",
+      "projection_sha256": "02c5cf979e0e9c51ab599df8387368530d48dc0acaab02da49b6af93329563a0",
+      "rows": 146,
+      "blocks": 146,
+      "field_codes": 438,
+      "code_counts": {
+        "A": {
+          "0": 96,
+          "1": 34,
+          "?": 16
+        },
+        "B": {
+          "0": 86,
+          "1": 60
+        },
+        "C": {
+          "0": 120,
+          "1": 26
+        }
+      },
+      "status": "PASS_EXACT_FROZEN_PROJECTION"
+    }
+  },
+  "PFAL": {
+    "nominal_cost": 692,
+    "known_coordinates": 1378,
+    "mandatory": 2,
+    "optional": 1336,
+    "never_in_optimum": 40,
+    "optimal_witness_count": "483743686928508295599540780405530311093527027280973232381976873016272781623657399392928717376891917840871584931705547953913840639845133815952641894940525625483676585397245795934786433746127749772581636971766850862521187221094209691667420912333048474657980484257185202655666056995220958787904213814379867942190706453740362034084435210019401217921519884196355049918361838049054995845795484951002000000",
+    "log10_count": 398.6846153103267,
+    "witness_instances_checked": 24,
+    "scope": "k=0 only; two unique joint-positive cells mandatory in every feasible nominal witness; zeros optional in minimum-cost family."
+  },
+  "Jupyter": [
+    {
+      "budget": 0,
+      "exact_cost": 299,
+      "mandatory": 216,
+      "optional": 206,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "4939424189377440840000",
+      "log10_count": 21.693676324237128,
+      "protected_of_15": 15
+    },
+    {
+      "budget": 1,
+      "exact_cost": 314,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1968909364376841001500",
+      "log10_count": 21.294225724539853,
+      "protected_of_15": 14
+    },
+    {
+      "budget": 2,
+      "exact_cost": 321,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "157824039168230575140000",
+      "log10_count": 23.198173154025334,
+      "protected_of_15": 12
+    },
+    {
+      "budget": 3,
+      "exact_cost": 328,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "2773757488381652358085500",
+      "log10_count": 24.443068487717195,
+      "protected_of_15": 12
+    },
+    {
+      "budget": 4,
+      "exact_cost": 335,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "12267120297335061505707360",
+      "log10_count": 25.08874262419734,
+      "protected_of_15": 12
+    },
+    {
+      "budget": 5,
+      "exact_cost": 342,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "14125317091143205058911800",
+      "log10_count": 25.149998205828684,
+      "protected_of_15": 12
+    },
+    {
+      "budget": 6,
+      "exact_cost": 349,
+      "mandatory": 266,
+      "optional": 156,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "3953441518220838733689600",
+      "log10_count": 24.596975318825482,
+      "protected_of_15": 11
+    },
+    {
+      "budget": 7,
+      "exact_cost": 356,
+      "mandatory": 274,
+      "optional": 148,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "203568544084524721727625",
+      "log10_count": 23.308710670590383,
+      "protected_of_15": 11
+    },
+    {
+      "budget": 8,
+      "exact_cost": 362,
+      "mandatory": 274,
+      "optional": 148,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "33528936672745248284550",
+      "log10_count": 22.525419780554326,
+      "protected_of_15": 10
+    },
+    {
+      "budget": 9,
+      "exact_cost": 368,
+      "mandatory": 274,
+      "optional": 148,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1963406201557154178825",
+      "log10_count": 21.293010158410524,
+      "protected_of_15": 10
+    },
+    {
+      "budget": 10,
+      "exact_cost": 374,
+      "mandatory": 285,
+      "optional": 137,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "30219388119125068500",
+      "log10_count": 19.480285666515982,
+      "protected_of_15": 10
+    },
+    {
+      "budget": 11,
+      "exact_cost": 379,
+      "mandatory": 285,
+      "optional": 137,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "2837674250210524725",
+      "log10_count": 18.45296253930475,
+      "protected_of_15": 9
+    },
+    {
+      "budget": 12,
+      "exact_cost": 384,
+      "mandatory": 285,
+      "optional": 137,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "137786380664451750",
+      "log10_count": 17.139206292356896,
+      "protected_of_15": 9
+    },
+    {
+      "budget": 13,
+      "exact_cost": 389,
+      "mandatory": 285,
+      "optional": 137,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "3042036975708675",
+      "log10_count": 15.48316448856269,
+      "protected_of_15": 9
+    },
+    {
+      "budget": 14,
+      "exact_cost": 394,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "22512762077400",
+      "log10_count": 13.352428781601322,
+      "protected_of_15": 9
+    },
+    {
+      "budget": 15,
+      "exact_cost": 398,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1742058970275",
+      "log10_count": 12.241062852182296,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 16,
+      "exact_cost": 402,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "90177170226",
+      "log10_count": 10.95509660295419,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 17,
+      "exact_cost": 406,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "2944827765",
+      "log10_count": 9.469059899157928,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 18,
+      "exact_cost": 410,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "55525372",
+      "log10_count": 7.744491476846916,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 19,
+      "exact_cost": 414,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "521855",
+      "log10_count": 5.717549848887886,
+      "protected_of_15": 8
+    },
+    {
+      "budget": 20,
+      "exact_cost": 418,
+      "mandatory": 300,
+      "optional": 122,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1830",
+      "log10_count": 3.2624510897304293,
+      "protected_of_15": 7
+    },
+    {
+      "budget": 21,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 7
+    },
+    {
+      "budget": 22,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 6
+    },
+    {
+      "budget": 23,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 6
+    },
+    {
+      "budget": 24,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 5
+    },
+    {
+      "budget": 25,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 5
+    },
+    {
+      "budget": 26,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 27,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 28,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 29,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 30,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 31,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 32,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 33,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 4
+    },
+    {
+      "budget": 34,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 35,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 36,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 37,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 38,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 39,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 3
+    },
+    {
+      "budget": 40,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 41,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 42,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 43,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 44,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 45,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 46,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 47,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 48,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 49,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 50,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 51,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 52,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 53,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 54,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 55,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 56,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 57,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 58,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 59,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 2
+    },
+    {
+      "budget": 60,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 61,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 62,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 63,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 64,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 65,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 66,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 67,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 68,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 69,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 70,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 71,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 72,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 73,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 74,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 75,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 76,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 77,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 78,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 79,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 1
+    },
+    {
+      "budget": 80,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 81,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 82,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 83,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 84,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 85,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 86,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 87,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 88,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 89,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 90,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 91,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 92,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 93,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 94,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 95,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 96,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 97,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 98,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 99,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 100,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 101,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 102,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 103,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 104,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 105,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 106,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 107,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 108,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 109,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 110,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 111,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 112,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 113,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 114,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 115,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 116,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 117,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 118,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 119,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 120,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 121,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 122,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 123,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 124,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 125,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 126,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 127,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 128,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 129,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 130,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 131,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 132,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 133,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 134,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 135,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 136,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 137,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 138,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 139,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 140,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 141,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 142,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 143,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 144,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 145,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    },
+    {
+      "budget": 146,
+      "exact_cost": 422,
+      "mandatory": 422,
+      "optional": 0,
+      "never_in_optimum": 0,
+      "optimal_witness_count": "1",
+      "log10_count": 0.0,
+      "protected_of_15": 0
+    }
+  ],
+  "QA": {
+    "budgets": 147,
+    "witness_instances_checked": 588,
+    "nominal_claim_checks": 9408,
+    "capped_claim_checks": 8820,
+    "local_options": 72,
+    "quota_identity_checks": 19110,
+    "small_exhaustive_membership_checks": 168,
+    "source_codes_matched": 1816,
+    "source_locators_matched": 835,
+    "block_ids_matched": 835,
+    "literal_responses_matched": 438
+  },
+  "boundary": "Counts of distinct coordinate subsets, not probabilities, independent review samples, or semantic coding verification. All 147 budgets Jupyter v1 only. PFAL k=0 only. No manuscript or frozen results changed."
+}

@@ -1,0 +1,13 @@
+dataset,k,best_of_24_greedy,checked_lower,verified_upper,upper_saving_vs_greedy,percent_saving_vs_greedy,exact
+PFAL,0,692,692,692,0,0.0,True
+PFAL,1,711,702,702,9,1.266,True
+PFAL,2,726,712,712,14,1.928,True
+PFAL,3,743,722,722,21,2.826,True
+PFAL,5,775,740,740,35,4.516,True
+PFAL,10,844,784,784,60,7.109,True
+Jupyter,0,302,299,299,3,0.993,True
+Jupyter,1,316,310,314,2,0.633,False
+Jupyter,2,323,314,321,2,0.619,False
+Jupyter,3,330,317,328,2,0.606,False
+Jupyter,5,342,325,342,0,0.0,False
+Jupyter,10,374,358,374,0,0.0,False

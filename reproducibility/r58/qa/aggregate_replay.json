@@ -1,0 +1,13 @@
+{
+  "status": "PASS_AGGREGATE_ONLY",
+  "checks": {
+    "Jupyter_restriction_cases": 3528,
+    "Jupyter_feasible": 1377,
+    "Jupyter_infeasible_at_minimum": 2151,
+    "Jupyter_exact_budgets": 147,
+    "exact_family_counts": 148,
+    "small_exhaustive_restrictions": 824,
+    "small_frontier_lemma_checks": 7875
+  },
+  "scope": "Replay the exact finite-register arithmetic from published aggregate histograms only.\nThis is a public packaging check, not original-file/source-identity replay.\nAnonymous indices are generated, never linked to original records. PFAL block\nwithdrawal and source-specific witnesses require the authorized private inputs."
+}
